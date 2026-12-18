@@ -11,11 +11,11 @@ export type LegalPage = (typeof legalPages)[number];
 type Section = { h: string; p: string[] };
 type Doc = { title: string; intro: string; sections: Section[] };
 
-/** Placeholder for the operator's details until the company is set up. */
+/** The company that runs Upwise and invoices bookings. The address is still to be filled in. */
 const OPERATOR = {
-  nl: "[bedrijfsnaam, adres, ondernemingsnummer]",
-  fr: "[nom de la société, adresse, numéro d'entreprise]",
-  en: "[company name, address, enterprise number]",
+  nl: "MCL Opleidingen, [adres], ondernemingsnummer BE 0846.532.757",
+  fr: "MCL Opleidingen, [adresse], numéro d'entreprise BE 0846.532.757",
+  en: "MCL Opleidingen, [address], enterprise number BE 0846.532.757",
 };
 
 export const draftNote: Record<Locale, string> = {
@@ -33,7 +33,8 @@ const nl: Record<LegalPage, Doc> = {
         h: "1. Wie is wie",
         p: [
           "De opleider is de verkoper van de opleiding. Hij is verantwoordelijk voor de inhoud, de kwaliteit, de lesgevers, de locatie en de attesten van zijn opleidingen.",
-          "Upwise is een tussenpersoon. We tonen het aanbod van zelfstandige opleiders, geven je boeking en je gegevens door aan de opleider en volgen de boeking op. Upwise organiseert de opleidingen niet zelf.",
+          "Upwise is een tussenpersoon. We tonen het aanbod van zelfstandige opleiders, geven je boeking en je gegevens door aan de opleider en volgen de boeking op. Upwise organiseert de opleidingen van andere opleiders niet zelf.",
+          "MCL Opleidingen factureert je boeking en int de betaling, ook voor opleidingen van andere opleiders. Je krijgt dus één factuur, van MCL Opleidingen.",
           "Bij elke aanbieding staat welke opleider de opleiding geeft.",
         ],
       },
@@ -136,12 +137,12 @@ const nl: Record<LegalPage, Doc> = {
         h: "Betaalde zichtbaarheid",
         p: [
           "Een opleider kan niet betalen om hoger te staan zonder dat je het ziet. Aanbiedingen die betaalde zichtbaarheid hebben, dragen altijd het label \"Gesponsord\".",
-          "Opleiders die bij Upwise betrokken zijn, volgen dezelfde regels en krijgen geen verborgen voorrang.",
+          "MCL Opleidingen baat Upwise uit en biedt ook zelf opleidingen aan. Voor zijn eigen aanbod gelden dezelfde regels: het krijgt geen verborgen voorrang.",
         ],
       },
       {
         h: "Wie verkoopt",
-        p: ["Bij elke aanbieding staat de naam van de opleider. De opleider is de verkoper van de opleiding; Upwise is de tussenpersoon. Meer daarover lees je in de gebruiks- en boekingsvoorwaarden."],
+        p: ["Bij elke aanbieding staat de naam van de opleider. De opleider is de verkoper van de opleiding; Upwise is de tussenpersoon en MCL Opleidingen factureert. Meer daarover lees je in de gebruiks- en boekingsvoorwaarden."],
       },
     ],
   },
@@ -156,7 +157,8 @@ const fr: Record<LegalPage, Doc> = {
         h: "1. Qui fait quoi",
         p: [
           "L'organisme de formation est le vendeur de la formation. Il est responsable du contenu, de la qualité, des formateurs, du lieu et des attestations de ses formations.",
-          "Upwise est un intermédiaire. Nous présentons l'offre d'organismes indépendants, transmettons votre réservation et vos données à l'organisme et assurons le suivi. Upwise n'organise pas les formations elle-même.",
+          "Upwise est un intermédiaire. Nous présentons l'offre d'organismes indépendants, transmettons votre réservation et vos données à l'organisme et assurons le suivi. Upwise n'organise pas elle-même les formations d'autres organismes.",
+          "MCL Opleidingen facture votre réservation et encaisse le paiement, y compris pour les formations d'autres organismes. Vous recevez donc une seule facture, de MCL Opleidingen.",
           "Chaque offre indique quel organisme donne la formation.",
         ],
       },
@@ -253,12 +255,12 @@ const fr: Record<LegalPage, Doc> = {
         h: "Visibilité payante",
         p: [
           "Un organisme ne peut pas payer pour être mieux classé sans que vous le voyiez. Les offres avec une visibilité payante portent toujours la mention « Sponsorisé ».",
-          "Les organismes liés à Upwise suivent les mêmes règles et ne reçoivent aucune priorité cachée.",
+          "MCL Opleidingen exploite Upwise et propose aussi ses propres formations. Les mêmes règles s'appliquent à son offre : elle ne reçoit aucune priorité cachée.",
         ],
       },
       {
         h: "Qui vend",
-        p: ["Chaque offre indique le nom de l'organisme. L'organisme est le vendeur de la formation ; Upwise est l'intermédiaire. Plus de détails dans les conditions d'utilisation et de réservation."],
+        p: ["Chaque offre indique le nom de l'organisme. L'organisme est le vendeur de la formation ; Upwise est l'intermédiaire et MCL Opleidingen facture. Plus de détails dans les conditions d'utilisation et de réservation."],
       },
     ],
   },
@@ -273,7 +275,8 @@ const en: Record<LegalPage, Doc> = {
         h: "1. Who does what",
         p: [
           "The training provider is the seller of the course. It is responsible for the content, quality, trainers, venue and certificates of its courses.",
-          "Upwise is an intermediary. We show the offers of independent providers, pass your booking and details to the provider and follow up the booking. Upwise does not run the courses itself.",
+          "Upwise is an intermediary. We show the offers of independent providers, pass your booking and details to the provider and follow up the booking. Upwise does not run other providers' courses itself.",
+          "MCL Opleidingen invoices your booking and collects the payment, also for courses of other providers. So you get one invoice, from MCL Opleidingen.",
           "Every offer shows which provider gives the course.",
         ],
       },
@@ -370,12 +373,12 @@ const en: Record<LegalPage, Doc> = {
         h: "Paid visibility",
         p: [
           "A provider cannot pay to rank higher without you seeing it. Offers with paid visibility always carry a \"Sponsored\" label.",
-          "Providers connected to Upwise follow the same rules and get no hidden priority.",
+          "MCL Opleidingen runs Upwise and also offers its own courses. The same rules apply to its offers: they get no hidden priority.",
         ],
       },
       {
         h: "Who sells",
-        p: ["Every offer shows the provider's name. The provider is the seller of the course; Upwise is the intermediary. See the terms of use and booking for more."],
+        p: ["Every offer shows the provider's name. The provider is the seller of the course; Upwise is the intermediary and MCL Opleidingen invoices. See the terms of use and booking for more."],
       },
     ],
   },
