@@ -190,6 +190,10 @@ const nl: Dictionary = {
     terms: "Voorwaarden",
     privacy: "Privacy",
   },
+  demo: {
+    banner: "Dit is een demo met voorbeeldgegevens. Boekingen en formulieren worden niet opgeslagen.",
+    note: "Demo: er werd niets opgeslagen en er is geen e-mail verstuurd.",
+  },
   errors: { required: "Verplicht", email: "Vul een geldig e-mailadres in", generic: "Er ging iets mis. Probeer het opnieuw." },
 };
 

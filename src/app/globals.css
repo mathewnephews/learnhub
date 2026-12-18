@@ -58,6 +58,8 @@ label.field { font-size: 14px; font-weight: 600; display: grid; gap: 4px; }
 .langs a { text-decoration: none; padding: 6px 9px; border-radius: 7px; font-size: 14px; text-transform: uppercase; font-weight: 600; }
 .langs a[aria-current="true"] { background: #fff; color: #121429; }
 
+.demo-banner { background: var(--sun); color: #121429; text-align: center; font-size: 14px; font-weight: 600; padding: 8px 16px; }
+
 /* hero */
 .hero { background: var(--hero); color: #fff; }
 .hero .wrap { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); gap: 32px; align-items: center; }

@@ -8,8 +8,14 @@ import type { Dictionary } from "@/i18n/dictionaries";
 const has = (s: FormState, f: string) => s.fields?.includes(f) || undefined;
 const val = (s: FormState, f: string) => s.values?.[f];
 
-function Status({ state, ok, t }: { state: FormState; ok: string; t: Dictionary["errors"] & { invalid: string } }) {
-  if (state.ok) return <div className="success full" role="status">{ok}</div>;
+function Status({ state, ok, t }: { state: FormState; ok: string; t: Dictionary["errors"] & { invalid: string; demo: string } }) {
+  if (state.ok)
+    return (
+      <div className="success full" role="status">
+        {ok}
+        {state.demo && <p className="small" style={{ margin: "8px 0 0" }}>{t.demo}</p>}
+      </div>
+    );
   if (state.error) return <div className="alert full" role="alert">{state.error === "invalid" ? t.invalid : t.generic}</div>;
   return null;
 }
@@ -21,14 +27,14 @@ export function QuoteForm({
 }: {
   lang: Locale;
   topics: string[];
-  t: Pick<Dictionary, "inCompany" | "common" | "errors" | "booking">;
+  t: Pick<Dictionary, "inCompany" | "common" | "errors" | "booking" | "demo">;
 }) {
   const [state, action, pending] = useActionState<FormState, FormData>(createQuoteRequest, {});
   const i = t.inCompany;
-  if (state.ok) return <Status state={state} ok={i.sent} t={{ ...t.errors, invalid: t.booking.errors.invalid }} />;
+  if (state.ok) return <Status state={state} ok={i.sent} t={{ ...t.errors, invalid: t.booking.errors.invalid, demo: t.demo.note }} />;
   return (
     <form className="form" action={action} noValidate style={{ maxWidth: 760 }}>
-      <Status state={state} ok={i.sent} t={{ ...t.errors, invalid: t.booking.errors.invalid }} />
+      <Status state={state} ok={i.sent} t={{ ...t.errors, invalid: t.booking.errors.invalid, demo: t.demo.note }} />
       <label className="field full">
         {i.topic}
         <select name="topic" defaultValue={val(state, "topic")} aria-invalid={has(state, "topic")}>
@@ -84,10 +90,10 @@ export function QuoteForm({
   );
 }
 
-export function PartnerForm({ t }: { t: Pick<Dictionary, "partner" | "common" | "errors" | "booking"> }) {
+export function PartnerForm({ t }: { t: Pick<Dictionary, "partner" | "common" | "errors" | "booking" | "demo"> }) {
   const [state, action, pending] = useActionState<FormState, FormData>(createProviderApplication, {});
   const p = t.partner;
-  const errs = { ...t.errors, invalid: t.booking.errors.invalid };
+  const errs = { ...t.errors, invalid: t.booking.errors.invalid, demo: t.demo.note };
   if (state.ok) return <Status state={state} ok={p.sent} t={errs} />;
   return (
     <form className="form" action={action} noValidate style={{ maxWidth: 760 }}>

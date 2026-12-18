@@ -190,6 +190,10 @@ const fr: Dictionary = {
     terms: "Conditions",
     privacy: "Vie privée",
   },
+  demo: {
+    banner: "Ceci est une démo avec des données d'exemple. Les réservations et formulaires ne sont pas enregistrés.",
+    note: "Démo : rien n'a été enregistré et aucun e-mail n'a été envoyé.",
+  },
   errors: { required: "Obligatoire", email: "Saisissez une adresse e-mail valide", generic: "Une erreur s'est produite. Veuillez réessayer." },
 };
 

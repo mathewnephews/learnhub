@@ -31,7 +31,7 @@ export default async function InCompany({ params }: PageProps<"/[lang]/in-compan
           <QuoteForm
             lang={lang}
             topics={courses.map((c) => c.title)}
-            t={{ inCompany: t.inCompany, common: t.common, errors: t.errors, booking: t.booking }}
+            t={{ inCompany: t.inCompany, common: t.common, errors: t.errors, booking: t.booking, demo: t.demo }}
           />
         </div>
       </section>

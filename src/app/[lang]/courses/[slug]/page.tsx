@@ -4,7 +4,14 @@ import { notFound } from "next/navigation";
 import { OfferPicker } from "@/components/OfferPicker";
 import { hasLocale } from "@/i18n/config";
 import { getDictionary } from "@/i18n/dictionaries";
-import { getCategories, getCourse } from "@/lib/catalog";
+import { getCategories, getCourse, getCourseSlugs } from "@/lib/catalog";
+
+export async function generateStaticParams() {
+  return (await getCourseSlugs()).map((slug) => ({ slug }));
+}
+
+/** Re-render at most every 5 minutes so seats and dates stay fresh. */
+export const revalidate = 300;
 
 export async function generateMetadata({ params }: PageProps<"/[lang]/courses/[slug]">): Promise<Metadata> {
   const { lang, slug } = await params;

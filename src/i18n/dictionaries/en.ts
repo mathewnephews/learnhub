@@ -188,6 +188,10 @@ const en = {
     terms: "Terms",
     privacy: "Privacy",
   },
+  demo: {
+    banner: "This is a demo with sample data. Bookings and forms are not saved.",
+    note: "Demo: nothing was saved and no e-mail was sent.",
+  },
   errors: { required: "Required", email: "Enter a valid e-mail address", generic: "Something went wrong. Please try again." },
 };
 

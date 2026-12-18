@@ -4,6 +4,7 @@ import { db, schema as s } from "@/db";
 import { pick, type Locale } from "@/i18n/config";
 import { todayIso } from "@/i18n/format";
 import type { Country, CourseFormat, TeachLanguage } from "@/db/schema";
+import { filterCourses, type SearchFilters } from "./search";
 
 export type Category = { id: string; icon: string; name: string; desc: string };
 
@@ -96,54 +97,25 @@ async function loadCatalog(lang: Locale, courseSlug?: string): Promise<CourseInf
   return [...courses.values()];
 }
 
-export const nextDate = (o: OfferInfo[]) =>
-  o.flatMap((x) => x.sessions.filter((s) => s.seatsLeft > 0).map((s) => s.date)).sort()[0] as string | undefined;
-export const minPrice = (o: OfferInfo[]) => Math.min(...o.map((x) => x.priceCents));
-
-export type SearchFilters = {
-  q?: string;
-  category?: string;
-  country?: Country;
-  city?: string;
-  format?: CourseFormat;
-  language?: TeachLanguage;
-  maxEur?: number;
-  from?: string;
-  sort?: "date" | "price" | "name";
-};
+export { minPrice, nextDate } from "./search";
+export type { SearchFilters } from "./search";
 
 /** Courses that have at least one offer matching the filters; only matching offers are kept. */
 export async function searchCourses(lang: Locale, f: SearchFilters): Promise<CourseInfo[]> {
-  const all = await loadCatalog(lang);
-  const q = f.q?.trim().toLowerCase();
-  const offerOk = (o: OfferInfo) =>
-    (!f.country || o.country === f.country) &&
-    (!f.city || (f.city === "online" ? o.city === null : o.city === f.city)) &&
-    (!f.format || o.format === f.format) &&
-    (!f.language || o.language === f.language) &&
-    (!f.maxEur || o.priceCents <= f.maxEur * 100) &&
-    (!f.from || o.sessions.some((x) => x.date >= f.from!));
-
-  const list = all
-    .filter((c) => !f.category || c.categoryId === f.category)
-    .filter((c) => !q || `${c.title} ${c.summary}`.toLowerCase().includes(q))
-    .map((c) => ({ ...c, offers: c.offers.filter(offerOk) }))
-    .filter((c) => c.offers.length > 0);
-
-  const sort = f.sort ?? "date";
-  list.sort((a, b) =>
-    sort === "price"
-      ? minPrice(a.offers) - minPrice(b.offers)
-      : sort === "name"
-        ? a.title.localeCompare(b.title)
-        : (nextDate(a.offers) ?? "9999").localeCompare(nextDate(b.offers) ?? "9999"),
-  );
-  return list;
+  return filterCourses(await loadCatalog(lang), f);
 }
+
+/** The whole upcoming catalogue in one language. */
+export const getCatalog = (lang: Locale) => loadCatalog(lang);
 
 export async function getCourse(lang: Locale, slug: string) {
   const [c] = await loadCatalog(lang, slug);
   return c;
+}
+
+export async function getCourseSlugs() {
+  const rows = await db.select({ slug: s.courses.slug }).from(s.courses);
+  return rows.map((r) => r.slug);
 }
 
 export async function getCities() {

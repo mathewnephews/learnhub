@@ -1,11 +1,16 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { place } from "@/components/CourseCard";
+import { place } from "@/lib/search";
 import { hasLocale } from "@/i18n/config";
 import { getDictionary } from "@/i18n/dictionaries";
 import { day, plural } from "@/i18n/format";
 import { getBooking } from "@/lib/catalog";
+
+/** The static demo needs one page here; it shows "not found", since demo bookings aren't saved. */
+export function generateStaticParams() {
+  return process.env.STATIC_DEMO === "1" ? [{ ref: "demo" }] : [];
+}
 
 export async function generateMetadata({ params }: PageProps<"/[lang]/bookings/[ref]">): Promise<Metadata> {
   const { lang } = await params;

@@ -13,6 +13,8 @@ export type FormState = {
   ok?: boolean;
   error?: "invalid" | "seats" | "gone" | "generic";
   fields?: string[];
+  /** Set by the static demo, where nothing is saved. */
+  demo?: boolean;
   /** What the user typed, so the form can show it again after an error. */
   values?: Record<string, string>;
 };
@@ -117,7 +119,8 @@ export async function createBooking(_prev: FormState, fd: FormData): Promise<For
     return { error: "generic", values: echo(fd) };
   }
   // TODO: send confirmation e-mails to the customer and the provider.
-  revalidatePath(`/${lang}`);
+  // Seats changed: refresh the cached catalogue pages in every language.
+  revalidatePath("/[lang]", "layout");
   redirect(`/${lang}/bookings/${reference}`);
 }
 

@@ -1,3 +1,4 @@
+import Form from "next/form";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { CourseCard } from "@/components/CourseCard";
@@ -28,7 +29,7 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
           <div>
             <h1>{t.home.title}</h1>
             <p className="lead">{t.home.lead}</p>
-            <form className="searchbox" action={`/${lang}/courses`}>
+            <Form className="searchbox" action={`/${lang}/courses`}>
               <label className="field q">
                 {t.home.searchWhat}
                 <input name="q" placeholder={t.home.searchPlaceholder} />
@@ -56,7 +57,7 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
               <button className="btn blue" type="submit">
                 {t.home.search}
               </button>
-            </form>
+            </Form>
             <div className="facts">
               <div><b>{stats.courses}</b><span>{t.home.courseTypes}</span></div>
               <div><b>{stats.offers}</b><span>{t.home.offers}</span></div>

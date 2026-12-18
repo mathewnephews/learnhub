@@ -36,6 +36,11 @@ export default async function RootLayout({ children, params }: LayoutProps<"/[la
         />
       </head>
       <body>
+        {process.env.NEXT_PUBLIC_DEMO === "1" && (
+          <div className="demo-banner" role="note">
+            {t.demo.banner}
+          </div>
+        )}
         <Header lang={lang} t={t} />
         <main>{children}</main>
         <Footer lang={lang} t={t} />

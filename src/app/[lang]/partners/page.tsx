@@ -46,7 +46,7 @@ export default async function Partners({ params }: PageProps<"/[lang]/partners">
       <section className="band paleband" id="apply">
         <div className="wrap">
           <h2>{p.formTitle}</h2>
-          <PartnerForm t={{ partner: p, common: t.common, errors: t.errors, booking: t.booking }} />
+          <PartnerForm t={{ partner: p, common: t.common, errors: t.errors, booking: t.booking, demo: t.demo }} />
         </div>
       </section>
     </>

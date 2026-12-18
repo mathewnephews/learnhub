@@ -1,10 +1,60 @@
 "use client";
 
+import Link from "next/link";
+import { useSearchParams } from "next/navigation";
 import { useActionState, useState } from "react";
 import { createBooking, type FormState } from "@/app/actions";
+import type { Country } from "@/db/schema";
 import type { Locale } from "@/i18n/config";
-import type { Dictionary } from "@/i18n/dictionaries";
-import { fill, money } from "@/i18n/format";
+import type { Dictionary } from "@/i18n/dictionaries/en";
+import { day, fill, money, plural } from "@/i18n/format";
+import type { OfferInfo } from "@/lib/catalog";
+import { place } from "@/lib/search";
+
+type StartProps = {
+  lang: Locale;
+  course: { slug: string; title: string; offers: OfferInfo[] };
+  vatRateBps: Record<Country, number>;
+  t: Pick<Dictionary, "booking" | "course" | "errors" | "common" | "done" | "search" | "demo">;
+};
+
+/** Reads the chosen session from the URL (?session=ID&n=SEATS) and shows the booking form. */
+export function BookingStart({ lang, course, vatRateBps, t }: StartProps) {
+  const sp = useSearchParams();
+  const id = Number(sp.get("session"));
+  const offer = course.offers.find((o) => o.sessions.some((s) => s.id === id));
+  const session = offer?.sessions.find((s) => s.id === id);
+  if (!offer || !session || session.seatsLeft <= 0) {
+    return (
+      <div className="alert" role="alert">
+        {t.booking.errors.gone}{" "}
+        <Link href={`/${lang}/courses/${course.slug}`}>{t.booking.back}</Link>
+      </div>
+    );
+  }
+  return (
+    <BookingForm
+      lang={lang}
+      sessionId={session.id}
+      seatsLeft={session.seatsLeft}
+      initialSeats={Number(sp.get("n")) || 1}
+      priceCents={offer.priceCents}
+      vatRateBps={vatRateBps[offer.country]}
+      t={t}
+      done={(n) => plural(t.done.text, n, { course: course.title, provider: offer.provider, date: day(session.date, lang, true), place: place(offer, t) })}
+      summary={
+        <>
+          <h3 style={{ margin: 0 }}>{course.title}</h3>
+          <div className="small">
+            {offer.provider}
+            <br />
+            {day(session.date, lang)} · {place(offer, t)} · {t.common.languages[offer.language]}
+          </div>
+        </>
+      }
+    />
+  );
+}
 
 type Props = {
   lang: Locale;
@@ -14,10 +64,12 @@ type Props = {
   priceCents: number;
   vatRateBps: number;
   summary: React.ReactNode;
-  t: Pick<Dictionary, "booking" | "course" | "errors">;
+  /** Confirmation text for the static demo, which shows the result in place. */
+  done: (seats: number) => string;
+  t: Pick<Dictionary, "booking" | "course" | "errors" | "done" | "demo">;
 };
 
-export function BookingForm({ lang, sessionId, seatsLeft, initialSeats, priceCents, vatRateBps, summary, t }: Props) {
+function BookingForm({ lang, sessionId, seatsLeft, initialSeats, priceCents, vatRateBps, summary, done, t }: Props) {
   const [state, action, pending] = useActionState<FormState, FormData>(createBooking, {});
   const [names, setNames] = useState<string[]>(() => Array(Math.max(1, Math.min(initialSeats, seatsLeft))).fill(""));
   const v = (f: string) => state.values?.[f];
@@ -25,6 +77,16 @@ export function BookingForm({ lang, sessionId, seatsLeft, initialSeats, priceCen
 
   const net = names.length * priceCents;
   const vat = Math.round((net * vatRateBps) / 10000);
+
+  if (state.ok) {
+    return (
+      <div className="success" role="status">
+        <h2>{t.done.title}</h2>
+        <p>{done(names.length)}</p>
+        {state.demo && <p className="small">{t.demo.note}</p>}
+      </div>
+    );
+  }
 
   return (
     <div className="layout side-right">

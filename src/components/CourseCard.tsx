@@ -2,7 +2,8 @@ import Link from "next/link";
 import type { Locale } from "@/i18n/config";
 import type { Dictionary } from "@/i18n/dictionaries";
 import { day, money, plural } from "@/i18n/format";
-import { minPrice, nextDate, type CourseInfo } from "@/lib/catalog";
+import type { CourseInfo } from "@/lib/catalog";
+import { minPrice, nextDate } from "@/lib/search";
 
 export function CourseCard({ c, lang, t, category }: { c: CourseInfo; lang: Locale; t: Dictionary; category?: string }) {
   const providers = new Set(c.offers.map((o) => o.provider)).size;
@@ -25,7 +26,4 @@ export function CourseCard({ c, lang, t, category }: { c: CourseInfo; lang: Loca
   );
 }
 
-/** Where an offer takes place, e.g. "Antwerpen, Belgium" or "Online". */
-export function place(o: { city: string | null; country: "BE" | "NL" }, t: Dictionary) {
-  return o.city ? `${o.city}, ${t.common.countries[o.country]}` : t.common.online;
-}
+export { place } from "@/lib/search";
