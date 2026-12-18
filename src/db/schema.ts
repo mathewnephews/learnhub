@@ -1,0 +1,171 @@
+import { sql } from "drizzle-orm";
+import { integer, sqliteTable, text, index, uniqueIndex } from "drizzle-orm/sqlite-core";
+
+/** Countries we operate in. */
+export type Country = "BE" | "NL";
+/** How a course is delivered. */
+export type CourseFormat = "classroom" | "online" | "blended";
+/** Teaching language of an offer. */
+export type TeachLanguage = "nl" | "fr" | "en";
+
+const createdAt = () =>
+  text("created_at")
+    .notNull()
+    .default(sql`(CURRENT_TIMESTAMP)`);
+
+/** Course categories, e.g. "Safety and VCA". Names are stored per site language. */
+export const categories = sqliteTable("categories", {
+  id: text("id").primaryKey(),
+  icon: text("icon").notNull(),
+  sortOrder: integer("sort_order").notNull().default(0),
+  nameNl: text("name_nl").notNull(),
+  nameFr: text("name_fr").notNull(),
+  nameEn: text("name_en").notNull(),
+  descNl: text("desc_nl").notNull(),
+  descFr: text("desc_fr").notNull(),
+  descEn: text("desc_en").notNull(),
+});
+
+/** Training companies that sell seats on the platform (partners). */
+export const providers = sqliteTable("providers", {
+  id: integer("id").primaryKey({ autoIncrement: true }),
+  slug: text("slug").notNull().unique(),
+  name: text("name").notNull(),
+  country: text("country").$type<Country>().notNull(),
+  website: text("website"),
+  email: text("email").notNull(),
+  /** Commission the platform keeps on each booking, in basis points (1500 = 15%). */
+  commissionBps: integer("commission_bps").notNull().default(1500),
+  verified: integer("verified", { mode: "boolean" }).notNull().default(false),
+  createdAt: createdAt(),
+});
+
+/** A course type, e.g. "VCA Basic". Several providers can offer the same course. */
+export const courses = sqliteTable(
+  "courses",
+  {
+    id: integer("id").primaryKey({ autoIncrement: true }),
+    slug: text("slug").notNull().unique(),
+    categoryId: text("category_id")
+      .notNull()
+      .references(() => categories.id),
+    titleNl: text("title_nl").notNull(),
+    titleFr: text("title_fr").notNull(),
+    titleEn: text("title_en").notNull(),
+    summaryNl: text("summary_nl").notNull(),
+    summaryFr: text("summary_fr").notNull(),
+    summaryEn: text("summary_en").notNull(),
+    durationNl: text("duration_nl").notNull(),
+    durationFr: text("duration_fr").notNull(),
+    durationEn: text("duration_en").notNull(),
+    certificateNl: text("certificate_nl").notNull(),
+    certificateFr: text("certificate_fr").notNull(),
+    certificateEn: text("certificate_en").notNull(),
+  },
+  (t) => [index("courses_category_idx").on(t.categoryId)],
+);
+
+/** One provider's offer for a course: where, how, in which language and at what price. */
+export const offers = sqliteTable(
+  "offers",
+  {
+    id: integer("id").primaryKey({ autoIncrement: true }),
+    courseId: integer("course_id")
+      .notNull()
+      .references(() => courses.id, { onDelete: "cascade" }),
+    providerId: integer("provider_id")
+      .notNull()
+      .references(() => providers.id, { onDelete: "cascade" }),
+    /** City name, or null for online offers. */
+    city: text("city"),
+    country: text("country").$type<Country>().notNull(),
+    format: text("format").$type<CourseFormat>().notNull(),
+    language: text("language").$type<TeachLanguage>().notNull(),
+    /** Price per participant in euro cents, excluding VAT. */
+    priceCents: integer("price_cents").notNull(),
+    active: integer("active", { mode: "boolean" }).notNull().default(true),
+  },
+  (t) => [index("offers_course_idx").on(t.courseId), index("offers_provider_idx").on(t.providerId)],
+);
+
+/** A dated session of an offer with a limited number of seats. */
+export const sessions = sqliteTable(
+  "sessions",
+  {
+    id: integer("id").primaryKey({ autoIncrement: true }),
+    offerId: integer("offer_id")
+      .notNull()
+      .references(() => offers.id, { onDelete: "cascade" }),
+    /** Start date as YYYY-MM-DD (local date at the venue). */
+    startDate: text("start_date").notNull(),
+    seatsTotal: integer("seats_total").notNull(),
+    seatsTaken: integer("seats_taken").notNull().default(0),
+  },
+  (t) => [index("sessions_offer_idx").on(t.offerId), index("sessions_date_idx").on(t.startDate)],
+);
+
+/** A company's booking of one or more seats in a session. */
+export const bookings = sqliteTable(
+  "bookings",
+  {
+    id: integer("id").primaryKey({ autoIncrement: true }),
+    reference: text("reference").notNull(),
+    sessionId: integer("session_id")
+      .notNull()
+      .references(() => sessions.id),
+    companyName: text("company_name").notNull(),
+    vatNumber: text("vat_number"),
+    contactName: text("contact_name").notNull(),
+    email: text("email").notNull(),
+    phone: text("phone"),
+    purchaseOrder: text("purchase_order"),
+    seats: integer("seats").notNull(),
+    unitPriceCents: integer("unit_price_cents").notNull(),
+    vatRateBps: integer("vat_rate_bps").notNull(),
+    /** Site language the customer booked in, used for e-mails. */
+    locale: text("locale").$type<TeachLanguage>().notNull(),
+    status: text("status").$type<"confirmed" | "cancelled">().notNull().default("confirmed"),
+    createdAt: createdAt(),
+  },
+  (t) => [uniqueIndex("bookings_reference_idx").on(t.reference)],
+);
+
+export const participants = sqliteTable("participants", {
+  id: integer("id").primaryKey({ autoIncrement: true }),
+  bookingId: integer("booking_id")
+    .notNull()
+    .references(() => bookings.id, { onDelete: "cascade" }),
+  fullName: text("full_name").notNull(),
+  email: text("email"),
+});
+
+/** Requests for training at the customer's own site, sent to matching providers. */
+export const quoteRequests = sqliteTable("quote_requests", {
+  id: integer("id").primaryKey({ autoIncrement: true }),
+  topic: text("topic").notNull(),
+  participants: integer("participants").notNull(),
+  period: text("period"),
+  postcode: text("postcode").notNull(),
+  country: text("country").$type<Country>().notNull(),
+  language: text("language").$type<TeachLanguage>().notNull(),
+  notes: text("notes"),
+  companyName: text("company_name").notNull(),
+  email: text("email").notNull(),
+  status: text("status").$type<"new" | "sent" | "closed">().notNull().default("new"),
+  createdAt: createdAt(),
+});
+
+/** Training providers who apply to join the platform. */
+export const providerApplications = sqliteTable("provider_applications", {
+  id: integer("id").primaryKey({ autoIncrement: true }),
+  organisation: text("organisation").notNull(),
+  website: text("website"),
+  contactName: text("contact_name").notNull(),
+  email: text("email").notNull(),
+  country: text("country").$type<Country>().notNull(),
+  topics: text("topics"),
+  courseCount: integer("course_count"),
+  recognitions: text("recognitions"),
+  status: text("status").$type<"new" | "approved" | "rejected">().notNull().default("new"),
+  createdAt: createdAt(),
+});
