@@ -43,6 +43,13 @@
       "when": 1797601374896,
       "tag": "0005_payments",
       "breakpoints": true
+    },
+    {
+      "idx": 6,
+      "version": "6",
+      "when": 1797602729697,
+      "tag": "0006_portals",
+      "breakpoints": true
     }
   ]
 }

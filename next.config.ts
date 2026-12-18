@@ -11,6 +11,8 @@ const nextConfig: NextConfig = {
   // libSQL ships native bindings for local SQLite files; keep it out of the bundle.
   serverExternalPackages: ["@libsql/client", "libsql"],
   env: { NEXT_PUBLIC_DEMO: demo ? "1" : "" },
+  // Provider documents are uploaded through a server action (max 5 MB, see src/lib/files.ts).
+  experimental: { serverActions: { bodySizeLimit: "6mb" } },
   ...(demo && {
     output: "export",
     basePath,
@@ -25,7 +27,10 @@ const nextConfig: NextConfig = {
         as: "*.css",
       },
     },
-    ...(demo && { resolveAlias: { "@/app/actions": "./src/lib/demo-actions.ts" } }),
+    ...(demo && { resolveAlias: {
+        "@/app/actions": "./src/lib/demo-actions.ts",
+        "@/app/portal-actions": "./src/lib/demo-portal-actions.ts",
+      } }),
   },
 };
 

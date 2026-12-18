@@ -7,6 +7,7 @@ const nl: Dictionary = {
       "Zoek en vergelijk veiligheidsopleidingen en andere bedrijfsopleidingen van verschillende opleiders in Vlaanderen, Wallonië en Brussel. Boek meteen of vraag een incompany-offerte aan.",
   },
   nav: {
+    login: "Inloggen",
     find: "Opleiding zoeken",
     inCompany: "Incompany-opleiding",
     providers: "Voor opleiders",

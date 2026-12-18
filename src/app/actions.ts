@@ -13,10 +13,14 @@ import { commissionBps } from "@/lib/commercial";
 import { mail } from "@/lib/mail-templates";
 import { settlePayment, startPayment } from "@/lib/payments";
 import { sendMails, siteUrl } from "@/lib/mail";
+import { getViewer } from "@/lib/auth";
+import { linkParticipants } from "@/lib/portal/link";
 
 export type FormState = {
   ok?: boolean;
-  error?: "invalid" | "seats" | "gone" | "generic";
+  error?: "invalid" | "seats" | "gone" | "generic" | "file";
+  /** The form may be cleared (e.g. after adding a record). */
+  reset?: boolean;
   fields?: string[];
   /** Set by the static demo, where nothing is saved. */
   demo?: boolean;
@@ -78,14 +82,18 @@ export async function createBooking(_prev: FormState, fd: FormData): Promise<For
   if (!parsed.success) return invalid(parsed.error, fd);
   const d = parsed.data;
   const seats = d.participants.length;
+  // Bookings made while logged in to a company account show up in its portal.
+  const viewer = await getViewer();
+  const companyId = viewer?.role === "company" ? viewer.companyId : null;
 
   let booked: { reference: string; unitPriceCents: number | null; vatRateBps: number };
   try {
     booked = await db.transaction(async (tx) => {
       const [row] = await tx
-        .select({ offer: s.offers, session: s.sessions })
+        .select({ offer: s.offers, session: s.sessions, commissionBps: s.providers.commissionBps })
         .from(s.sessions)
         .innerJoin(s.offers, eq(s.sessions.offerId, s.offers.id))
+        .innerJoin(s.providers, eq(s.offers.providerId, s.providers.id))
         .where(eq(s.sessions.id, d.sessionId));
       if (!row || !row.offer.active) throw new BookingError("gone");
 
@@ -118,6 +126,8 @@ export async function createBooking(_prev: FormState, fd: FormData): Promise<For
           unitPriceCents: row.offer.priceCents,
           vatRateBps: vatRateBps[row.offer.country],
           locale: lang,
+          companyId,
+          commissionBps: row.commissionBps,
         })
         .returning({ id: s.bookings.id });
       await tx.insert(s.participants).values(d.participants.map((fullName) => ({ bookingId: booking.id, fullName })));
@@ -129,6 +139,7 @@ export async function createBooking(_prev: FormState, fd: FormData): Promise<For
     return { error: "generic", values: echo(fd) };
   }
   const { reference } = booked;
+  if (companyId) await linkParticipants(companyId).catch((e) => console.error("linkParticipants failed", e));
   await sendBookingMails(lang, reference, d);
 
   // Courses with a price are paid online; "price on request" bookings are invoiced later.
@@ -230,13 +241,15 @@ export async function createQuoteRequest(_prev: FormState, fd: FormData): Promis
   if (!parsed.success) return invalid(parsed.error, fd);
   const d = parsed.data;
   const token = newToken();
+  const viewer = await getViewer();
+  const companyId = viewer?.role === "company" ? viewer.companyId : null;
   try {
     const providers = await matchingProviders(d.topic);
     const invites = providers.map((p) => ({ ...p, token: newToken() }));
     await db.transaction(async (tx) => {
       const [req] = await tx
         .insert(s.quoteRequests)
-        .values({ ...d, token, locale: lang, status: invites.length ? "sent" : "new" })
+        .values({ ...d, token, locale: lang, companyId, status: invites.length ? "sent" : "new" })
         .returning({ id: s.quoteRequests.id });
       if (invites.length)
         await tx.insert(s.quoteInvites).values(invites.map((i) => ({ requestId: req.id, providerId: i.id, token: i.token })));

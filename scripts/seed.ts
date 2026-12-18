@@ -247,7 +247,16 @@ const slugify = (t: string) =>
 async function main() {
   const data = JSON.parse(readFileSync("seed/mcl.json", "utf8")) as { importedAt: string; courses: McCourse[] };
 
-  // Start from an empty database: this also removes bookings and their participants.
+  // Start from an empty database: this also removes bookings, accounts and portal data.
+  await db.delete(s.userSessions);
+  await db.delete(s.loginTokens);
+  await db.delete(s.users);
+  await db.delete(s.invoices);
+  await db.delete(s.complaints);
+  await db.delete(s.providerDocuments);
+  await db.delete(s.quotes);
+  await db.delete(s.quoteInvites);
+  await db.delete(s.quoteRequests);
   await db.delete(s.participants);
   await db.delete(s.bookings);
   await db.delete(s.sessions);
@@ -255,6 +264,9 @@ async function main() {
   await db.delete(s.courses);
   await db.delete(s.providers);
   await db.delete(s.categories);
+  await db.delete(s.employees);
+  await db.delete(s.companies);
+  await db.delete(s.providerApplications);
 
   await db.insert(s.categories).values(
     categories.map((c, i) => ({

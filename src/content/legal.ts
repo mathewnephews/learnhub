@@ -12,7 +12,7 @@ type Section = { h: string; p: string[] };
 type Doc = { title: string; intro: string; sections: Section[] };
 
 /** The company that runs Upwise and invoices bookings. The address is still to be filled in. */
-const OPERATOR = {
+export const OPERATOR = {
   nl: "MCL Opleidingen, [adres], ondernemingsnummer BE 0846.532.757",
   fr: "MCL Opleidingen, [adresse], numéro d'entreprise BE 0846.532.757",
   en: "MCL Opleidingen, [address], enterprise number BE 0846.532.757",

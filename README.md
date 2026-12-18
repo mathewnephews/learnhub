@@ -18,6 +18,18 @@ The site is available in Dutch (`/nl`), French (`/fr`) and English (`/en`).
 - **Info pages** (`/[lang]/info/terms`, `privacy`, `ranking`): draft terms, privacy statement and how offers are ranked, in `src/content/legal.ts`. They need a lawyer's review and the operator's company details before launch.
 - **In-company quote request** (`/[lang]/in-company`) and **provider application** (`/[lang]/partners`). Both are stored in the database.
 
+### Portals (login with an e-mail link)
+
+Users log in at `/[lang]/login` with a one-time link sent by e-mail (no passwords, `src/lib/auth.ts`). Each user has one role and sees one portal:
+
+- **Provider portal** (`/[lang]/provider`): courses and prices per place, dates and seats, registrations with participant lists (and confirming the price of "price on request" bookings), in-company quote requests, proof documents for Upwise to check, the public profile, and subscription and commission with a monthly statement. This is the only place where subscription prices appear.
+- **Upwise admin** (`/[lang]/admin`, MCL Opleidingen): approve provider applications (creates the provider and e-mails a login link), put providers on or off the site, set plan and commission per provider, check documents, follow all bookings, create invoices from MCL to customers, commissions and payouts per provider and month (also as CSV), complaints, user accounts and the e-mail outbox.
+- **Company portal** (`/[lang]/account`): employees, bookings and in-company requests, training history per employee, invoices (print or save as PDF), questions and complaints, and company details. Bookings and quote requests made while logged in are linked to the company; participants with an employee's name are linked to that employee.
+
+Every page and server action checks the role and that the record belongs to the user's provider or company (`src/app/portal-actions.ts`). Uploaded documents are stored on disk (`UPLOAD_DIR`, default `data/uploads`) until object storage is chosen (`src/lib/files.ts`).
+
+Demo accounts (created by `npm run db:seed:demo`, all made-up data): `admin@example.com` (Upwise admin), `opleider@example.com` (MCL Opleidingen's provider portal) and `hr@example.com` (company "Voorbeeld NV"). In development without a mail service, the login link is shown on screen; set `LOGIN_LINK_ON_SCREEN=1` to allow that in a closed test on a server. The static demo has no logins: `/[lang]/login` links to each portal filled with the example data, and forms save nothing.
+
 Visitors to `/` are sent to their browser's language (or the one they picked before), with Dutch as the default.
 
 ## Markets, categories and terms
@@ -57,7 +69,7 @@ npm run dev               # http://localhost:3000
 
 The database lives in this repository as code:
 
-- `src/db/schema.ts`: tables (categories, providers, courses, offers, sessions, bookings, participants, quote requests, provider applications).
+- `src/db/schema.ts`: tables (categories, providers, courses, offers, sessions, bookings, participants, quote requests, provider applications, and for the portals: users, login tokens and sessions, companies, employees, provider documents, invoices, complaints).
 - `drizzle/`: SQL migrations generated from the schema.
 - `seed/mcl.json`: the training calendar of [MCL Opleidingen](https://mclopleidingen.be/opleidingskalender/) (courses, dates, places, free seats). `npm run import:mcl` downloads a fresh copy.
 - `scripts/seed.ts`: loads `seed/mcl.json` into the database. The calendar has no prices or descriptions, so offers are saved as "price on request" and each course gets a short description of its category. Durations come from the course name where it says so (for example "Heftruck 2 daagse"), and Code 95 modules are 7 hours.
@@ -70,7 +82,8 @@ The database file itself (`data/upwise.db`) is not committed. It's rebuilt from 
 | `npm run db:migrate` | Apply migrations to the database in `DATABASE_URL` |
 | `npm run import:mcl` | Download the latest MCL calendar into `seed/mcl.json` |
 | `npm run db:seed` | Wipe the database and load `seed/mcl.json` (this also deletes bookings) |
-| `npm run db:setup` | Migrate and seed |
+| `npm run db:seed:demo` | Add the demo accounts and example data for the portals (`scripts/seed-demo.ts`) |
+| `npm run db:setup` | Migrate, seed and add the demo data |
 | `npm run db:studio` | Browse the data in Drizzle Studio |
 
 ## Deploying
