@@ -1,5 +1,5 @@
 {
-  "name": "learnhub",
+  "name": "upwise",
   "version": "0.1.0",
   "private": true,
   "scripts": {
@@ -13,7 +13,8 @@
     "db:setup": "npm run db:migrate && npm run db:seed",
     "db:studio": "drizzle-kit studio",
     "typecheck": "next typegen && tsc --noEmit",
-    "build:demo": "STATIC_DEMO=1 next build && node scripts/demo-root.mjs"
+    "build:demo": "STATIC_DEMO=1 next build && node scripts/demo-root.mjs",
+    "import:mcl": "tsx scripts/import-mcl.ts"
   },
   "dependencies": {
     "@libsql/client": "^0.18.0",

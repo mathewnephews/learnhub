@@ -14,7 +14,7 @@ export async function generateMetadata({ params }: LayoutProps<"/[lang]">): Prom
   if (!hasLocale(lang)) return {};
   const t = getDictionary(lang);
   return {
-    title: { default: t.meta.title, template: "%s · LearnHub" },
+    title: { default: t.meta.title, template: "%s · Upwise" },
     description: t.meta.description,
     alternates: { languages: Object.fromEntries(locales.map((l) => [l, `/${l}`])) },
   };

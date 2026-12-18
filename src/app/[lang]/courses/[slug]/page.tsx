@@ -17,7 +17,7 @@ export async function generateMetadata({ params }: PageProps<"/[lang]/courses/[s
   const { lang, slug } = await params;
   if (!hasLocale(lang)) return {};
   const c = await getCourse(lang, slug);
-  return c ? { title: c.title, description: c.summary } : {};
+  return c ? { title: c.title, description: c.summary ?? undefined } : {};
 }
 
 export default async function CoursePage({ params }: PageProps<"/[lang]/courses/[slug]">) {
@@ -41,10 +41,11 @@ export default async function CoursePage({ params }: PageProps<"/[lang]/courses/
           )}
         </div>
         <h1 style={{ fontSize: "clamp(30px,4.4vw,46px)" }}>{c.title}</h1>
-        <p style={{ maxWidth: "42em" }}>{c.summary}</p>
+        {c.summary && <p style={{ maxWidth: "42em" }}>{c.summary}</p>}
         <div className="row" style={{ marginBottom: 22 }}>
-          <span className="tag">{c.duration}</span>
-          <span className="tag">{c.certificate}</span>
+          {[c.duration, c.certificate, c.code].filter(Boolean).map((x) => (
+            <span key={x} className="tag">{x}</span>
+          ))}
         </div>
         <OfferPicker
           lang={lang}

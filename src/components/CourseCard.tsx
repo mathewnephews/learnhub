@@ -13,12 +13,11 @@ export function CourseCard({ c, lang, t, category }: { c: CourseInfo; lang: Loca
       {category && <span className="mute small">{category}</span>}
       <h3>{c.title}</h3>
       <span className="small">
-        {c.duration}
-        {next && ` · ${t.search.next} ${day(next, lang)}`}
+        {[c.duration, next && `${t.search.next} ${day(next, lang)}`].filter(Boolean).join(" · ")}
       </span>
       <div className="row between">
-        <span className="price">
-          {t.search.fromPrice} {money(minPrice(c.offers), lang)} <small>{t.search.perPerson}</small>
+        <span className={minPrice(c.offers) === null ? "price quiet" : "price"}>
+          <PriceFrom offers={c.offers} lang={lang} t={t} />
         </span>
         <span className="tag">{plural(t.search.providersCount, providers)}</span>
       </div>
@@ -27,3 +26,14 @@ export function CourseCard({ c, lang, t, category }: { c: CourseInfo; lang: Loca
 }
 
 export { place } from "@/lib/search";
+
+/** "from €215 per person", or "Price on request" when no offer lists a price. */
+export function PriceFrom({ offers, lang, t }: { offers: CourseInfo["offers"]; lang: Locale; t: Pick<Dictionary, "search" | "common"> }) {
+  const p = minPrice(offers);
+  if (p === null) return <>{t.common.priceOnRequest}</>;
+  return (
+    <>
+      {t.search.fromPrice} {money(p, lang)} <small>{t.search.perPerson}</small>
+    </>
+  );
+}

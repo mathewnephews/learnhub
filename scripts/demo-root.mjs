@@ -8,7 +8,7 @@ const html = `<!DOCTYPE html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>LearnHub</title>
+<title>Upwise</title>
 <meta name="robots" content="noindex">
 <script>
   (function () {

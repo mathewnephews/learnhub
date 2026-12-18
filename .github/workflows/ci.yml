@@ -22,4 +22,4 @@ jobs:
       - name: Static demo builds too
         run: npm run build:demo
         env:
-          BASE_PATH: /trainhub
+          BASE_PATH: /${{ github.event.repository.name }}

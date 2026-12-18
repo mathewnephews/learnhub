@@ -6,6 +6,7 @@ import { CategoryIcon, HeroArt } from "@/components/Icons";
 import { hasLocale } from "@/i18n/config";
 import { getDictionary } from "@/i18n/dictionaries";
 import { getCategories, getCities, getStats, searchCourses } from "@/lib/catalog";
+import { regions } from "@/lib/markets";
 
 /** Re-render at most every 5 minutes so counts and dates stay fresh. */
 export const revalidate = 300;
@@ -21,12 +22,15 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
     searchCourses(lang, { sort: "date" }),
   ]);
   const catName = Object.fromEntries(cats.map((c) => [c.id, c.name]));
+  // Categories without upcoming courses stay hidden until a provider adds some.
+  const usedCats = cats.filter((c) => soon.some((x) => x.categoryId === c.id));
 
   return (
     <>
       <section className="hero band">
         <div className="wrap">
           <div>
+            <p className="eyebrow">{t.home.slogan}</p>
             <h1>{t.home.title}</h1>
             <p className="lead">{t.home.lead}</p>
             <Form className="searchbox" action={`/${lang}/courses`}>
@@ -39,10 +43,10 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
                 <select name="city" defaultValue="">
                   <option value="">{t.search.allLocations}</option>
                   <option value="online">{t.common.online}</option>
-                  {(["BE", "NL"] as const).map((c) => (
-                    <optgroup key={c} label={t.common.countries[c]}>
+                  {regions.filter((r) => cities.some((x) => x.region === r)).map((r) => (
+                    <optgroup key={r} label={t.common.regions[r]}>
                       {cities
-                        .filter((x) => x.country === c)
+                        .filter((x) => x.region === r)
                         .map((x) => (
                           <option key={x.city}>{x.city}</option>
                         ))}
@@ -72,7 +76,7 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
         <div className="wrap">
           <h2>{t.home.categories}</h2>
           <div className="cats">
-            {cats.map((c) => (
+            {usedCats.map((c) => (
               <Link key={c.id} className="cat" href={`/${lang}/courses?category=${c.id}`}>
                 <CategoryIcon name={c.icon} />
                 <span>{c.name}</span>

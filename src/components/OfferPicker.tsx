@@ -4,7 +4,7 @@ import Link from "next/link";
 import { useState } from "react";
 import type { Locale } from "@/i18n/config";
 import type { Dictionary } from "@/i18n/dictionaries";
-import { day, fill, money, plural } from "@/i18n/format";
+import { day, money, plural } from "@/i18n/format";
 import type { OfferInfo } from "@/lib/catalog";
 
 type Props = {
@@ -18,7 +18,8 @@ export function OfferPicker({ lang, slug, offers, t }: Props) {
   const first = offers.flatMap((o) => o.sessions.filter((s) => s.seatsLeft > 0).map((s) => ({ o: o.id, s: s.id })))[0];
   const [sel, setSel] = useState(first);
   const [n, setN] = useState(1);
-  const lowest = Math.min(...offers.map((o) => o.priceCents));
+  const prices = offers.map((o) => o.priceCents).filter((p): p is number => p !== null);
+  const lowest = prices.length > 1 ? Math.min(...prices) : null;
 
   const offer = offers.find((o) => o.id === sel?.o);
   const session = offer?.sessions.find((s) => s.id === sel?.s);
@@ -32,8 +33,6 @@ export function OfferPicker({ lang, slug, offers, t }: Props) {
         <h2 style={{ fontSize: 26 }}>{plural(t.course.compareTitle, offers.length)}</h2>
         <div style={{ display: "grid", gap: 14 }}>
           {offers.map((o) => {
-            const next = o.sessions[0];
-            const pct = next ? Math.round(((next.seatsTotal - next.seatsLeft) / next.seatsTotal) * 100) : 0;
             return (
               <div key={o.id} className={`offer${o.id === sel?.o ? " selected" : ""}`}>
                 <div className="row between">
@@ -44,8 +43,14 @@ export function OfferPicker({ lang, slug, offers, t }: Props) {
                     </span>
                   </div>
                   <div className="price">
-                    {money(o.priceCents, lang)} <small>{t.search.perPerson}, {t.common.exclVat}</small>
-                    {o.priceCents === lowest && offers.length > 1 && (
+                    {o.priceCents === null ? (
+                      <small>{t.common.priceOnRequest}</small>
+                    ) : (
+                      <>
+                        {money(o.priceCents, lang)} <small>{t.search.perPerson}, {t.common.exclVat}</small>
+                      </>
+                    )}
+                    {o.priceCents !== null && o.priceCents === lowest && (
                       <div><span className="tag sun">{t.course.lowest}</span></div>
                     )}
                   </div>
@@ -71,8 +76,6 @@ export function OfferPicker({ lang, slug, offers, t }: Props) {
                         </button>
                       ))}
                     </div>
-                    <div className="bar" aria-hidden="true"><i style={{ width: `${pct}%` }} /></div>
-                    <span className="small mute">{fill(t.course.full, { pct })}</span>
                   </>
                 )}
               </div>
@@ -98,10 +101,16 @@ export function OfferPicker({ lang, slug, offers, t }: Props) {
                 <button type="button" className="btn ghost" aria-label={t.course.more} disabled={seats >= max} onClick={() => setN(Math.min(max, seats + 1))}>+</button>
               </div>
             </div>
-            <div className="line"><span>{seats} × {money(offer.priceCents, lang)}</span><span>{money(seats * offer.priceCents, lang)}</span></div>
-            <div className="line small mute"><span>{t.course.platformFee}</span><span>{money(0, lang)}</span></div>
-            <div className="line tot"><span>{t.course.total}</span><span>{money(seats * offer.priceCents, lang)}</span></div>
-            <span className="small mute">{t.common.exclVat} · {plural(t.common.seatsLeft, max)}</span>
+            {offer.priceCents === null ? (
+              <p className="small mute" style={{ margin: 0 }}>{t.course.priceNote}</p>
+            ) : (
+              <>
+                <div className="line"><span>{seats} × {money(offer.priceCents, lang)}</span><span>{money(seats * offer.priceCents, lang)}</span></div>
+                <div className="line small mute"><span>{t.course.platformFee}</span><span>{money(0, lang)}</span></div>
+                <div className="line tot"><span>{t.course.total}</span><span>{money(seats * offer.priceCents, lang)}</span></div>
+              </>
+            )}
+            <span className="small mute">{offer.priceCents !== null && `${t.common.exclVat} · `}{plural(t.common.seatsLeft, max)}</span>
             <Link className="btn blue" href={`/${lang}/courses/${slug}/book?session=${session.id}&n=${seats}`}>
               {plural(t.course.bookN, seats)}
             </Link>

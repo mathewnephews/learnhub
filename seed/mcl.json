@@ -1,0 +1,6327 @@
+{
+ "source": "https://mclopleidingen.be/opleidingskalender/",
+ "importedAt": "2026-12-18",
+ "courses": [
+  {
+   "category": "Code 95",
+   "title": "Code 95 Brandbestrijding C&D III - (MPM-087)",
+   "code": "ODB-1003562-001",
+   "sessions": [
+    {
+     "date": "2026-12-19",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 9,
+     "registrationId": "A2600000752"
+    },
+    {
+     "date": "2027-01-22",
+     "city": "Lummen",
+     "region": "Limburg",
+     "seatsLeft": 7,
+     "registrationId": "A2600002792"
+    },
+    {
+     "date": "2027-02-18",
+     "city": "Lier",
+     "region": "Antwerpen",
+     "seatsLeft": 14,
+     "registrationId": "A2600005243"
+    },
+    {
+     "date": "2027-03-18",
+     "city": "Borgloon",
+     "region": "Limburg",
+     "seatsLeft": 11,
+     "registrationId": "A2600002851"
+    },
+    {
+     "date": "2027-04-09",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 16,
+     "registrationId": "A2600002821"
+    },
+    {
+     "date": "2027-06-26",
+     "city": "Lier",
+     "region": "Antwerpen",
+     "seatsLeft": 16,
+     "registrationId": "A2600005326"
+    },
+    {
+     "date": "2027-08-20",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 17,
+     "registrationId": "A2600002833"
+    },
+    {
+     "date": "2027-12-22",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 16,
+     "registrationId": "A2600003439"
+    }
+   ]
+  },
+  {
+   "category": "Code 95",
+   "title": "EHBO Code 95 - (MPM-079) III",
+   "code": "ODB-1002704-001",
+   "sessions": [
+    {
+     "date": "2026-12-19",
+     "city": "Wortegem Petegem",
+     "region": "Oost-Vlaanderen",
+     "seatsLeft": 12,
+     "registrationId": "A2600003872"
+    },
+    {
+     "date": "2027-01-06",
+     "city": "Lier",
+     "region": "Antwerpen",
+     "seatsLeft": 9,
+     "registrationId": "A2600005230"
+    },
+    {
+     "date": "2027-01-21",
+     "city": "Lummen",
+     "region": "Limburg",
+     "seatsLeft": 9,
+     "registrationId": "A2600002791"
+    },
+    {
+     "date": "2027-01-23",
+     "city": "Lummen",
+     "region": "Limburg",
+     "seatsLeft": 16,
+     "registrationId": "A2600002798"
+    },
+    {
+     "date": "2027-01-28",
+     "city": "Antwerpen",
+     "region": "Antwerpen",
+     "seatsLeft": 9,
+     "registrationId": "A2600002911"
+    },
+    {
+     "date": "2027-02-12",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 16,
+     "registrationId": "A2600002816"
+    },
+    {
+     "date": "2027-02-13",
+     "city": "Borgloon",
+     "region": "Limburg",
+     "seatsLeft": 15,
+     "registrationId": "A2600002840"
+    },
+    {
+     "date": "2027-02-15",
+     "city": "Lokeren",
+     "region": "Oost-Vlaanderen",
+     "seatsLeft": 15,
+     "registrationId": "A2600003391"
+    },
+    {
+     "date": "2027-02-19",
+     "city": "Lier",
+     "region": "Antwerpen",
+     "seatsLeft": 15,
+     "registrationId": "A2600005245"
+    },
+    {
+     "date": "2027-02-25",
+     "city": "Antwerpen",
+     "region": "Antwerpen",
+     "seatsLeft": 8,
+     "registrationId": "A2600002922"
+    },
+    {
+     "date": "2027-03-11",
+     "city": "Antwerpen",
+     "region": "Antwerpen",
+     "seatsLeft": 7,
+     "registrationId": "A2600002928"
+    },
+    {
+     "date": "2027-03-17",
+     "city": "Borgloon",
+     "region": "Limburg",
+     "seatsLeft": 14,
+     "registrationId": "A2600002850"
+    },
+    {
+     "date": "2027-03-17",
+     "city": "Lier",
+     "region": "Antwerpen",
+     "seatsLeft": 17,
+     "registrationId": "A2600005250"
+    },
+    {
+     "date": "2027-03-23",
+     "city": "Zeebrugge",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 15,
+     "registrationId": "A2600003373"
+    },
+    {
+     "date": "2027-03-25",
+     "city": "Antwerpen",
+     "region": "Antwerpen",
+     "seatsLeft": 9,
+     "registrationId": "A2600002933"
+    },
+    {
+     "date": "2027-03-27",
+     "city": "Tienen",
+     "region": "Vlaams-Brabant",
+     "seatsLeft": 12,
+     "registrationId": "A2600002874"
+    },
+    {
+     "date": "2027-04-03",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 17,
+     "registrationId": "A2600002808"
+    },
+    {
+     "date": "2027-04-05",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 14,
+     "registrationId": "A2600002817"
+    },
+    {
+     "date": "2027-04-22",
+     "city": "Lummen",
+     "region": "Limburg",
+     "seatsLeft": 13,
+     "registrationId": "A2600002796"
+    },
+    {
+     "date": "2027-04-24",
+     "city": "Lier",
+     "region": "Antwerpen",
+     "seatsLeft": 14,
+     "registrationId": "A2600005263"
+    },
+    {
+     "date": "2027-04-29",
+     "city": "Antwerpen",
+     "region": "Antwerpen",
+     "seatsLeft": 13,
+     "registrationId": "A2600002938"
+    },
+    {
+     "date": "2027-05-13",
+     "city": "Lier",
+     "region": "Antwerpen",
+     "seatsLeft": 15,
+     "registrationId": "A2600005314"
+    },
+    {
+     "date": "2027-05-27",
+     "city": "Antwerpen",
+     "region": "Antwerpen",
+     "seatsLeft": 16,
+     "registrationId": "A2600002943"
+    },
+    {
+     "date": "2027-06-08",
+     "city": "Lokeren",
+     "region": "Oost-Vlaanderen",
+     "seatsLeft": 15,
+     "registrationId": "A2600003396"
+    },
+    {
+     "date": "2027-06-10",
+     "city": "Borgloon",
+     "region": "Limburg",
+     "seatsLeft": 11,
+     "registrationId": "A2600002870"
+    },
+    {
+     "date": "2027-06-19",
+     "city": "Lummen",
+     "region": "Limburg",
+     "seatsLeft": 19,
+     "registrationId": "A2600002803"
+    },
+    {
+     "date": "2027-06-25",
+     "city": "Antwerpen",
+     "region": "Antwerpen",
+     "seatsLeft": 11,
+     "registrationId": "A2600002995"
+    },
+    {
+     "date": "2027-06-28",
+     "city": "Zeebrugge",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 13,
+     "registrationId": "A2600003378"
+    },
+    {
+     "date": "2027-07-08",
+     "city": "Lier",
+     "region": "Antwerpen",
+     "seatsLeft": 17,
+     "registrationId": "A2600005342"
+    },
+    {
+     "date": "2027-07-17",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 15,
+     "registrationId": "A2600002811"
+    },
+    {
+     "date": "2027-07-28",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 19,
+     "registrationId": "A2600002824"
+    },
+    {
+     "date": "2027-08-19",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 16,
+     "registrationId": "A2600002831"
+    },
+    {
+     "date": "2027-09-10",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 14,
+     "registrationId": "A2600003418"
+    },
+    {
+     "date": "2027-09-22",
+     "city": "Lokeren",
+     "region": "Oost-Vlaanderen",
+     "seatsLeft": 13,
+     "registrationId": "A2600003401"
+    },
+    {
+     "date": "2027-10-12",
+     "city": "Zeebrugge",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 15,
+     "registrationId": "A2600003383"
+    },
+    {
+     "date": "2027-10-15",
+     "city": "Lummen",
+     "region": "Limburg",
+     "seatsLeft": 11,
+     "registrationId": "A2600003498"
+    },
+    {
+     "date": "2027-10-22",
+     "city": "Antwerpen",
+     "region": "Antwerpen",
+     "seatsLeft": 11,
+     "registrationId": "A2600003001"
+    },
+    {
+     "date": "2027-10-30",
+     "city": "Wortegem Petegem",
+     "region": "Oost-Vlaanderen",
+     "seatsLeft": 16,
+     "registrationId": "A2600003880"
+    },
+    {
+     "date": "2027-11-19",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 12,
+     "registrationId": "A2600003429"
+    },
+    {
+     "date": "2027-12-03",
+     "city": "Antwerpen",
+     "region": "Antwerpen",
+     "seatsLeft": 11,
+     "registrationId": "A2600003006"
+    },
+    {
+     "date": "2027-12-14",
+     "city": "Lokeren",
+     "region": "Oost-Vlaanderen",
+     "seatsLeft": 15,
+     "registrationId": "A2600003406"
+    },
+    {
+     "date": "2027-12-23",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 15,
+     "registrationId": "A2600003441"
+    }
+   ]
+  },
+  {
+   "category": "Code 95",
+   "title": "Ecodriving individueel C - (MPM-035) I",
+   "code": "ODB-0000171-008",
+   "sessions": [
+    {
+     "date": "2026-12-19",
+     "city": "Tienen",
+     "region": "Vlaams-Brabant",
+     "seatsLeft": 8,
+     "registrationId": "A2600002478"
+    },
+    {
+     "date": "2027-01-09",
+     "city": "Lier",
+     "region": "Antwerpen",
+     "seatsLeft": 12,
+     "registrationId": "A2600005232"
+    },
+    {
+     "date": "2027-01-18",
+     "city": "Lummen",
+     "region": "Limburg",
+     "seatsLeft": 3,
+     "registrationId": "A2600002788"
+    },
+    {
+     "date": "2027-01-25",
+     "city": "Antwerpen",
+     "region": "Antwerpen",
+     "seatsLeft": 8,
+     "registrationId": "A2600002907"
+    },
+    {
+     "date": "2027-01-26",
+     "city": "Lokeren",
+     "region": "Oost-Vlaanderen",
+     "seatsLeft": 13,
+     "registrationId": "A2600003390"
+    },
+    {
+     "date": "2027-02-08",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 12,
+     "registrationId": "A2600002812"
+    },
+    {
+     "date": "2027-02-15",
+     "city": "Steenokkerzeel",
+     "region": "Vlaams-Brabant",
+     "seatsLeft": 7,
+     "registrationId": "A2600004004"
+    },
+    {
+     "date": "2027-02-15",
+     "city": "Lier",
+     "region": "Antwerpen",
+     "seatsLeft": 10,
+     "registrationId": "A2600005240"
+    },
+    {
+     "date": "2027-02-22",
+     "city": "Antwerpen",
+     "region": "Antwerpen",
+     "seatsLeft": 9,
+     "registrationId": "A2600002919"
+    },
+    {
+     "date": "2027-02-27",
+     "city": "Tienen",
+     "region": "Vlaams-Brabant",
+     "seatsLeft": 11,
+     "registrationId": "A2600002873"
+    },
+    {
+     "date": "2027-03-06",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 14,
+     "registrationId": "A2600002807"
+    },
+    {
+     "date": "2027-03-08",
+     "city": "Antwerpen",
+     "region": "Antwerpen",
+     "seatsLeft": 8,
+     "registrationId": "A2600002925"
+    },
+    {
+     "date": "2027-03-15",
+     "city": "Borgloon",
+     "region": "Limburg",
+     "seatsLeft": 12,
+     "registrationId": "A2600002847"
+    },
+    {
+     "date": "2027-03-16",
+     "city": "Lier",
+     "region": "Antwerpen",
+     "seatsLeft": 13,
+     "registrationId": "A2600005249"
+    },
+    {
+     "date": "2027-03-22",
+     "city": "Antwerpen",
+     "region": "Antwerpen",
+     "seatsLeft": 8,
+     "registrationId": "A2600002930"
+    },
+    {
+     "date": "2027-03-27",
+     "city": "Wortegem Petegem",
+     "region": "Oost-Vlaanderen",
+     "seatsLeft": 6,
+     "registrationId": "A2600003875"
+    },
+    {
+     "date": "2027-04-06",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 16,
+     "registrationId": "A2600002818"
+    },
+    {
+     "date": "2027-04-14",
+     "city": "Lier",
+     "region": "Antwerpen",
+     "seatsLeft": 13,
+     "registrationId": "A2600005258"
+    },
+    {
+     "date": "2027-04-17",
+     "city": "Lummen",
+     "region": "Limburg",
+     "seatsLeft": 13,
+     "registrationId": "A2600002800"
+    },
+    {
+     "date": "2027-04-19",
+     "city": "Lummen",
+     "region": "Limburg",
+     "seatsLeft": 15,
+     "registrationId": "A2600002793"
+    },
+    {
+     "date": "2027-04-26",
+     "city": "Antwerpen",
+     "region": "Antwerpen",
+     "seatsLeft": 9,
+     "registrationId": "A2600002935"
+    },
+    {
+     "date": "2027-05-10",
+     "city": "Lokeren",
+     "region": "Oost-Vlaanderen",
+     "seatsLeft": 15,
+     "registrationId": "A2600003395"
+    },
+    {
+     "date": "2027-05-10",
+     "city": "Lier",
+     "region": "Antwerpen",
+     "seatsLeft": 10,
+     "registrationId": "A2600005311"
+    },
+    {
+     "date": "2027-05-15",
+     "city": "Borgloon",
+     "region": "Limburg",
+     "seatsLeft": 16,
+     "registrationId": "A2600002844"
+    },
+    {
+     "date": "2027-05-24",
+     "city": "Antwerpen",
+     "region": "Antwerpen",
+     "seatsLeft": 9,
+     "registrationId": "A2600002940"
+    },
+    {
+     "date": "2027-06-07",
+     "city": "Borgloon",
+     "region": "Limburg",
+     "seatsLeft": 11,
+     "registrationId": "A2600002867"
+    },
+    {
+     "date": "2027-06-14",
+     "city": "Zeebrugge",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 13,
+     "registrationId": "A2600003377"
+    },
+    {
+     "date": "2027-06-14",
+     "city": "Lier",
+     "region": "Antwerpen",
+     "seatsLeft": 13,
+     "registrationId": "A2600005320"
+    },
+    {
+     "date": "2027-06-21",
+     "city": "Antwerpen",
+     "region": "Antwerpen",
+     "seatsLeft": 9,
+     "registrationId": "A2600002992"
+    },
+    {
+     "date": "2027-07-05",
+     "city": "Lier",
+     "region": "Antwerpen",
+     "seatsLeft": 13,
+     "registrationId": "A2600005339"
+    },
+    {
+     "date": "2027-07-26",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 16,
+     "registrationId": "A2600002822"
+    },
+    {
+     "date": "2027-08-07",
+     "city": "Lier",
+     "region": "Antwerpen",
+     "seatsLeft": 10,
+     "registrationId": "A2600005350"
+    },
+    {
+     "date": "2027-08-10",
+     "city": "Lier",
+     "region": "Antwerpen",
+     "seatsLeft": 10,
+     "registrationId": "A2600005346"
+    },
+    {
+     "date": "2027-08-16",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 11,
+     "registrationId": "A2600002830"
+    },
+    {
+     "date": "2027-09-06",
+     "city": "Lokeren",
+     "region": "Oost-Vlaanderen",
+     "seatsLeft": 14,
+     "registrationId": "A2600003400"
+    },
+    {
+     "date": "2027-09-06",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 13,
+     "registrationId": "A2600003410"
+    },
+    {
+     "date": "2027-09-28",
+     "city": "Zeebrugge",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 13,
+     "registrationId": "A2600003382"
+    },
+    {
+     "date": "2027-10-11",
+     "city": "Lummen",
+     "region": "Limburg",
+     "seatsLeft": 10,
+     "registrationId": "A2600003494"
+    },
+    {
+     "date": "2027-10-18",
+     "city": "Antwerpen",
+     "region": "Antwerpen",
+     "seatsLeft": 9,
+     "registrationId": "A2600002997"
+    },
+    {
+     "date": "2027-11-15",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 13,
+     "registrationId": "A2600003422"
+    },
+    {
+     "date": "2027-11-27",
+     "city": "Wortegem Petegem",
+     "region": "Oost-Vlaanderen",
+     "seatsLeft": 9,
+     "registrationId": "A2600003881"
+    },
+    {
+     "date": "2027-11-29",
+     "city": "Antwerpen",
+     "region": "Antwerpen",
+     "seatsLeft": 9,
+     "registrationId": "A2600003002"
+    },
+    {
+     "date": "2027-11-30",
+     "city": "Lokeren",
+     "region": "Oost-Vlaanderen",
+     "seatsLeft": 13,
+     "registrationId": "A2600003405"
+    }
+   ]
+  },
+  {
+   "category": "Intern transport",
+   "title": "Heftruck 1 daagse",
+   "code": null,
+   "sessions": [
+    {
+     "date": "2026-12-21",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 3,
+     "registrationId": "A2500006940"
+    },
+    {
+     "date": "2026-12-28",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 6,
+     "registrationId": "A2500006942"
+    },
+    {
+     "date": "2027-01-04",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 0,
+     "registrationId": null
+    },
+    {
+     "date": "2027-01-11",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 5,
+     "registrationId": "A2600001673"
+    },
+    {
+     "date": "2027-01-11",
+     "city": "Zele",
+     "region": "Oost-Vlaanderen",
+     "seatsLeft": 7,
+     "registrationId": "A2600002566"
+    },
+    {
+     "date": "2027-01-13",
+     "city": "Kortrijk",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 1,
+     "registrationId": "A2600005497"
+    },
+    {
+     "date": "2027-01-18",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 2,
+     "registrationId": "A2600001674"
+    },
+    {
+     "date": "2027-01-21",
+     "city": "Zeebrugge",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 3,
+     "registrationId": "A2600003100"
+    },
+    {
+     "date": "2027-01-25",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 6,
+     "registrationId": "A2600001675"
+    },
+    {
+     "date": "2027-02-01",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 6,
+     "registrationId": "A2600001676"
+    },
+    {
+     "date": "2027-02-08",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 6,
+     "registrationId": "A2600001677"
+    },
+    {
+     "date": "2027-02-08",
+     "city": "Zeebrugge",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 1,
+     "registrationId": "A2600003101"
+    },
+    {
+     "date": "2027-02-15",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 8,
+     "registrationId": "A2600001678"
+    },
+    {
+     "date": "2027-02-15",
+     "city": "Zele",
+     "region": "Oost-Vlaanderen",
+     "seatsLeft": 8,
+     "registrationId": "A2600002568"
+    },
+    {
+     "date": "2027-02-16",
+     "city": "Kortrijk",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 4,
+     "registrationId": "A2600005501"
+    },
+    {
+     "date": "2027-02-22",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 6,
+     "registrationId": "A2600001679"
+    },
+    {
+     "date": "2027-02-22",
+     "city": "Zeebrugge",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 6,
+     "registrationId": "A2600003102"
+    },
+    {
+     "date": "2027-03-01",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 6,
+     "registrationId": "A2600001680"
+    },
+    {
+     "date": "2027-03-02",
+     "city": "Kortrijk",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 2,
+     "registrationId": "A2600005505"
+    },
+    {
+     "date": "2027-03-08",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 6,
+     "registrationId": "A2600001681"
+    },
+    {
+     "date": "2027-03-08",
+     "city": "Zele",
+     "region": "Oost-Vlaanderen",
+     "seatsLeft": 7,
+     "registrationId": "A2600002570"
+    },
+    {
+     "date": "2027-03-09",
+     "city": "Zeebrugge",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 3,
+     "registrationId": "A2600003103"
+    },
+    {
+     "date": "2027-03-15",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 6,
+     "registrationId": "A2600001682"
+    },
+    {
+     "date": "2027-03-15",
+     "city": "Kortrijk",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 5,
+     "registrationId": "A2600005506"
+    },
+    {
+     "date": "2027-03-22",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 6,
+     "registrationId": "A2600001683"
+    },
+    {
+     "date": "2027-03-22",
+     "city": "Zeebrugge",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 6,
+     "registrationId": "A2600003104"
+    },
+    {
+     "date": "2027-03-29",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 6,
+     "registrationId": "A2600001684"
+    },
+    {
+     "date": "2027-04-06",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 6,
+     "registrationId": "A2600001685"
+    },
+    {
+     "date": "2027-04-07",
+     "city": "Zele",
+     "region": "Oost-Vlaanderen",
+     "seatsLeft": 7,
+     "registrationId": "A2600002572"
+    },
+    {
+     "date": "2027-04-12",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 6,
+     "registrationId": "A2600001686"
+    },
+    {
+     "date": "2027-04-12",
+     "city": "Zeebrugge",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 3,
+     "registrationId": "A2600003105"
+    },
+    {
+     "date": "2027-04-19",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 6,
+     "registrationId": "A2600001687"
+    },
+    {
+     "date": "2027-04-19",
+     "city": "Kortrijk",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 4,
+     "registrationId": "A2600005518"
+    },
+    {
+     "date": "2027-04-26",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 6,
+     "registrationId": "A2600001688"
+    },
+    {
+     "date": "2027-04-29",
+     "city": "Zeebrugge",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 6,
+     "registrationId": "A2600003106"
+    },
+    {
+     "date": "2027-05-03",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 6,
+     "registrationId": "A2600001689"
+    },
+    {
+     "date": "2027-05-03",
+     "city": "Kortrijk",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 2,
+     "registrationId": "A2600005541"
+    },
+    {
+     "date": "2027-05-10",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 6,
+     "registrationId": "A2600001690"
+    },
+    {
+     "date": "2027-05-10",
+     "city": "Zele",
+     "region": "Oost-Vlaanderen",
+     "seatsLeft": 7,
+     "registrationId": "A2600002575"
+    },
+    {
+     "date": "2027-05-11",
+     "city": "Zeebrugge",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 3,
+     "registrationId": "A2600003107"
+    },
+    {
+     "date": "2027-05-17",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 6,
+     "registrationId": "A2600001691"
+    },
+    {
+     "date": "2027-05-18",
+     "city": "Kortrijk",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 4,
+     "registrationId": "A2600005520"
+    },
+    {
+     "date": "2027-05-25",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 6,
+     "registrationId": "A2600001692"
+    },
+    {
+     "date": "2027-05-25",
+     "city": "Zeebrugge",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 6,
+     "registrationId": "A2600003108"
+    },
+    {
+     "date": "2027-05-31",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 6,
+     "registrationId": "A2600001693"
+    },
+    {
+     "date": "2027-06-07",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 6,
+     "registrationId": "A2600001694"
+    },
+    {
+     "date": "2027-06-07",
+     "city": "Zele",
+     "region": "Oost-Vlaanderen",
+     "seatsLeft": 8,
+     "registrationId": "A2600002577"
+    },
+    {
+     "date": "2027-06-08",
+     "city": "Zeebrugge",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 3,
+     "registrationId": "A2600003109"
+    },
+    {
+     "date": "2027-06-14",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 6,
+     "registrationId": "A2600001695"
+    },
+    {
+     "date": "2027-06-21",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 6,
+     "registrationId": "A2600001696"
+    },
+    {
+     "date": "2027-06-22",
+     "city": "Zeebrugge",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 6,
+     "registrationId": "A2600003110"
+    },
+    {
+     "date": "2027-06-28",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 6,
+     "registrationId": "A2600001697"
+    },
+    {
+     "date": "2027-07-01",
+     "city": "Kortrijk",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 2,
+     "registrationId": "A2600005601"
+    },
+    {
+     "date": "2027-07-05",
+     "city": "Zeebrugge",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 3,
+     "registrationId": "A2600003111"
+    },
+    {
+     "date": "2027-07-07",
+     "city": "Kortrijk",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 5,
+     "registrationId": "A2600005524"
+    },
+    {
+     "date": "2027-07-13",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 2,
+     "registrationId": "A2600003625"
+    },
+    {
+     "date": "2027-08-09",
+     "city": "Zeebrugge",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 3,
+     "registrationId": "A2600003112"
+    },
+    {
+     "date": "2027-08-16",
+     "city": "Kortrijk",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 2,
+     "registrationId": "A2600005603"
+    },
+    {
+     "date": "2027-08-23",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 2,
+     "registrationId": "A2600003629"
+    },
+    {
+     "date": "2027-08-27",
+     "city": "Zeebrugge",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 6,
+     "registrationId": "A2600003113"
+    },
+    {
+     "date": "2027-08-30",
+     "city": "Kortrijk",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 4,
+     "registrationId": "A2600005526"
+    },
+    {
+     "date": "2027-09-06",
+     "city": "Zele",
+     "region": "Oost-Vlaanderen",
+     "seatsLeft": 8,
+     "registrationId": "A2600003757"
+    },
+    {
+     "date": "2027-09-09",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 2,
+     "registrationId": "A2600003633"
+    },
+    {
+     "date": "2027-09-09",
+     "city": "Kortrijk",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 2,
+     "registrationId": "A2600005607"
+    },
+    {
+     "date": "2027-09-13",
+     "city": "Zeebrugge",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 3,
+     "registrationId": "A2600003114"
+    },
+    {
+     "date": "2027-09-13",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 7,
+     "registrationId": "A2600003635"
+    },
+    {
+     "date": "2027-09-20",
+     "city": "Zeebrugge",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 6,
+     "registrationId": "A2600003115"
+    },
+    {
+     "date": "2027-09-20",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 4,
+     "registrationId": "A2600003638"
+    },
+    {
+     "date": "2027-09-27",
+     "city": "Kortrijk",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 5,
+     "registrationId": "A2600005528"
+    },
+    {
+     "date": "2027-09-28",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 3,
+     "registrationId": "A2600003640"
+    },
+    {
+     "date": "2027-10-04",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 5,
+     "registrationId": "A2600003642"
+    },
+    {
+     "date": "2027-10-06",
+     "city": "Zele",
+     "region": "Oost-Vlaanderen",
+     "seatsLeft": 6,
+     "registrationId": "A2600003758"
+    },
+    {
+     "date": "2027-10-11",
+     "city": "Zeebrugge",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 3,
+     "registrationId": "A2600003116"
+    },
+    {
+     "date": "2027-10-11",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 4,
+     "registrationId": "A2600003645"
+    },
+    {
+     "date": "2027-10-18",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 4,
+     "registrationId": "A2600003646"
+    },
+    {
+     "date": "2027-10-22",
+     "city": "Zeebrugge",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 6,
+     "registrationId": "A2600003117"
+    },
+    {
+     "date": "2027-10-25",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 2,
+     "registrationId": "A2600003649"
+    },
+    {
+     "date": "2027-10-25",
+     "city": "Kortrijk",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 5,
+     "registrationId": "A2600005530"
+    },
+    {
+     "date": "2027-11-08",
+     "city": "Zeebrugge",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 3,
+     "registrationId": "A2600003118"
+    },
+    {
+     "date": "2027-11-08",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 4,
+     "registrationId": "A2600003651"
+    },
+    {
+     "date": "2027-11-10",
+     "city": "Zele",
+     "region": "Oost-Vlaanderen",
+     "seatsLeft": 7,
+     "registrationId": "A2600003760"
+    },
+    {
+     "date": "2027-11-15",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 2,
+     "registrationId": "A2600003655"
+    },
+    {
+     "date": "2027-11-15",
+     "city": "Kortrijk",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 2,
+     "registrationId": "A2600005611"
+    },
+    {
+     "date": "2027-11-22",
+     "city": "Zeebrugge",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 6,
+     "registrationId": "A2600003119"
+    },
+    {
+     "date": "2027-11-29",
+     "city": "Kortrijk",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 5,
+     "registrationId": "A2600005532"
+    },
+    {
+     "date": "2027-12-06",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 4,
+     "registrationId": "A2600003660"
+    },
+    {
+     "date": "2027-12-09",
+     "city": "Zeebrugge",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 3,
+     "registrationId": "A2600003120"
+    },
+    {
+     "date": "2027-12-13",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 2,
+     "registrationId": "A2600003664"
+    },
+    {
+     "date": "2027-12-13",
+     "city": "Zele",
+     "region": "Oost-Vlaanderen",
+     "seatsLeft": 7,
+     "registrationId": "A2600003759"
+    },
+    {
+     "date": "2027-12-17",
+     "city": "Zeebrugge",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 6,
+     "registrationId": "A2600003121"
+    },
+    {
+     "date": "2027-12-22",
+     "city": "Kortrijk",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 4,
+     "registrationId": "A2600005534"
+    },
+    {
+     "date": "2027-12-27",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 4,
+     "registrationId": "A2600003666"
+    }
+   ]
+  },
+  {
+   "category": "Intern transport",
+   "title": "Heftruck 3 daagse",
+   "code": null,
+   "sessions": [
+    {
+     "date": "2026-12-21",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 0,
+     "registrationId": null
+    },
+    {
+     "date": "2027-01-18",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 1,
+     "registrationId": "A2600001704"
+    },
+    {
+     "date": "2027-02-15",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 2,
+     "registrationId": "A2600001705"
+    },
+    {
+     "date": "2027-03-15",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 3,
+     "registrationId": "A2600001706"
+    },
+    {
+     "date": "2027-04-19",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 3,
+     "registrationId": "A2600001707"
+    },
+    {
+     "date": "2027-05-17",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 3,
+     "registrationId": "A2600001708"
+    },
+    {
+     "date": "2027-06-21",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 3,
+     "registrationId": "A2600001709"
+    },
+    {
+     "date": "2027-11-22",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 2,
+     "registrationId": "A2600003656"
+    }
+   ]
+  },
+  {
+   "category": "Intern transport",
+   "title": "Reachtruck 1 daagse",
+   "code": null,
+   "sessions": [
+    {
+     "date": "2026-12-21",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 2,
+     "registrationId": "A2600001721"
+    },
+    {
+     "date": "2027-01-04",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 0,
+     "registrationId": null
+    },
+    {
+     "date": "2027-01-11",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 2,
+     "registrationId": "A2600001739"
+    },
+    {
+     "date": "2027-01-13",
+     "city": "Kortrijk",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 1,
+     "registrationId": "A2600005498"
+    },
+    {
+     "date": "2027-01-18",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 0,
+     "registrationId": null
+    },
+    {
+     "date": "2027-02-01",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 2,
+     "registrationId": "A2600001724"
+    },
+    {
+     "date": "2027-02-15",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 2,
+     "registrationId": "A2600001725"
+    },
+    {
+     "date": "2027-02-16",
+     "city": "Kortrijk",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 3,
+     "registrationId": "A2600005502"
+    },
+    {
+     "date": "2027-02-22",
+     "city": "Zeebrugge",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 2,
+     "registrationId": "A2600003122"
+    },
+    {
+     "date": "2027-03-01",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 2,
+     "registrationId": "A2600001726"
+    },
+    {
+     "date": "2027-03-15",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 2,
+     "registrationId": "A2600001727"
+    },
+    {
+     "date": "2027-03-15",
+     "city": "Kortrijk",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 4,
+     "registrationId": "A2600005507"
+    },
+    {
+     "date": "2027-03-22",
+     "city": "Zeebrugge",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 2,
+     "registrationId": "A2600003123"
+    },
+    {
+     "date": "2027-04-06",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 2,
+     "registrationId": "A2600001728"
+    },
+    {
+     "date": "2027-04-19",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 2,
+     "registrationId": "A2600001729"
+    },
+    {
+     "date": "2027-04-19",
+     "city": "Kortrijk",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 4,
+     "registrationId": "A2600005519"
+    },
+    {
+     "date": "2027-04-29",
+     "city": "Zeebrugge",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 2,
+     "registrationId": "A2600003124"
+    },
+    {
+     "date": "2027-05-03",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 2,
+     "registrationId": "A2600001730"
+    },
+    {
+     "date": "2027-05-17",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 2,
+     "registrationId": "A2600001731"
+    },
+    {
+     "date": "2027-05-18",
+     "city": "Kortrijk",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 3,
+     "registrationId": "A2600005521"
+    },
+    {
+     "date": "2027-05-25",
+     "city": "Zeebrugge",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 2,
+     "registrationId": "A2600003125"
+    },
+    {
+     "date": "2027-05-27",
+     "city": "Kortrijk",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 4,
+     "registrationId": "A2600005529"
+    },
+    {
+     "date": "2027-06-07",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 2,
+     "registrationId": "A2600001732"
+    },
+    {
+     "date": "2027-06-14",
+     "city": "Kortrijk",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 4,
+     "registrationId": "A2600005523"
+    },
+    {
+     "date": "2027-06-21",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 2,
+     "registrationId": "A2600001733"
+    },
+    {
+     "date": "2027-06-22",
+     "city": "Zeebrugge",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 2,
+     "registrationId": "A2600003126"
+    },
+    {
+     "date": "2027-07-01",
+     "city": "Kortrijk",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 2,
+     "registrationId": "A2600005602"
+    },
+    {
+     "date": "2027-07-07",
+     "city": "Kortrijk",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 3,
+     "registrationId": "A2600005525"
+    },
+    {
+     "date": "2027-07-13",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 2,
+     "registrationId": "A2600003626"
+    },
+    {
+     "date": "2027-08-16",
+     "city": "Kortrijk",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 2,
+     "registrationId": "A2600005604"
+    },
+    {
+     "date": "2027-08-23",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 2,
+     "registrationId": "A2600003630"
+    },
+    {
+     "date": "2027-08-27",
+     "city": "Zeebrugge",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 2,
+     "registrationId": "A2600003127"
+    },
+    {
+     "date": "2027-08-30",
+     "city": "Kortrijk",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 3,
+     "registrationId": "A2600005527"
+    },
+    {
+     "date": "2027-09-09",
+     "city": "Kortrijk",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 1,
+     "registrationId": "A2600005608"
+    },
+    {
+     "date": "2027-09-13",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 2,
+     "registrationId": "A2600003636"
+    },
+    {
+     "date": "2027-09-20",
+     "city": "Zeebrugge",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 2,
+     "registrationId": "A2600003128"
+    },
+    {
+     "date": "2027-10-04",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 2,
+     "registrationId": "A2600003643"
+    },
+    {
+     "date": "2027-10-22",
+     "city": "Zeebrugge",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 2,
+     "registrationId": "A2600003130"
+    },
+    {
+     "date": "2027-10-25",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 2,
+     "registrationId": "A2600003650"
+    },
+    {
+     "date": "2027-10-25",
+     "city": "Kortrijk",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 3,
+     "registrationId": "A2600005531"
+    },
+    {
+     "date": "2027-11-15",
+     "city": "Kortrijk",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 1,
+     "registrationId": "A2600005612"
+    },
+    {
+     "date": "2027-11-22",
+     "city": "Zeebrugge",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 2,
+     "registrationId": "A2600003131"
+    },
+    {
+     "date": "2027-11-29",
+     "city": "Kortrijk",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 3,
+     "registrationId": "A2600005533"
+    },
+    {
+     "date": "2027-12-13",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 1,
+     "registrationId": "A2600003665"
+    },
+    {
+     "date": "2027-12-17",
+     "city": "Zeebrugge",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 2,
+     "registrationId": "A2600003132"
+    },
+    {
+     "date": "2027-12-22",
+     "city": "Kortrijk",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 3,
+     "registrationId": "A2600005535"
+    }
+   ]
+  },
+  {
+   "category": "Intern transport",
+   "title": "Reachtruck 2 daagse",
+   "code": null,
+   "sessions": [
+    {
+     "date": "2026-12-21",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 0,
+     "registrationId": null
+    },
+    {
+     "date": "2027-01-18",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 1,
+     "registrationId": "A2600007740"
+    },
+    {
+     "date": "2027-01-21",
+     "city": "Zeebrugge",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 0,
+     "registrationId": null
+    },
+    {
+     "date": "2027-02-08",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 2,
+     "registrationId": "A2600001740"
+    },
+    {
+     "date": "2027-02-08",
+     "city": "Zeebrugge",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 2,
+     "registrationId": "A2600003089"
+    },
+    {
+     "date": "2027-03-02",
+     "city": "Kortrijk",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 3,
+     "registrationId": "A2600005504"
+    },
+    {
+     "date": "2027-03-08",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 2,
+     "registrationId": "A2600001741"
+    },
+    {
+     "date": "2027-03-09",
+     "city": "Zeebrugge",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 2,
+     "registrationId": "A2600003090"
+    },
+    {
+     "date": "2027-04-12",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 2,
+     "registrationId": "A2600001742"
+    },
+    {
+     "date": "2027-04-12",
+     "city": "Zeebrugge",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 2,
+     "registrationId": "A2600003091"
+    },
+    {
+     "date": "2027-05-03",
+     "city": "Kortrijk",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 3,
+     "registrationId": "A2600005539"
+    },
+    {
+     "date": "2027-05-10",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 2,
+     "registrationId": "A2600001744"
+    },
+    {
+     "date": "2027-05-11",
+     "city": "Zeebrugge",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 1,
+     "registrationId": "A2600003092"
+    },
+    {
+     "date": "2027-06-08",
+     "city": "Zeebrugge",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 2,
+     "registrationId": "A2600003093"
+    },
+    {
+     "date": "2027-06-14",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 2,
+     "registrationId": "A2600001745"
+    },
+    {
+     "date": "2027-07-01",
+     "city": "Kortrijk",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 2,
+     "registrationId": "A2600005599"
+    },
+    {
+     "date": "2027-07-05",
+     "city": "Zeebrugge",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 2,
+     "registrationId": "A2600003094"
+    },
+    {
+     "date": "2027-07-13",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 2,
+     "registrationId": "A2600003627"
+    },
+    {
+     "date": "2027-08-09",
+     "city": "Zeebrugge",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 2,
+     "registrationId": "A2600003095"
+    },
+    {
+     "date": "2027-08-16",
+     "city": "Kortrijk",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 3,
+     "registrationId": "A2600005600"
+    },
+    {
+     "date": "2027-09-09",
+     "city": "Kortrijk",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 3,
+     "registrationId": "A2600005606"
+    },
+    {
+     "date": "2027-09-13",
+     "city": "Zeebrugge",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 2,
+     "registrationId": "A2600003096"
+    },
+    {
+     "date": "2027-10-11",
+     "city": "Zeebrugge",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 2,
+     "registrationId": "A2600003097"
+    },
+    {
+     "date": "2027-11-08",
+     "city": "Zeebrugge",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 2,
+     "registrationId": "A2600003098"
+    },
+    {
+     "date": "2027-11-15",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 2,
+     "registrationId": "A2600003654"
+    },
+    {
+     "date": "2027-11-15",
+     "city": "Kortrijk",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 4,
+     "registrationId": "A2600005610"
+    },
+    {
+     "date": "2027-11-22",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 2,
+     "registrationId": "A2600003659"
+    },
+    {
+     "date": "2027-12-09",
+     "city": "Zeebrugge",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 2,
+     "registrationId": "A2600003099"
+    },
+    {
+     "date": "2027-12-13",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 2,
+     "registrationId": "A2600003663"
+    }
+   ]
+  },
+  {
+   "category": "Intern transport",
+   "title": "Reachtruck 3 daagse",
+   "code": null,
+   "sessions": [
+    {
+     "date": "2026-12-21",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 0,
+     "registrationId": null
+    },
+    {
+     "date": "2027-02-15",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 2,
+     "registrationId": "A2600001753"
+    },
+    {
+     "date": "2027-03-15",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 2,
+     "registrationId": "A2600001754"
+    },
+    {
+     "date": "2027-04-19",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 2,
+     "registrationId": "A2600001755"
+    },
+    {
+     "date": "2027-05-17",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 2,
+     "registrationId": "A2600001756"
+    },
+    {
+     "date": "2027-06-21",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 2,
+     "registrationId": "A2600001757"
+    },
+    {
+     "date": "2027-11-22",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 2,
+     "registrationId": "A2600003657"
+    }
+   ]
+  },
+  {
+   "category": "Veiligheid",
+   "title": "Werken met onafhankelijke adembescherming en perslucht",
+   "code": null,
+   "sessions": [
+    {
+     "date": "2026-12-21",
+     "city": "Bilzen",
+     "region": "Limburg",
+     "seatsLeft": 4,
+     "registrationId": "A2600004242"
+    },
+    {
+     "date": "2027-02-17",
+     "city": "Bilzen",
+     "region": "Limburg",
+     "seatsLeft": 3,
+     "registrationId": "A2600004245"
+    }
+   ]
+  },
+  {
+   "category": "Veiligheid",
+   "title": "Veiligheidswacht in besloten ruimte IS-007",
+   "code": null,
+   "sessions": [
+    {
+     "date": "2026-12-22",
+     "city": "Bilzen",
+     "region": "Limburg",
+     "seatsLeft": 4,
+     "registrationId": "A2600004243"
+    },
+    {
+     "date": "2027-02-10",
+     "city": "Bilzen",
+     "region": "Limburg",
+     "seatsLeft": 3,
+     "registrationId": "A2600008365"
+    },
+    {
+     "date": "2027-02-18",
+     "city": "Bilzen",
+     "region": "Limburg",
+     "seatsLeft": 4,
+     "registrationId": "A2600004246"
+    }
+   ]
+  },
+  {
+   "category": "Intern transport",
+   "title": "Hoogwerker bestuurder",
+   "code": null,
+   "sessions": [
+    {
+     "date": "2026-12-28",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 6,
+     "registrationId": "A2600008309"
+    },
+    {
+     "date": "2027-01-15",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 0,
+     "registrationId": null
+    },
+    {
+     "date": "2027-01-20",
+     "city": "Zele",
+     "region": "Oost-Vlaanderen",
+     "seatsLeft": 6,
+     "registrationId": "A2600002567"
+    },
+    {
+     "date": "2027-01-29",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 3,
+     "registrationId": "A2600003143"
+    },
+    {
+     "date": "2027-02-10",
+     "city": "Kortrijk",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 3,
+     "registrationId": "A2600005488"
+    },
+    {
+     "date": "2027-02-12",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 8,
+     "registrationId": "A2600003144"
+    },
+    {
+     "date": "2027-02-24",
+     "city": "Zele",
+     "region": "Oost-Vlaanderen",
+     "seatsLeft": 7,
+     "registrationId": "A2600002569"
+    },
+    {
+     "date": "2027-03-02",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 8,
+     "registrationId": "A2600003145"
+    },
+    {
+     "date": "2027-03-10",
+     "city": "Kortrijk",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 7,
+     "registrationId": "A2600005489"
+    },
+    {
+     "date": "2027-03-11",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 6,
+     "registrationId": "A2600003146"
+    },
+    {
+     "date": "2027-03-24",
+     "city": "Zele",
+     "region": "Oost-Vlaanderen",
+     "seatsLeft": 8,
+     "registrationId": "A2600002571"
+    },
+    {
+     "date": "2027-03-26",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 8,
+     "registrationId": "A2600003147"
+    },
+    {
+     "date": "2027-04-14",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 6,
+     "registrationId": "A2600003148"
+    },
+    {
+     "date": "2027-04-21",
+     "city": "Zele",
+     "region": "Oost-Vlaanderen",
+     "seatsLeft": 8,
+     "registrationId": "A2600002573"
+    },
+    {
+     "date": "2027-04-30",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 8,
+     "registrationId": "A2600003149"
+    },
+    {
+     "date": "2027-05-13",
+     "city": "Kortrijk",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 6,
+     "registrationId": "A2600005491"
+    },
+    {
+     "date": "2027-05-19",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 7,
+     "registrationId": "A2600003150"
+    },
+    {
+     "date": "2027-05-26",
+     "city": "Zele",
+     "region": "Oost-Vlaanderen",
+     "seatsLeft": 7,
+     "registrationId": "A2600002576"
+    },
+    {
+     "date": "2027-06-10",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 8,
+     "registrationId": "A2600003151"
+    },
+    {
+     "date": "2027-06-10",
+     "city": "Kortrijk",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 7,
+     "registrationId": "A2600005492"
+    },
+    {
+     "date": "2027-06-23",
+     "city": "Zele",
+     "region": "Oost-Vlaanderen",
+     "seatsLeft": 8,
+     "registrationId": "A2600002578"
+    },
+    {
+     "date": "2027-06-25",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 6,
+     "registrationId": "A2600003152"
+    },
+    {
+     "date": "2027-07-07",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 8,
+     "registrationId": "A2600003153"
+    },
+    {
+     "date": "2027-08-26",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 8,
+     "registrationId": "A2600003154"
+    },
+    {
+     "date": "2027-09-15",
+     "city": "Zele",
+     "region": "Oost-Vlaanderen",
+     "seatsLeft": 8,
+     "registrationId": "A2600003753"
+    },
+    {
+     "date": "2027-09-16",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 5,
+     "registrationId": "A2600003155"
+    },
+    {
+     "date": "2027-09-29",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 8,
+     "registrationId": "A2600003156"
+    },
+    {
+     "date": "2027-10-15",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 8,
+     "registrationId": "A2600003157"
+    },
+    {
+     "date": "2027-10-18",
+     "city": "Zele",
+     "region": "Oost-Vlaanderen",
+     "seatsLeft": 7,
+     "registrationId": "A2600003754"
+    },
+    {
+     "date": "2027-10-21",
+     "city": "Kortrijk",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 8,
+     "registrationId": "A2600005494"
+    },
+    {
+     "date": "2027-10-28",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 7,
+     "registrationId": "A2600003158"
+    },
+    {
+     "date": "2027-11-17",
+     "city": "Zele",
+     "region": "Oost-Vlaanderen",
+     "seatsLeft": 6,
+     "registrationId": "A2600003755"
+    },
+    {
+     "date": "2027-11-18",
+     "city": "Kortrijk",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 7,
+     "registrationId": "A2600005495"
+    },
+    {
+     "date": "2027-11-19",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 8,
+     "registrationId": "A2600003159"
+    },
+    {
+     "date": "2027-12-03",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 8,
+     "registrationId": "A2600003160"
+    },
+    {
+     "date": "2027-12-16",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 5,
+     "registrationId": "A2600003161"
+    },
+    {
+     "date": "2027-12-20",
+     "city": "Zele",
+     "region": "Oost-Vlaanderen",
+     "seatsLeft": 8,
+     "registrationId": "A2600003756"
+    }
+   ]
+  },
+  {
+   "category": "Code 95",
+   "title": "Ladingzekering C (MPM-002) I",
+   "code": "ODB-0000171-022",
+   "sessions": [
+    {
+     "date": "2027-01-04",
+     "city": "Willebroek",
+     "region": "Antwerpen",
+     "seatsLeft": 0,
+     "registrationId": null
+    },
+    {
+     "date": "2027-01-09",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 14,
+     "registrationId": "A2600002805"
+    },
+    {
+     "date": "2027-01-18",
+     "city": "Zeebrugge",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 14,
+     "registrationId": "A2600003369"
+    },
+    {
+     "date": "2027-01-20",
+     "city": "Lummen",
+     "region": "Limburg",
+     "seatsLeft": 13,
+     "registrationId": "A2600002790"
+    },
+    {
+     "date": "2027-01-29",
+     "city": "Antwerpen",
+     "region": "Antwerpen",
+     "seatsLeft": 8,
+     "registrationId": "A2600002912"
+    },
+    {
+     "date": "2027-01-30",
+     "city": "Wortegem Petegem",
+     "region": "Oost-Vlaanderen",
+     "seatsLeft": 17,
+     "registrationId": "A2600003873"
+    },
+    {
+     "date": "2027-01-30",
+     "city": "Lier",
+     "region": "Antwerpen",
+     "seatsLeft": 13,
+     "registrationId": "A2600005234"
+    },
+    {
+     "date": "2027-02-11",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 7,
+     "registrationId": "A2600002815"
+    },
+    {
+     "date": "2027-02-16",
+     "city": "Lier",
+     "region": "Antwerpen",
+     "seatsLeft": 13,
+     "registrationId": "A2600005242"
+    },
+    {
+     "date": "2027-02-19",
+     "city": "Steenokkerzeel",
+     "region": "Vlaams-Brabant",
+     "seatsLeft": 19,
+     "registrationId": "A2600004010"
+    },
+    {
+     "date": "2027-02-26",
+     "city": "Antwerpen",
+     "region": "Antwerpen",
+     "seatsLeft": 8,
+     "registrationId": "A2600002924"
+    },
+    {
+     "date": "2027-03-08",
+     "city": "Lokeren",
+     "region": "Oost-Vlaanderen",
+     "seatsLeft": 14,
+     "registrationId": "A2600003392"
+    },
+    {
+     "date": "2027-03-12",
+     "city": "Antwerpen",
+     "region": "Antwerpen",
+     "seatsLeft": 8,
+     "registrationId": "A2600002929"
+    },
+    {
+     "date": "2027-03-13",
+     "city": "Borgloon",
+     "region": "Limburg",
+     "seatsLeft": 14,
+     "registrationId": "A2600002841"
+    },
+    {
+     "date": "2027-03-19",
+     "city": "Borgloon",
+     "region": "Limburg",
+     "seatsLeft": 9,
+     "registrationId": "A2600002853"
+    },
+    {
+     "date": "2027-03-26",
+     "city": "Antwerpen",
+     "region": "Antwerpen",
+     "seatsLeft": 7,
+     "registrationId": "A2600002934"
+    },
+    {
+     "date": "2027-03-27",
+     "city": "Lier",
+     "region": "Antwerpen",
+     "seatsLeft": 14,
+     "registrationId": "A2600005254"
+    },
+    {
+     "date": "2027-04-05",
+     "city": "Zeebrugge",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 15,
+     "registrationId": "A2600003374"
+    },
+    {
+     "date": "2027-04-08",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 16,
+     "registrationId": "A2600002820"
+    },
+    {
+     "date": "2027-04-23",
+     "city": "Lummen",
+     "region": "Limburg",
+     "seatsLeft": 18,
+     "registrationId": "A2600002797"
+    },
+    {
+     "date": "2027-04-30",
+     "city": "Antwerpen",
+     "region": "Antwerpen",
+     "seatsLeft": 15,
+     "registrationId": "A2600002939"
+    },
+    {
+     "date": "2027-05-22",
+     "city": "Lummen",
+     "region": "Limburg",
+     "seatsLeft": 17,
+     "registrationId": "A2600002802"
+    },
+    {
+     "date": "2027-05-28",
+     "city": "Antwerpen",
+     "region": "Antwerpen",
+     "seatsLeft": 14,
+     "registrationId": "A2600002944"
+    },
+    {
+     "date": "2027-05-29",
+     "city": "Lier",
+     "region": "Antwerpen",
+     "seatsLeft": 19,
+     "registrationId": "A2600005317"
+    },
+    {
+     "date": "2027-06-05",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 16,
+     "registrationId": "A2600002810"
+    },
+    {
+     "date": "2027-06-11",
+     "city": "Borgloon",
+     "region": "Limburg",
+     "seatsLeft": 16,
+     "registrationId": "A2600002871"
+    },
+    {
+     "date": "2027-06-15",
+     "city": "Lier",
+     "region": "Antwerpen",
+     "seatsLeft": 18,
+     "registrationId": "A2600005321"
+    },
+    {
+     "date": "2027-06-22",
+     "city": "Lokeren",
+     "region": "Oost-Vlaanderen",
+     "seatsLeft": 13,
+     "registrationId": "A2600003397"
+    },
+    {
+     "date": "2027-06-24",
+     "city": "Antwerpen",
+     "region": "Antwerpen",
+     "seatsLeft": 12,
+     "registrationId": "A2600002996"
+    },
+    {
+     "date": "2027-06-26",
+     "city": "Wortegem Petegem",
+     "region": "Oost-Vlaanderen",
+     "seatsLeft": 19,
+     "registrationId": "A2600003878"
+    },
+    {
+     "date": "2027-07-05",
+     "city": "Zeebrugge",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 15,
+     "registrationId": "A2600003379"
+    },
+    {
+     "date": "2027-07-07",
+     "city": "Lier",
+     "region": "Antwerpen",
+     "seatsLeft": 17,
+     "registrationId": "A2600005341"
+    },
+    {
+     "date": "2027-09-07",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 15,
+     "registrationId": "A2600003412"
+    },
+    {
+     "date": "2027-10-06",
+     "city": "Lokeren",
+     "region": "Oost-Vlaanderen",
+     "seatsLeft": 14,
+     "registrationId": "A2600003402"
+    },
+    {
+     "date": "2027-10-12",
+     "city": "Lummen",
+     "region": "Limburg",
+     "seatsLeft": 14,
+     "registrationId": "A2600003495"
+    },
+    {
+     "date": "2027-10-21",
+     "city": "Antwerpen",
+     "region": "Antwerpen",
+     "seatsLeft": 11,
+     "registrationId": "A2600003000"
+    },
+    {
+     "date": "2027-10-25",
+     "city": "Zeebrugge",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 14,
+     "registrationId": "A2600003384"
+    },
+    {
+     "date": "2027-11-17",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 15,
+     "registrationId": "A2600003427"
+    },
+    {
+     "date": "2027-12-02",
+     "city": "Antwerpen",
+     "region": "Antwerpen",
+     "seatsLeft": 9,
+     "registrationId": "A2600003005"
+    }
+   ]
+  },
+  {
+   "category": "Lasopleidingen",
+   "title": "Elektro-,zadel-&stuiklassen toestel en hulpmiddelen van opleidingscentrum 4-daagse volgens NBN T42 011",
+   "code": "ODB-1000273",
+   "sessions": [
+    {
+     "date": "2027-01-05",
+     "city": "Lokeren",
+     "region": "Oost-Vlaanderen",
+     "seatsLeft": 1,
+     "registrationId": "A2600008144"
+    },
+    {
+     "date": "2027-01-12",
+     "city": "Zeebrugge",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 1,
+     "registrationId": "A2600003027"
+    },
+    {
+     "date": "2027-01-19",
+     "city": "Lokeren",
+     "region": "Oost-Vlaanderen",
+     "seatsLeft": 3,
+     "registrationId": "A2600003031"
+    },
+    {
+     "date": "2027-01-26",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 3,
+     "registrationId": "A2600003035"
+    },
+    {
+     "date": "2027-02-09",
+     "city": "Zeebrugge",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 5,
+     "registrationId": "A2600003038"
+    },
+    {
+     "date": "2027-02-16",
+     "city": "Lokeren",
+     "region": "Oost-Vlaanderen",
+     "seatsLeft": 4,
+     "registrationId": "A2600003041"
+    },
+    {
+     "date": "2027-02-23",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 4,
+     "registrationId": "A2600003044"
+    },
+    {
+     "date": "2027-03-09",
+     "city": "Zeebrugge",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 4,
+     "registrationId": "A2600003047"
+    },
+    {
+     "date": "2027-03-16",
+     "city": "Lokeren",
+     "region": "Oost-Vlaanderen",
+     "seatsLeft": 4,
+     "registrationId": "A2600003050"
+    },
+    {
+     "date": "2027-03-23",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 4,
+     "registrationId": "A2600003053"
+    },
+    {
+     "date": "2027-04-06",
+     "city": "Zeebrugge",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 4,
+     "registrationId": "A2600003164"
+    },
+    {
+     "date": "2027-04-13",
+     "city": "Lokeren",
+     "region": "Oost-Vlaanderen",
+     "seatsLeft": 4,
+     "registrationId": "A2600003167"
+    },
+    {
+     "date": "2027-04-20",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 5,
+     "registrationId": "A2600003172"
+    },
+    {
+     "date": "2027-05-11",
+     "city": "Zeebrugge",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 5,
+     "registrationId": "A2600003173"
+    },
+    {
+     "date": "2027-05-18",
+     "city": "Lokeren",
+     "region": "Oost-Vlaanderen",
+     "seatsLeft": 4,
+     "registrationId": "A2600003176"
+    },
+    {
+     "date": "2027-05-25",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 4,
+     "registrationId": "A2600003181"
+    },
+    {
+     "date": "2027-06-08",
+     "city": "Zeebrugge",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 4,
+     "registrationId": "A2600003187"
+    },
+    {
+     "date": "2027-06-15",
+     "city": "Lokeren",
+     "region": "Oost-Vlaanderen",
+     "seatsLeft": 5,
+     "registrationId": "A2600003191"
+    },
+    {
+     "date": "2027-06-22",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 4,
+     "registrationId": "A2600003194"
+    },
+    {
+     "date": "2027-06-29",
+     "city": "Zeebrugge",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 4,
+     "registrationId": "A2600003197"
+    },
+    {
+     "date": "2027-07-06",
+     "city": "Lokeren",
+     "region": "Oost-Vlaanderen",
+     "seatsLeft": 4,
+     "registrationId": "A2600003200"
+    },
+    {
+     "date": "2027-07-13",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 4,
+     "registrationId": "A2600003203"
+    },
+    {
+     "date": "2027-08-10",
+     "city": "Zeebrugge",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 4,
+     "registrationId": "A2600003213"
+    },
+    {
+     "date": "2027-08-17",
+     "city": "Lokeren",
+     "region": "Oost-Vlaanderen",
+     "seatsLeft": 4,
+     "registrationId": "A2600003216"
+    },
+    {
+     "date": "2027-08-24",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 4,
+     "registrationId": "A2600003219"
+    },
+    {
+     "date": "2027-09-07",
+     "city": "Zeebrugge",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 5,
+     "registrationId": "A2600003222"
+    },
+    {
+     "date": "2027-09-14",
+     "city": "Lokeren",
+     "region": "Oost-Vlaanderen",
+     "seatsLeft": 4,
+     "registrationId": "A2600003225"
+    },
+    {
+     "date": "2027-09-21",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 4,
+     "registrationId": "A2600003229"
+    },
+    {
+     "date": "2027-10-05",
+     "city": "Zeebrugge",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 4,
+     "registrationId": "A2600003233"
+    },
+    {
+     "date": "2027-10-12",
+     "city": "Lokeren",
+     "region": "Oost-Vlaanderen",
+     "seatsLeft": 4,
+     "registrationId": "A2600003236"
+    },
+    {
+     "date": "2027-10-19",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 4,
+     "registrationId": "A2600003239"
+    },
+    {
+     "date": "2027-11-02",
+     "city": "Zeebrugge",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 4,
+     "registrationId": "A2600003243"
+    },
+    {
+     "date": "2027-11-16",
+     "city": "Lokeren",
+     "region": "Oost-Vlaanderen",
+     "seatsLeft": 4,
+     "registrationId": "A2600003246"
+    },
+    {
+     "date": "2027-11-23",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 5,
+     "registrationId": "A2600003250"
+    },
+    {
+     "date": "2027-11-30",
+     "city": "Zeebrugge",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 4,
+     "registrationId": "A2600003254"
+    },
+    {
+     "date": "2027-12-07",
+     "city": "Lokeren",
+     "region": "Oost-Vlaanderen",
+     "seatsLeft": 4,
+     "registrationId": "A2600003257"
+    },
+    {
+     "date": "2027-12-14",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 4,
+     "registrationId": "A2600003260"
+    }
+   ]
+  },
+  {
+   "category": "Lasopleidingen",
+   "title": "Elektro- & zadellassen toestel en hulpmiddelen van opleidingscentrum 2-daagse volgens NBN T42 011",
+   "code": null,
+   "sessions": [
+    {
+     "date": "2027-01-06",
+     "city": "Lokeren",
+     "region": "Oost-Vlaanderen",
+     "seatsLeft": 0,
+     "registrationId": null
+    },
+    {
+     "date": "2027-01-07",
+     "city": "Lokeren",
+     "region": "Oost-Vlaanderen",
+     "seatsLeft": 1,
+     "registrationId": "A2600008147"
+    },
+    {
+     "date": "2027-01-14",
+     "city": "Zeebrugge",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 1,
+     "registrationId": "A2600003030"
+    },
+    {
+     "date": "2027-01-18",
+     "city": "Lokeren",
+     "region": "Oost-Vlaanderen",
+     "seatsLeft": 0,
+     "registrationId": null
+    },
+    {
+     "date": "2027-01-21",
+     "city": "Lokeren",
+     "region": "Oost-Vlaanderen",
+     "seatsLeft": 2,
+     "registrationId": "A2600003034"
+    },
+    {
+     "date": "2027-01-28",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 2,
+     "registrationId": "A2600003036"
+    },
+    {
+     "date": "2027-02-11",
+     "city": "Zeebrugge",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 4,
+     "registrationId": "A2600003039"
+    },
+    {
+     "date": "2027-02-18",
+     "city": "Lokeren",
+     "region": "Oost-Vlaanderen",
+     "seatsLeft": 2,
+     "registrationId": "A2600003042"
+    },
+    {
+     "date": "2027-02-25",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 4,
+     "registrationId": "A2600003045"
+    },
+    {
+     "date": "2027-03-11",
+     "city": "Zeebrugge",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 3,
+     "registrationId": "A2600003048"
+    },
+    {
+     "date": "2027-03-18",
+     "city": "Lokeren",
+     "region": "Oost-Vlaanderen",
+     "seatsLeft": 4,
+     "registrationId": "A2600003051"
+    },
+    {
+     "date": "2027-03-25",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 3,
+     "registrationId": "A2600003055"
+    },
+    {
+     "date": "2027-04-08",
+     "city": "Zeebrugge",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 5,
+     "registrationId": "A2600003165"
+    },
+    {
+     "date": "2027-04-12",
+     "city": "Lokeren",
+     "region": "Oost-Vlaanderen",
+     "seatsLeft": 8,
+     "registrationId": "A2600008272"
+    },
+    {
+     "date": "2027-04-15",
+     "city": "Lokeren",
+     "region": "Oost-Vlaanderen",
+     "seatsLeft": 0,
+     "registrationId": null
+    },
+    {
+     "date": "2027-04-22",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 4,
+     "registrationId": "A2600003170"
+    },
+    {
+     "date": "2027-05-13",
+     "city": "Zeebrugge",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 4,
+     "registrationId": "A2600003174"
+    },
+    {
+     "date": "2027-05-20",
+     "city": "Lokeren",
+     "region": "Oost-Vlaanderen",
+     "seatsLeft": 4,
+     "registrationId": "A2600003177"
+    },
+    {
+     "date": "2027-05-27",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 5,
+     "registrationId": "A2600003179"
+    },
+    {
+     "date": "2027-06-10",
+     "city": "Zeebrugge",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 4,
+     "registrationId": "A2600003190"
+    },
+    {
+     "date": "2027-06-17",
+     "city": "Lokeren",
+     "region": "Oost-Vlaanderen",
+     "seatsLeft": 4,
+     "registrationId": "A2600003192"
+    },
+    {
+     "date": "2027-06-24",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 4,
+     "registrationId": "A2600003195"
+    },
+    {
+     "date": "2027-07-01",
+     "city": "Zeebrugge",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 4,
+     "registrationId": "A2600003198"
+    },
+    {
+     "date": "2027-07-08",
+     "city": "Lokeren",
+     "region": "Oost-Vlaanderen",
+     "seatsLeft": 4,
+     "registrationId": "A2600003201"
+    },
+    {
+     "date": "2027-07-15",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 4,
+     "registrationId": "A2600003204"
+    },
+    {
+     "date": "2027-08-12",
+     "city": "Zeebrugge",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 4,
+     "registrationId": "A2600003214"
+    },
+    {
+     "date": "2027-08-19",
+     "city": "Lokeren",
+     "region": "Oost-Vlaanderen",
+     "seatsLeft": 4,
+     "registrationId": "A2600003217"
+    },
+    {
+     "date": "2027-08-26",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 4,
+     "registrationId": "A2600003220"
+    },
+    {
+     "date": "2027-09-09",
+     "city": "Zeebrugge",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 4,
+     "registrationId": "A2600003223"
+    },
+    {
+     "date": "2027-09-16",
+     "city": "Lokeren",
+     "region": "Oost-Vlaanderen",
+     "seatsLeft": 4,
+     "registrationId": "A2600003228"
+    },
+    {
+     "date": "2027-09-23",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 4,
+     "registrationId": "A2600003230"
+    },
+    {
+     "date": "2027-10-07",
+     "city": "Zeebrugge",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 5,
+     "registrationId": "A2600003234"
+    },
+    {
+     "date": "2027-10-14",
+     "city": "Lokeren",
+     "region": "Oost-Vlaanderen",
+     "seatsLeft": 4,
+     "registrationId": "A2600003237"
+    },
+    {
+     "date": "2027-10-21",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 4,
+     "registrationId": "A2600003241"
+    },
+    {
+     "date": "2027-11-04",
+     "city": "Zeebrugge",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 4,
+     "registrationId": "A2600003244"
+    },
+    {
+     "date": "2027-11-18",
+     "city": "Lokeren",
+     "region": "Oost-Vlaanderen",
+     "seatsLeft": 4,
+     "registrationId": "A2600003249"
+    },
+    {
+     "date": "2027-11-25",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 4,
+     "registrationId": "A2600003251"
+    },
+    {
+     "date": "2027-12-02",
+     "city": "Zeebrugge",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 2,
+     "registrationId": "A2600003255"
+    },
+    {
+     "date": "2027-12-09",
+     "city": "Lokeren",
+     "region": "Oost-Vlaanderen",
+     "seatsLeft": 4,
+     "registrationId": "A2600003258"
+    },
+    {
+     "date": "2027-12-16",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 5,
+     "registrationId": "A2600003261"
+    }
+   ]
+  },
+  {
+   "category": "Code 95",
+   "title": "Actualisering veiligheid C (MPM-095) I",
+   "code": "ODB-1002704-004",
+   "sessions": [
+    {
+     "date": "2027-01-07",
+     "city": "Lier",
+     "region": "Antwerpen",
+     "seatsLeft": 16,
+     "registrationId": "A2600005229"
+    },
+    {
+     "date": "2027-02-27",
+     "city": "Lier",
+     "region": "Antwerpen",
+     "seatsLeft": 12,
+     "registrationId": "A2600005247"
+    },
+    {
+     "date": "2027-03-18",
+     "city": "Lier",
+     "region": "Antwerpen",
+     "seatsLeft": 17,
+     "registrationId": "A2600005251"
+    },
+    {
+     "date": "2027-04-12",
+     "city": "Lier",
+     "region": "Antwerpen",
+     "seatsLeft": 11,
+     "registrationId": "A2600005255"
+    },
+    {
+     "date": "2027-05-12",
+     "city": "Lier",
+     "region": "Antwerpen",
+     "seatsLeft": 16,
+     "registrationId": "A2600005313"
+    },
+    {
+     "date": "2027-07-09",
+     "city": "Lier",
+     "region": "Antwerpen",
+     "seatsLeft": 16,
+     "registrationId": "A2600005343"
+    },
+    {
+     "date": "2027-07-17",
+     "city": "Lier",
+     "region": "Antwerpen",
+     "seatsLeft": 18,
+     "registrationId": "A2600005344"
+    },
+    {
+     "date": "2027-08-11",
+     "city": "Lier",
+     "region": "Antwerpen",
+     "seatsLeft": 18,
+     "registrationId": "A2600005347"
+    }
+   ]
+  },
+  {
+   "category": "Code 95",
+   "title": "Arrimage du chargement C (MPM-008) I",
+   "code": "ODB-1002659-001",
+   "sessions": [
+    {
+     "date": "2027-01-08",
+     "city": "Kortrijk",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 9,
+     "registrationId": "A2600008279"
+    },
+    {
+     "date": "2027-05-08",
+     "city": "Tongeren",
+     "region": "Limburg",
+     "seatsLeft": 17,
+     "registrationId": "A2600003889"
+    },
+    {
+     "date": "2027-12-04",
+     "city": "Tongeren",
+     "region": "Limburg",
+     "seatsLeft": 17,
+     "registrationId": "A2600003894"
+    }
+   ]
+  },
+  {
+   "category": "Veiligheid",
+   "title": "Asbest verwijderen - Eenvoudige handelingen",
+   "code": "ODB-1002665-007",
+   "sessions": [
+    {
+     "date": "2027-01-08",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 9,
+     "registrationId": "A2600007743"
+    },
+    {
+     "date": "2027-02-24",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 13,
+     "registrationId": "A2600003813"
+    },
+    {
+     "date": "2027-04-14",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 15,
+     "registrationId": "A2600003814"
+    },
+    {
+     "date": "2027-06-21",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 14,
+     "registrationId": "A2600003815"
+    },
+    {
+     "date": "2027-09-14",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 15,
+     "registrationId": "A2600003816"
+    },
+    {
+     "date": "2027-11-08",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 13,
+     "registrationId": "A2600003817"
+    }
+   ]
+  },
+  {
+   "category": "Lasopleidingen",
+   "title": "Herkeuring PE-lassen",
+   "code": null,
+   "sessions": [
+    {
+     "date": "2027-01-08",
+     "city": "Lokeren",
+     "region": "Oost-Vlaanderen",
+     "seatsLeft": 21,
+     "registrationId": "A2600008146"
+    },
+    {
+     "date": "2027-01-15",
+     "city": "Zeebrugge",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 14,
+     "registrationId": "A2600003029"
+    },
+    {
+     "date": "2027-01-22",
+     "city": "Lokeren",
+     "region": "Oost-Vlaanderen",
+     "seatsLeft": 28,
+     "registrationId": "A2600003033"
+    },
+    {
+     "date": "2027-01-29",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 17,
+     "registrationId": "A2600003037"
+    },
+    {
+     "date": "2027-02-12",
+     "city": "Zeebrugge",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 23,
+     "registrationId": "A2600003040"
+    },
+    {
+     "date": "2027-02-19",
+     "city": "Lokeren",
+     "region": "Oost-Vlaanderen",
+     "seatsLeft": 36,
+     "registrationId": "A2600003043"
+    },
+    {
+     "date": "2027-02-26",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 29,
+     "registrationId": "A2600003046"
+    },
+    {
+     "date": "2027-03-12",
+     "city": "Zeebrugge",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 25,
+     "registrationId": "A2600003049"
+    },
+    {
+     "date": "2027-03-19",
+     "city": "Lokeren",
+     "region": "Oost-Vlaanderen",
+     "seatsLeft": 36,
+     "registrationId": "A2600003052"
+    },
+    {
+     "date": "2027-03-26",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 29,
+     "registrationId": "A2600003054"
+    },
+    {
+     "date": "2027-04-09",
+     "city": "Zeebrugge",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 28,
+     "registrationId": "A2600003166"
+    },
+    {
+     "date": "2027-04-16",
+     "city": "Lokeren",
+     "region": "Oost-Vlaanderen",
+     "seatsLeft": 38,
+     "registrationId": "A2600003169"
+    },
+    {
+     "date": "2027-04-23",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 31,
+     "registrationId": "A2600003171"
+    },
+    {
+     "date": "2027-05-14",
+     "city": "Zeebrugge",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 34,
+     "registrationId": "A2600003175"
+    },
+    {
+     "date": "2027-05-21",
+     "city": "Lokeren",
+     "region": "Oost-Vlaanderen",
+     "seatsLeft": 37,
+     "registrationId": "A2600003178"
+    },
+    {
+     "date": "2027-05-28",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 31,
+     "registrationId": "A2600003180"
+    },
+    {
+     "date": "2027-06-11",
+     "city": "Zeebrugge",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 35,
+     "registrationId": "A2600003189"
+    },
+    {
+     "date": "2027-06-18",
+     "city": "Lokeren",
+     "region": "Oost-Vlaanderen",
+     "seatsLeft": 39,
+     "registrationId": "A2600003193"
+    },
+    {
+     "date": "2027-06-25",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 32,
+     "registrationId": "A2600003196"
+    },
+    {
+     "date": "2027-07-02",
+     "city": "Zeebrugge",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 39,
+     "registrationId": "A2600003199"
+    },
+    {
+     "date": "2027-07-09",
+     "city": "Lokeren",
+     "region": "Oost-Vlaanderen",
+     "seatsLeft": 37,
+     "registrationId": "A2600003202"
+    },
+    {
+     "date": "2027-07-16",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 35,
+     "registrationId": "A2600003205"
+    },
+    {
+     "date": "2027-08-13",
+     "city": "Zeebrugge",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 39,
+     "registrationId": "A2600003215"
+    },
+    {
+     "date": "2027-08-20",
+     "city": "Lokeren",
+     "region": "Oost-Vlaanderen",
+     "seatsLeft": 37,
+     "registrationId": "A2600003218"
+    },
+    {
+     "date": "2027-08-27",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 33,
+     "registrationId": "A2600003221"
+    },
+    {
+     "date": "2027-09-10",
+     "city": "Zeebrugge",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 34,
+     "registrationId": "A2600003224"
+    },
+    {
+     "date": "2027-09-17",
+     "city": "Lokeren",
+     "region": "Oost-Vlaanderen",
+     "seatsLeft": 38,
+     "registrationId": "A2600003226"
+    },
+    {
+     "date": "2027-09-24",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 31,
+     "registrationId": "A2600003231"
+    },
+    {
+     "date": "2027-10-08",
+     "city": "Zeebrugge",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 36,
+     "registrationId": "A2600003235"
+    },
+    {
+     "date": "2027-10-15",
+     "city": "Lokeren",
+     "region": "Oost-Vlaanderen",
+     "seatsLeft": 39,
+     "registrationId": "A2600003238"
+    },
+    {
+     "date": "2027-10-22",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 31,
+     "registrationId": "A2600003242"
+    },
+    {
+     "date": "2027-11-05",
+     "city": "Zeebrugge",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 34,
+     "registrationId": "A2600003245"
+    },
+    {
+     "date": "2027-11-19",
+     "city": "Lokeren",
+     "region": "Oost-Vlaanderen",
+     "seatsLeft": 38,
+     "registrationId": "A2600003248"
+    },
+    {
+     "date": "2027-11-26",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 35,
+     "registrationId": "A2600003252"
+    },
+    {
+     "date": "2027-12-03",
+     "city": "Zeebrugge",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 31,
+     "registrationId": "A2600003256"
+    },
+    {
+     "date": "2027-12-10",
+     "city": "Lokeren",
+     "region": "Oost-Vlaanderen",
+     "seatsLeft": 39,
+     "registrationId": "A2600003259"
+    },
+    {
+     "date": "2027-12-17",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 29,
+     "registrationId": "A2600003262"
+    }
+   ]
+  },
+  {
+   "category": "Intern transport",
+   "title": "Stapelaar bestuurder",
+   "code": null,
+   "sessions": [
+    {
+     "date": "2027-01-11",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 2,
+     "registrationId": "A2600001698"
+    },
+    {
+     "date": "2027-01-25",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 0,
+     "registrationId": null
+    },
+    {
+     "date": "2027-02-22",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 2,
+     "registrationId": "A2600003733"
+    },
+    {
+     "date": "2027-03-22",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 2,
+     "registrationId": "A2600003734"
+    },
+    {
+     "date": "2027-04-24",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 2,
+     "registrationId": "A2600003735"
+    },
+    {
+     "date": "2027-05-25",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 2,
+     "registrationId": "A2600003736"
+    },
+    {
+     "date": "2027-06-28",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 2,
+     "registrationId": "A2600003737"
+    },
+    {
+     "date": "2027-08-23",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 2,
+     "registrationId": "A2600003738"
+    },
+    {
+     "date": "2027-09-09",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 2,
+     "registrationId": "A2600003634"
+    },
+    {
+     "date": "2027-09-28",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 2,
+     "registrationId": "A2600003641"
+    },
+    {
+     "date": "2027-10-18",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 2,
+     "registrationId": "A2600003647"
+    },
+    {
+     "date": "2027-11-08",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 2,
+     "registrationId": "A2600003652"
+    },
+    {
+     "date": "2027-12-06",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 2,
+     "registrationId": "A2600003661"
+    },
+    {
+     "date": "2027-12-27",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 2,
+     "registrationId": "A2600003667"
+    }
+   ]
+  },
+  {
+   "category": "Veiligheid",
+   "title": "BA4 (voor toekenning bevoegdheidsverklaring)",
+   "code": "ODB-0000172-002",
+   "sessions": [
+    {
+     "date": "2027-01-13",
+     "city": "Lokeren",
+     "region": "Oost-Vlaanderen",
+     "seatsLeft": 12,
+     "registrationId": "A2600003774"
+    },
+    {
+     "date": "2027-02-09",
+     "city": "Zeebrugge",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 11,
+     "registrationId": "A2600003762"
+    },
+    {
+     "date": "2027-02-10",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 11,
+     "registrationId": "A2600003569"
+    },
+    {
+     "date": "2027-04-09",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 14,
+     "registrationId": "A2600003570"
+    },
+    {
+     "date": "2027-05-05",
+     "city": "Lokeren",
+     "region": "Oost-Vlaanderen",
+     "seatsLeft": 12,
+     "registrationId": "A2600003767"
+    },
+    {
+     "date": "2027-06-18",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 15,
+     "registrationId": "A2600003571"
+    },
+    {
+     "date": "2027-07-04",
+     "city": "Zeebrugge",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 12,
+     "registrationId": "A2600003763"
+    },
+    {
+     "date": "2027-09-20",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 14,
+     "registrationId": "A2600003572"
+    },
+    {
+     "date": "2027-11-10",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 15,
+     "registrationId": "A2600003573"
+    },
+    {
+     "date": "2027-12-06",
+     "city": "Lokeren",
+     "region": "Oost-Vlaanderen",
+     "seatsLeft": 11,
+     "registrationId": "A2600003768"
+    }
+   ]
+  },
+  {
+   "category": "Code 95",
+   "title": "Ergonomie code 95 C&D (MPM-102) III",
+   "code": "ODB-0000171-011",
+   "sessions": [
+    {
+     "date": "2027-01-13",
+     "city": "Willebroek",
+     "region": "Antwerpen",
+     "seatsLeft": 2,
+     "registrationId": "A2600007902"
+    },
+    {
+     "date": "2027-02-04",
+     "city": "Willebroek",
+     "region": "Antwerpen",
+     "seatsLeft": 4,
+     "registrationId": "A2600007903"
+    },
+    {
+     "date": "2027-02-13",
+     "city": "Lier",
+     "region": "Antwerpen",
+     "seatsLeft": 13,
+     "registrationId": "A2600005246"
+    },
+    {
+     "date": "2027-02-24",
+     "city": "Willebroek",
+     "region": "Antwerpen",
+     "seatsLeft": 3,
+     "registrationId": "A2600007905"
+    },
+    {
+     "date": "2027-03-24",
+     "city": "Willebroek",
+     "region": "Antwerpen",
+     "seatsLeft": 4,
+     "registrationId": "A2600007904"
+    },
+    {
+     "date": "2027-04-13",
+     "city": "Lier",
+     "region": "Antwerpen",
+     "seatsLeft": 11,
+     "registrationId": "A2600005256"
+    },
+    {
+     "date": "2027-05-15",
+     "city": "Lier",
+     "region": "Antwerpen",
+     "seatsLeft": 16,
+     "registrationId": "A2600005316"
+    },
+    {
+     "date": "2027-06-16",
+     "city": "Lier",
+     "region": "Antwerpen",
+     "seatsLeft": 16,
+     "registrationId": "A2600005322"
+    },
+    {
+     "date": "2027-08-12",
+     "city": "Lier",
+     "region": "Antwerpen",
+     "seatsLeft": 15,
+     "registrationId": "A2600005348"
+    }
+   ]
+  },
+  {
+   "category": "Intern transport",
+   "title": "Heftruck 2 daagse",
+   "code": null,
+   "sessions": [
+    {
+     "date": "2027-01-13",
+     "city": "Kortrijk",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 4,
+     "registrationId": "A2600005487"
+    },
+    {
+     "date": "2027-01-21",
+     "city": "Zeebrugge",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 1,
+     "registrationId": "A2600003076"
+    },
+    {
+     "date": "2027-02-08",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 3,
+     "registrationId": "A2600001699"
+    },
+    {
+     "date": "2027-02-08",
+     "city": "Zeebrugge",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 2,
+     "registrationId": "A2600003077"
+    },
+    {
+     "date": "2027-03-02",
+     "city": "Kortrijk",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 3,
+     "registrationId": "A2600005503"
+    },
+    {
+     "date": "2027-03-08",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 3,
+     "registrationId": "A2600001700"
+    },
+    {
+     "date": "2027-03-09",
+     "city": "Zeebrugge",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 1,
+     "registrationId": "A2600003078"
+    },
+    {
+     "date": "2027-04-12",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 3,
+     "registrationId": "A2600001701"
+    },
+    {
+     "date": "2027-04-12",
+     "city": "Zeebrugge",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 2,
+     "registrationId": "A2600003079"
+    },
+    {
+     "date": "2027-05-03",
+     "city": "Kortrijk",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 3,
+     "registrationId": "A2600005540"
+    },
+    {
+     "date": "2027-05-10",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 3,
+     "registrationId": "A2600001702"
+    },
+    {
+     "date": "2027-05-11",
+     "city": "Zeebrugge",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 3,
+     "registrationId": "A2600003080"
+    },
+    {
+     "date": "2027-06-08",
+     "city": "Zeebrugge",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 3,
+     "registrationId": "A2600003081"
+    },
+    {
+     "date": "2027-06-14",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 3,
+     "registrationId": "A2600001703"
+    },
+    {
+     "date": "2027-07-01",
+     "city": "Kortrijk",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 5,
+     "registrationId": "A2600005598"
+    },
+    {
+     "date": "2027-07-05",
+     "city": "Zeebrugge",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 3,
+     "registrationId": "A2600003082"
+    },
+    {
+     "date": "2027-07-13",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 3,
+     "registrationId": "A2600003624"
+    },
+    {
+     "date": "2027-08-09",
+     "city": "Zeebrugge",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 3,
+     "registrationId": "A2600003083"
+    },
+    {
+     "date": "2027-08-23",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 4,
+     "registrationId": "A2600003628"
+    },
+    {
+     "date": "2027-09-09",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 4,
+     "registrationId": "A2600003631"
+    },
+    {
+     "date": "2027-09-13",
+     "city": "Zeebrugge",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 3,
+     "registrationId": "A2600003084"
+    },
+    {
+     "date": "2027-09-20",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 4,
+     "registrationId": "A2600003637"
+    },
+    {
+     "date": "2027-09-28",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 6,
+     "registrationId": "A2600003639"
+    },
+    {
+     "date": "2027-10-11",
+     "city": "Zeebrugge",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 3,
+     "registrationId": "A2600003085"
+    },
+    {
+     "date": "2027-10-11",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 4,
+     "registrationId": "A2600003644"
+    },
+    {
+     "date": "2027-10-25",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 4,
+     "registrationId": "A2600003648"
+    },
+    {
+     "date": "2027-11-08",
+     "city": "Zeebrugge",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 3,
+     "registrationId": "A2600003086"
+    },
+    {
+     "date": "2027-11-15",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 4,
+     "registrationId": "A2600003653"
+    },
+    {
+     "date": "2027-11-15",
+     "city": "Kortrijk",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 3,
+     "registrationId": "A2600005609"
+    },
+    {
+     "date": "2027-11-22",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 3,
+     "registrationId": "A2600003658"
+    },
+    {
+     "date": "2027-12-09",
+     "city": "Zeebrugge",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 3,
+     "registrationId": "A2600003087"
+    },
+    {
+     "date": "2027-12-13",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 4,
+     "registrationId": "A2600003662"
+    }
+   ]
+  },
+  {
+   "category": "Intern transport",
+   "title": "IS-005 Hoogwerker",
+   "code": null,
+   "sessions": [
+    {
+     "date": "2027-01-13",
+     "city": "Bilzen",
+     "region": "Limburg",
+     "seatsLeft": 2,
+     "registrationId": "A2600008353"
+    },
+    {
+     "date": "2027-01-26",
+     "city": "Bilzen",
+     "region": "Limburg",
+     "seatsLeft": 4,
+     "registrationId": "A2600008356"
+    },
+    {
+     "date": "2027-03-02",
+     "city": "Bilzen",
+     "region": "Limburg",
+     "seatsLeft": 3,
+     "registrationId": "A2600008370"
+    }
+   ]
+  },
+  {
+   "category": "Veiligheid",
+   "title": "VCA Basis",
+   "code": "ODB-0000172-006",
+   "sessions": [
+    {
+     "date": "2027-01-13",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 15,
+     "registrationId": "A2600003408"
+    },
+    {
+     "date": "2027-01-14",
+     "city": "Lokeren",
+     "region": "Oost-Vlaanderen",
+     "seatsLeft": 17,
+     "registrationId": "A2600003457"
+    },
+    {
+     "date": "2027-02-03",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 17,
+     "registrationId": "A2600003411"
+    },
+    {
+     "date": "2027-03-10",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 15,
+     "registrationId": "A2600003415"
+    },
+    {
+     "date": "2027-04-13",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 17,
+     "registrationId": "A2600003419"
+    },
+    {
+     "date": "2027-04-15",
+     "city": "Zeebrugge",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 15,
+     "registrationId": "A2600003450"
+    },
+    {
+     "date": "2027-05-04",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 17,
+     "registrationId": "A2600003421"
+    },
+    {
+     "date": "2027-05-11",
+     "city": "Lokeren",
+     "region": "Oost-Vlaanderen",
+     "seatsLeft": 15,
+     "registrationId": "A2600003459"
+    },
+    {
+     "date": "2027-06-09",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 15,
+     "registrationId": "A2600003425"
+    },
+    {
+     "date": "2027-07-05",
+     "city": "Zeebrugge",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 17,
+     "registrationId": "A2600003452"
+    },
+    {
+     "date": "2027-07-07",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 15,
+     "registrationId": "A2600003430"
+    },
+    {
+     "date": "2027-08-18",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 15,
+     "registrationId": "A2600003432"
+    },
+    {
+     "date": "2027-09-08",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 17,
+     "registrationId": "A2600003434"
+    },
+    {
+     "date": "2027-10-05",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 15,
+     "registrationId": "A2600003436"
+    },
+    {
+     "date": "2027-10-18",
+     "city": "Lokeren",
+     "region": "Oost-Vlaanderen",
+     "seatsLeft": 16,
+     "registrationId": "A2600003461"
+    },
+    {
+     "date": "2027-11-03",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 17,
+     "registrationId": "A2600003440"
+    },
+    {
+     "date": "2027-12-08",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 17,
+     "registrationId": "A2600003443"
+    }
+   ]
+  },
+  {
+   "category": "Code 95",
+   "title": "Temps de conduite et de repos - tachygraphes CD (MPM-007) II",
+   "code": "ODB-1002659-018",
+   "sessions": [
+    {
+     "date": "2027-01-15",
+     "city": "Kortrijk",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 10,
+     "registrationId": "A2600008280"
+    },
+    {
+     "date": "2027-03-06",
+     "city": "Tongeren",
+     "region": "Limburg",
+     "seatsLeft": 15,
+     "registrationId": "A2600003887"
+    },
+    {
+     "date": "2027-10-02",
+     "city": "Tongeren",
+     "region": "Limburg",
+     "seatsLeft": 16,
+     "registrationId": "A2600003892"
+    }
+   ]
+  },
+  {
+   "category": "ADR",
+   "title": "ADR Bijscholing Colli + Tank Cat I + II (OIF/ADR-003/MPM500006)",
+   "code": "ODB-0000171-029",
+   "sessions": [
+    {
+     "date": "2027-01-16",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 8,
+     "registrationId": "A2600003912"
+    },
+    {
+     "date": "2027-02-20",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 10,
+     "registrationId": "A2600003911"
+    },
+    {
+     "date": "2027-04-03",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 11,
+     "registrationId": "A2600003915"
+    },
+    {
+     "date": "2027-05-08",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 9,
+     "registrationId": "A2600003919"
+    },
+    {
+     "date": "2027-06-12",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 9,
+     "registrationId": "A2600003922"
+    },
+    {
+     "date": "2027-09-11",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 8,
+     "registrationId": "A2600003926"
+    },
+    {
+     "date": "2027-10-16",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 7,
+     "registrationId": "A2600003929"
+    },
+    {
+     "date": "2027-11-13",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 6,
+     "registrationId": "A2600003933"
+    },
+    {
+     "date": "2027-12-04",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 7,
+     "registrationId": "A2600003936"
+    }
+   ]
+  },
+  {
+   "category": "ADR",
+   "title": "ADR Bijscholing Colli Cat. I (OIF/ADR-003/500005)",
+   "code": "ODB-0000171-028",
+   "sessions": [
+    {
+     "date": "2027-01-16",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 3,
+     "registrationId": "A2600003906"
+    },
+    {
+     "date": "2027-02-20",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 11,
+     "registrationId": "A2600003910"
+    },
+    {
+     "date": "2027-04-03",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 6,
+     "registrationId": "A2600003914"
+    },
+    {
+     "date": "2027-05-08",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 6,
+     "registrationId": "A2600003918"
+    },
+    {
+     "date": "2027-06-12",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 11,
+     "registrationId": "A2600003921"
+    },
+    {
+     "date": "2027-09-11",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 7,
+     "registrationId": "A2600003925"
+    },
+    {
+     "date": "2027-10-16",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 10,
+     "registrationId": "A2600003928"
+    },
+    {
+     "date": "2027-11-13",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 8,
+     "registrationId": "A2600003932"
+    },
+    {
+     "date": "2027-12-04",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 7,
+     "registrationId": "A2600003935"
+    }
+   ]
+  },
+  {
+   "category": "ADR",
+   "title": "ADR Initiële opleiding Colli cat. I (OIF/ADR-003/500001)",
+   "code": "ODB-0000171-001",
+   "sessions": [
+    {
+     "date": "2027-01-16",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 10,
+     "registrationId": "A2600003905"
+    },
+    {
+     "date": "2027-01-23",
+     "city": "Tienen",
+     "region": "Vlaams-Brabant",
+     "seatsLeft": 4,
+     "registrationId": "A2600007410"
+    },
+    {
+     "date": "2027-02-20",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 10,
+     "registrationId": "A2600003908"
+    },
+    {
+     "date": "2027-03-20",
+     "city": "Tienen",
+     "region": "Vlaams-Brabant",
+     "seatsLeft": 7,
+     "registrationId": "A2600007478"
+    },
+    {
+     "date": "2027-04-03",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 8,
+     "registrationId": "A2600003913"
+    },
+    {
+     "date": "2027-05-08",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 9,
+     "registrationId": "A2600003916"
+    },
+    {
+     "date": "2027-06-12",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 9,
+     "registrationId": "A2600003920"
+    },
+    {
+     "date": "2027-09-11",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 9,
+     "registrationId": "A2600003923"
+    },
+    {
+     "date": "2027-10-16",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 9,
+     "registrationId": "A2600003927"
+    },
+    {
+     "date": "2027-11-13",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 11,
+     "registrationId": "A2600003930"
+    },
+    {
+     "date": "2027-12-04",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 9,
+     "registrationId": "A2600003934"
+    }
+   ]
+  },
+  {
+   "category": "Code 95",
+   "title": "Dode hoekongevallen en manoeuvreerschade C III - (MPM-090)",
+   "code": "ODB-1003562-003",
+   "sessions": [
+    {
+     "date": "2027-01-16",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 7,
+     "registrationId": "A2600003866"
+    },
+    {
+     "date": "2027-03-17",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 8,
+     "registrationId": "A2600003867"
+    },
+    {
+     "date": "2027-05-15",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 9,
+     "registrationId": "A2600003868"
+    },
+    {
+     "date": "2027-07-30",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 18,
+     "registrationId": "A2600002827"
+    },
+    {
+     "date": "2027-09-25",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 10,
+     "registrationId": "A2600003869"
+    },
+    {
+     "date": "2027-11-13",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 9,
+     "registrationId": "A2600003870"
+    }
+   ]
+  },
+  {
+   "category": "Code 95",
+   "title": "Rij en Rusttijden, analoge en digitale tachograaf CD (MPM-001) II",
+   "code": "ODB-0000171-024",
+   "sessions": [
+    {
+     "date": "2027-01-16",
+     "city": "Borgloon",
+     "region": "Limburg",
+     "seatsLeft": 12,
+     "registrationId": "A2600002839"
+    },
+    {
+     "date": "2027-01-19",
+     "city": "Lummen",
+     "region": "Limburg",
+     "seatsLeft": 9,
+     "registrationId": "A2600002789"
+    },
+    {
+     "date": "2027-01-26",
+     "city": "Antwerpen",
+     "region": "Antwerpen",
+     "seatsLeft": 7,
+     "registrationId": "A2600002908"
+    },
+    {
+     "date": "2027-02-01",
+     "city": "Zeebrugge",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 13,
+     "registrationId": "A2600003370"
+    },
+    {
+     "date": "2027-02-06",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 7,
+     "registrationId": "A2600002806"
+    },
+    {
+     "date": "2027-02-09",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 11,
+     "registrationId": "A2600002813"
+    },
+    {
+     "date": "2027-02-16",
+     "city": "Steenokkerzeel",
+     "region": "Vlaams-Brabant",
+     "seatsLeft": 16,
+     "registrationId": "A2600004006"
+    },
+    {
+     "date": "2027-02-23",
+     "city": "Antwerpen",
+     "region": "Antwerpen",
+     "seatsLeft": 9,
+     "registrationId": "A2600002920"
+    },
+    {
+     "date": "2027-02-27",
+     "city": "Wortegem Petegem",
+     "region": "Oost-Vlaanderen",
+     "seatsLeft": 17,
+     "registrationId": "A2600003874"
+    },
+    {
+     "date": "2027-03-09",
+     "city": "Antwerpen",
+     "region": "Antwerpen",
+     "seatsLeft": 7,
+     "registrationId": "A2600002926"
+    },
+    {
+     "date": "2027-03-13",
+     "city": "Lier",
+     "region": "Antwerpen",
+     "seatsLeft": 13,
+     "registrationId": "A2600005253"
+    },
+    {
+     "date": "2027-03-15",
+     "city": "Lier",
+     "region": "Antwerpen",
+     "seatsLeft": 14,
+     "registrationId": "A2600005248"
+    },
+    {
+     "date": "2027-03-16",
+     "city": "Borgloon",
+     "region": "Limburg",
+     "seatsLeft": 11,
+     "registrationId": "A2600002849"
+    },
+    {
+     "date": "2027-03-20",
+     "city": "Lummen",
+     "region": "Limburg",
+     "seatsLeft": 15,
+     "registrationId": "A2600002801"
+    },
+    {
+     "date": "2027-03-23",
+     "city": "Antwerpen",
+     "region": "Antwerpen",
+     "seatsLeft": 7,
+     "registrationId": "A2600002931"
+    },
+    {
+     "date": "2027-03-31",
+     "city": "Lokeren",
+     "region": "Oost-Vlaanderen",
+     "seatsLeft": 15,
+     "registrationId": "A2600003393"
+    },
+    {
+     "date": "2027-04-15",
+     "city": "Lier",
+     "region": "Antwerpen",
+     "seatsLeft": 14,
+     "registrationId": "A2600005259"
+    },
+    {
+     "date": "2027-04-19",
+     "city": "Zeebrugge",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 12,
+     "registrationId": "A2600003375"
+    },
+    {
+     "date": "2027-04-20",
+     "city": "Lummen",
+     "region": "Limburg",
+     "seatsLeft": 14,
+     "registrationId": "A2600002794"
+    },
+    {
+     "date": "2027-04-24",
+     "city": "Tienen",
+     "region": "Vlaams-Brabant",
+     "seatsLeft": 15,
+     "registrationId": "A2600002875"
+    },
+    {
+     "date": "2027-04-27",
+     "city": "Antwerpen",
+     "region": "Antwerpen",
+     "seatsLeft": 11,
+     "registrationId": "A2600002936"
+    },
+    {
+     "date": "2027-05-11",
+     "city": "Lier",
+     "region": "Antwerpen",
+     "seatsLeft": 17,
+     "registrationId": "A2600005312"
+    },
+    {
+     "date": "2027-05-25",
+     "city": "Antwerpen",
+     "region": "Antwerpen",
+     "seatsLeft": 13,
+     "registrationId": "A2600002941"
+    },
+    {
+     "date": "2027-06-08",
+     "city": "Borgloon",
+     "region": "Limburg",
+     "seatsLeft": 14,
+     "registrationId": "A2600002868"
+    },
+    {
+     "date": "2027-06-12",
+     "city": "Borgloon",
+     "region": "Limburg",
+     "seatsLeft": 13,
+     "registrationId": "A2600002845"
+    },
+    {
+     "date": "2027-06-12",
+     "city": "Lier",
+     "region": "Antwerpen",
+     "seatsLeft": 16,
+     "registrationId": "A2600005325"
+    },
+    {
+     "date": "2027-06-18",
+     "city": "Lier",
+     "region": "Antwerpen",
+     "seatsLeft": 17,
+     "registrationId": "A2600005324"
+    },
+    {
+     "date": "2027-06-22",
+     "city": "Antwerpen",
+     "region": "Antwerpen",
+     "seatsLeft": 8,
+     "registrationId": "A2600002993"
+    },
+    {
+     "date": "2027-07-06",
+     "city": "Lier",
+     "region": "Antwerpen",
+     "seatsLeft": 18,
+     "registrationId": "A2600005340"
+    },
+    {
+     "date": "2027-07-14",
+     "city": "Lokeren",
+     "region": "Oost-Vlaanderen",
+     "seatsLeft": 15,
+     "registrationId": "A2600003398"
+    },
+    {
+     "date": "2027-07-27",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 18,
+     "registrationId": "A2600002823"
+    },
+    {
+     "date": "2027-08-13",
+     "city": "Lier",
+     "region": "Antwerpen",
+     "seatsLeft": 19,
+     "registrationId": "A2600005349"
+    },
+    {
+     "date": "2027-08-17",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 17,
+     "registrationId": "A2600002829"
+    },
+    {
+     "date": "2027-08-21",
+     "city": "Tienen",
+     "region": "Vlaams-Brabant",
+     "seatsLeft": 16,
+     "registrationId": "A2600002878"
+    },
+    {
+     "date": "2027-08-23",
+     "city": "Zeebrugge",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 14,
+     "registrationId": "A2600003380"
+    },
+    {
+     "date": "2027-09-09",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 14,
+     "registrationId": "A2600003416"
+    },
+    {
+     "date": "2027-09-25",
+     "city": "Wortegem Petegem",
+     "region": "Oost-Vlaanderen",
+     "seatsLeft": 19,
+     "registrationId": "A2600003879"
+    },
+    {
+     "date": "2027-10-14",
+     "city": "Lummen",
+     "region": "Limburg",
+     "seatsLeft": 15,
+     "registrationId": "A2600003497"
+    },
+    {
+     "date": "2027-10-18",
+     "city": "Lokeren",
+     "region": "Oost-Vlaanderen",
+     "seatsLeft": 15,
+     "registrationId": "A2600003403"
+    },
+    {
+     "date": "2027-10-19",
+     "city": "Antwerpen",
+     "region": "Antwerpen",
+     "seatsLeft": 9,
+     "registrationId": "A2600002998"
+    },
+    {
+     "date": "2027-11-16",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 14,
+     "registrationId": "A2600003424"
+    },
+    {
+     "date": "2027-11-22",
+     "city": "Zeebrugge",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 15,
+     "registrationId": "A2600003385"
+    },
+    {
+     "date": "2027-11-30",
+     "city": "Antwerpen",
+     "region": "Antwerpen",
+     "seatsLeft": 13,
+     "registrationId": "A2600003003"
+    },
+    {
+     "date": "2027-12-21",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 14,
+     "registrationId": "A2600003437"
+    }
+   ]
+  },
+  {
+   "category": "Veiligheid",
+   "title": "ACT voor HR: mentale weerbaarheid onder druk",
+   "code": null,
+   "sessions": [
+    {
+     "date": "2027-01-19",
+     "city": "Hasselt",
+     "region": "Limburg",
+     "seatsLeft": 10,
+     "registrationId": "A2600007806"
+    }
+   ]
+  },
+  {
+   "category": "Veiligheid",
+   "title": "Aanslaan van lasten IS006",
+   "code": null,
+   "sessions": [
+    {
+     "date": "2027-01-19",
+     "city": "Bilzen",
+     "region": "Limburg",
+     "seatsLeft": 3,
+     "registrationId": "A2600008354"
+    },
+    {
+     "date": "2027-02-05",
+     "city": "Bilzen",
+     "region": "Limburg",
+     "seatsLeft": 4,
+     "registrationId": "A2600008362"
+    }
+   ]
+  },
+  {
+   "category": "Veiligheid",
+   "title": "EHBO Basis Hulpverlener (16u)",
+   "code": "ODB-0000172-008",
+   "sessions": [
+    {
+     "date": "2027-01-19",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 11,
+     "registrationId": "A2600003604"
+    },
+    {
+     "date": "2027-02-16",
+     "city": "Zeebrugge",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 12,
+     "registrationId": "A2600004007"
+    },
+    {
+     "date": "2027-03-08",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 14,
+     "registrationId": "A2600003605"
+    },
+    {
+     "date": "2027-05-11",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 10,
+     "registrationId": "A2600003606"
+    },
+    {
+     "date": "2027-06-22",
+     "city": "Zeebrugge",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 10,
+     "registrationId": "A2600004012"
+    },
+    {
+     "date": "2027-09-06",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 11,
+     "registrationId": "A2600003607"
+    },
+    {
+     "date": "2027-11-04",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 15,
+     "registrationId": "A2600003608"
+    },
+    {
+     "date": "2027-12-14",
+     "city": "Zeebrugge",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 13,
+     "registrationId": "A2600004011"
+    }
+   ]
+  },
+  {
+   "category": "Intern transport",
+   "title": "Rolbrugbedienaar 1-daagse",
+   "code": null,
+   "sessions": [
+    {
+     "date": "2027-01-19",
+     "city": "Paal",
+     "region": "Limburg",
+     "seatsLeft": 8,
+     "registrationId": "A2600003747"
+    },
+    {
+     "date": "2027-01-27",
+     "city": "Genk",
+     "region": "Limburg",
+     "seatsLeft": 5,
+     "registrationId": "A2600003742"
+    },
+    {
+     "date": "2027-01-28",
+     "city": "Kortrijk",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 5,
+     "registrationId": "A2600005477"
+    },
+    {
+     "date": "2027-02-17",
+     "city": "Kortrijk",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 7,
+     "registrationId": "A2600005478"
+    },
+    {
+     "date": "2027-02-24",
+     "city": "Paal",
+     "region": "Limburg",
+     "seatsLeft": 8,
+     "registrationId": "A2600003748"
+    },
+    {
+     "date": "2027-03-26",
+     "city": "Genk",
+     "region": "Limburg",
+     "seatsLeft": 7,
+     "registrationId": "A2600003743"
+    },
+    {
+     "date": "2027-03-31",
+     "city": "Genk",
+     "region": "Limburg",
+     "seatsLeft": 8,
+     "registrationId": "A2600005627"
+    },
+    {
+     "date": "2027-04-07",
+     "city": "Paal",
+     "region": "Limburg",
+     "seatsLeft": 6,
+     "registrationId": "A2600003749"
+    },
+    {
+     "date": "2027-04-08",
+     "city": "Kortrijk",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 8,
+     "registrationId": "A2600005480"
+    },
+    {
+     "date": "2027-04-30",
+     "city": "Kortrijk",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 6,
+     "registrationId": "A2600005481"
+    },
+    {
+     "date": "2027-06-29",
+     "city": "Genk",
+     "region": "Limburg",
+     "seatsLeft": 8,
+     "registrationId": "A2600003744"
+    },
+    {
+     "date": "2027-07-05",
+     "city": "Paal",
+     "region": "Limburg",
+     "seatsLeft": 7,
+     "registrationId": "A2600003750"
+    },
+    {
+     "date": "2027-09-10",
+     "city": "Kortrijk",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 6,
+     "registrationId": "A2600005483"
+    },
+    {
+     "date": "2027-09-29",
+     "city": "Genk",
+     "region": "Limburg",
+     "seatsLeft": 8,
+     "registrationId": "A2600003745"
+    },
+    {
+     "date": "2027-10-13",
+     "city": "Kortrijk",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 7,
+     "registrationId": "A2600005484"
+    },
+    {
+     "date": "2027-10-15",
+     "city": "Paal",
+     "region": "Limburg",
+     "seatsLeft": 8,
+     "registrationId": "A2600003751"
+    },
+    {
+     "date": "2027-11-30",
+     "city": "Genk",
+     "region": "Limburg",
+     "seatsLeft": 7,
+     "registrationId": "A2600003746"
+    },
+    {
+     "date": "2027-12-08",
+     "city": "Paal",
+     "region": "Limburg",
+     "seatsLeft": 8,
+     "registrationId": "A2600003752"
+    },
+    {
+     "date": "2027-12-21",
+     "city": "Kortrijk",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 8,
+     "registrationId": "A2600005486"
+    }
+   ]
+  },
+  {
+   "category": "Veiligheid",
+   "title": "Human Skills: Spark your potential",
+   "code": null,
+   "sessions": [
+    {
+     "date": "2027-01-21",
+     "city": "Hasselt",
+     "region": "Limburg",
+     "seatsLeft": 10,
+     "registrationId": "A2600007803"
+    }
+   ]
+  },
+  {
+   "category": "Veiligheid",
+   "title": "Human Skills: Verbindend communiceren",
+   "code": null,
+   "sessions": [
+    {
+     "date": "2027-01-22",
+     "city": "Hasselt",
+     "region": "Limburg",
+     "seatsLeft": 10,
+     "registrationId": "A2600007804"
+    }
+   ]
+  },
+  {
+   "category": "Code 95",
+   "title": "Situation d'urgence, déclaration d'accident C&D(MPM-098) III",
+   "code": "ODB-1002659-016",
+   "sessions": [
+    {
+     "date": "2027-01-22",
+     "city": "Kortrijk",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 11,
+     "registrationId": "A2600008281"
+    }
+   ]
+  },
+  {
+   "category": "Veiligheid",
+   "title": "Werken op hoogte module III: Bevoegde persoon opbouw en controle Steiger",
+   "code": "ODB-0000172-001",
+   "sessions": [
+    {
+     "date": "2027-01-22",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 7,
+     "registrationId": "A2600003797"
+    },
+    {
+     "date": "2027-06-16",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 8,
+     "registrationId": "A2600003802"
+    },
+    {
+     "date": "2027-11-29",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 11,
+     "registrationId": "A2600003805"
+    }
+   ]
+  },
+  {
+   "category": "Code 95",
+   "title": "Criminaliteit C code 109 (MPM-109) III",
+   "code": null,
+   "sessions": [
+    {
+     "date": "2027-01-23",
+     "city": "Lier",
+     "region": "Antwerpen",
+     "seatsLeft": 17,
+     "registrationId": "A2600005233"
+    }
+   ]
+  },
+  {
+   "category": "Code 95",
+   "title": "Veilig transport asbestafval (MPM-106) III",
+   "code": null,
+   "sessions": [
+    {
+     "date": "2027-01-25",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 16,
+     "registrationId": "A2600008229"
+    }
+   ]
+  },
+  {
+   "category": "Veiligheid",
+   "title": "BA5 (voor toekenning bevoegdheidsverklaring)",
+   "code": "ODB-0000172-003",
+   "sessions": [
+    {
+     "date": "2027-01-26",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 11,
+     "registrationId": "A2600003574"
+    },
+    {
+     "date": "2027-03-09",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 10,
+     "registrationId": "A2600003575"
+    },
+    {
+     "date": "2027-03-30",
+     "city": "Lokeren",
+     "region": "Oost-Vlaanderen",
+     "seatsLeft": 10,
+     "registrationId": "A2600003771"
+    },
+    {
+     "date": "2027-04-14",
+     "city": "Zeebrugge",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 12,
+     "registrationId": "A2600003765"
+    },
+    {
+     "date": "2027-05-10",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 13,
+     "registrationId": "A2600003576"
+    },
+    {
+     "date": "2027-09-14",
+     "city": "Zeebrugge",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 12,
+     "registrationId": "A2600003766"
+    },
+    {
+     "date": "2027-10-07",
+     "city": "Lokeren",
+     "region": "Oost-Vlaanderen",
+     "seatsLeft": 10,
+     "registrationId": "A2600003769"
+    },
+    {
+     "date": "2027-10-19",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 14,
+     "registrationId": "A2600003577"
+    },
+    {
+     "date": "2027-12-07",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 11,
+     "registrationId": "A2600003578"
+    }
+   ]
+  },
+  {
+   "category": "Veiligheid",
+   "title": "Basisveiligheidsopleiding - aangepast aan de bouwsector - Basis Module",
+   "code": "ODB-1002665-001",
+   "sessions": [
+    {
+     "date": "2027-01-26",
+     "city": "Zeebrugge",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 14,
+     "registrationId": "A2600003788"
+    },
+    {
+     "date": "2027-01-28",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 13,
+     "registrationId": "A2600003775"
+    },
+    {
+     "date": "2027-02-22",
+     "city": "Lokeren",
+     "region": "Oost-Vlaanderen",
+     "seatsLeft": 11,
+     "registrationId": "A2600003784"
+    },
+    {
+     "date": "2027-02-25",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 16,
+     "registrationId": "A2600003776"
+    },
+    {
+     "date": "2027-03-17",
+     "city": "Zeebrugge",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 13,
+     "registrationId": "A2600003789"
+    },
+    {
+     "date": "2027-03-25",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 12,
+     "registrationId": "A2600003777"
+    },
+    {
+     "date": "2027-04-21",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 13,
+     "registrationId": "A2600003778"
+    },
+    {
+     "date": "2027-04-23",
+     "city": "Lokeren",
+     "region": "Oost-Vlaanderen",
+     "seatsLeft": 13,
+     "registrationId": "A2600003785"
+    },
+    {
+     "date": "2027-05-10",
+     "city": "Zeebrugge",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 9,
+     "registrationId": "A2600003791"
+    },
+    {
+     "date": "2027-05-27",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 14,
+     "registrationId": "A2600003779"
+    },
+    {
+     "date": "2027-06-10",
+     "city": "Lokeren",
+     "region": "Oost-Vlaanderen",
+     "seatsLeft": 10,
+     "registrationId": "A2600003786"
+    },
+    {
+     "date": "2027-06-25",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 11,
+     "registrationId": "A2600003780"
+    },
+    {
+     "date": "2027-09-15",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 12,
+     "registrationId": "A2600003781"
+    },
+    {
+     "date": "2027-09-27",
+     "city": "Zeebrugge",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 13,
+     "registrationId": "A2600003790"
+    },
+    {
+     "date": "2027-10-19",
+     "city": "Lokeren",
+     "region": "Oost-Vlaanderen",
+     "seatsLeft": 13,
+     "registrationId": "A2600003787"
+    },
+    {
+     "date": "2027-10-21",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 13,
+     "registrationId": "A2600003782"
+    },
+    {
+     "date": "2027-11-24",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 13,
+     "registrationId": "A2600003783"
+    },
+    {
+     "date": "2027-11-30",
+     "city": "Zeebrugge",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 11,
+     "registrationId": "A2600003792"
+    }
+   ]
+  },
+  {
+   "category": "Veiligheid",
+   "title": "Train the Trainer Intern Transport",
+   "code": null,
+   "sessions": [
+    {
+     "date": "2027-01-26",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 6,
+     "registrationId": "A2600008196"
+    }
+   ]
+  },
+  {
+   "category": "Intern transport",
+   "title": "Heftruck IS-001",
+   "code": null,
+   "sessions": [
+    {
+     "date": "2027-01-27",
+     "city": "Bilzen",
+     "region": "Limburg",
+     "seatsLeft": 2,
+     "registrationId": "A2600008358"
+    },
+    {
+     "date": "2027-02-22",
+     "city": "Bilzen",
+     "region": "Limburg",
+     "seatsLeft": 4,
+     "registrationId": "A2600008368"
+    },
+    {
+     "date": "2027-03-24",
+     "city": "Bilzen",
+     "region": "Limburg",
+     "seatsLeft": 2,
+     "registrationId": "A2600008371"
+    }
+   ]
+  },
+  {
+   "category": "Veiligheid",
+   "title": "VCA VOL",
+   "code": "ODB-0000172-007",
+   "sessions": [
+    {
+     "date": "2027-01-27",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 10,
+     "registrationId": "A2600003409"
+    },
+    {
+     "date": "2027-02-10",
+     "city": "Zeebrugge",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 13,
+     "registrationId": "A2600003449"
+    },
+    {
+     "date": "2027-02-17",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 16,
+     "registrationId": "A2600003413"
+    },
+    {
+     "date": "2027-03-20",
+     "city": "Lokeren",
+     "region": "Oost-Vlaanderen",
+     "seatsLeft": 16,
+     "registrationId": "A2600003458"
+    },
+    {
+     "date": "2027-03-24",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 15,
+     "registrationId": "A2600003417"
+    },
+    {
+     "date": "2027-04-29",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 15,
+     "registrationId": "A2600003420"
+    },
+    {
+     "date": "2027-05-20",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 17,
+     "registrationId": "A2600003423"
+    },
+    {
+     "date": "2027-05-27",
+     "city": "Zeebrugge",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 16,
+     "registrationId": "A2600003451"
+    },
+    {
+     "date": "2027-06-07",
+     "city": "Lokeren",
+     "region": "Oost-Vlaanderen",
+     "seatsLeft": 17,
+     "registrationId": "A2600003460"
+    },
+    {
+     "date": "2027-06-30",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 17,
+     "registrationId": "A2600003426"
+    },
+    {
+     "date": "2027-07-12",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 17,
+     "registrationId": "A2600003431"
+    },
+    {
+     "date": "2027-08-25",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 16,
+     "registrationId": "A2600003433"
+    },
+    {
+     "date": "2027-09-15",
+     "city": "Zeebrugge",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 15,
+     "registrationId": "A2600003453"
+    },
+    {
+     "date": "2027-09-22",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 16,
+     "registrationId": "A2600003435"
+    },
+    {
+     "date": "2027-10-19",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 17,
+     "registrationId": "A2600003438"
+    },
+    {
+     "date": "2027-11-17",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 15,
+     "registrationId": "A2600003442"
+    },
+    {
+     "date": "2027-12-16",
+     "city": "Lokeren",
+     "region": "Oost-Vlaanderen",
+     "seatsLeft": 14,
+     "registrationId": "A2600003462"
+    },
+    {
+     "date": "2027-12-20",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 16,
+     "registrationId": "A2600003444"
+    }
+   ]
+  },
+  {
+   "category": "Code 95",
+   "title": "Wegcode Internationaal C & D (MPM-068) II",
+   "code": "ODB-0000171-027",
+   "sessions": [
+    {
+     "date": "2027-01-27",
+     "city": "Antwerpen",
+     "region": "Antwerpen",
+     "seatsLeft": 9,
+     "registrationId": "A2600002910"
+    },
+    {
+     "date": "2027-02-10",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 15,
+     "registrationId": "A2600002814"
+    },
+    {
+     "date": "2027-02-20",
+     "city": "Lummen",
+     "region": "Limburg",
+     "seatsLeft": 16,
+     "registrationId": "A2600002799"
+    },
+    {
+     "date": "2027-02-23",
+     "city": "Zeebrugge",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 13,
+     "registrationId": "A2600003387"
+    },
+    {
+     "date": "2027-02-24",
+     "city": "Antwerpen",
+     "region": "Antwerpen",
+     "seatsLeft": 7,
+     "registrationId": "A2600002921"
+    },
+    {
+     "date": "2027-03-10",
+     "city": "Antwerpen",
+     "region": "Antwerpen",
+     "seatsLeft": 8,
+     "registrationId": "A2600002927"
+    },
+    {
+     "date": "2027-03-24",
+     "city": "Antwerpen",
+     "region": "Antwerpen",
+     "seatsLeft": 8,
+     "registrationId": "A2600002932"
+    },
+    {
+     "date": "2027-04-10",
+     "city": "Borgloon",
+     "region": "Limburg",
+     "seatsLeft": 13,
+     "registrationId": "A2600002842"
+    },
+    {
+     "date": "2027-04-16",
+     "city": "Lier",
+     "region": "Antwerpen",
+     "seatsLeft": 12,
+     "registrationId": "A2600005260"
+    },
+    {
+     "date": "2027-04-21",
+     "city": "Lummen",
+     "region": "Limburg",
+     "seatsLeft": 14,
+     "registrationId": "A2600002795"
+    },
+    {
+     "date": "2027-04-26",
+     "city": "Lokeren",
+     "region": "Oost-Vlaanderen",
+     "seatsLeft": 13,
+     "registrationId": "A2600003407"
+    },
+    {
+     "date": "2027-04-28",
+     "city": "Antwerpen",
+     "region": "Antwerpen",
+     "seatsLeft": 12,
+     "registrationId": "A2600002937"
+    },
+    {
+     "date": "2027-05-08",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 15,
+     "registrationId": "A2600002809"
+    },
+    {
+     "date": "2027-05-14",
+     "city": "Lier",
+     "region": "Antwerpen",
+     "seatsLeft": 16,
+     "registrationId": "A2600005315"
+    },
+    {
+     "date": "2027-05-26",
+     "city": "Antwerpen",
+     "region": "Antwerpen",
+     "seatsLeft": 15,
+     "registrationId": "A2600002942"
+    },
+    {
+     "date": "2027-05-26",
+     "city": "Zeebrugge",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 14,
+     "registrationId": "A2600003376"
+    },
+    {
+     "date": "2027-06-09",
+     "city": "Borgloon",
+     "region": "Limburg",
+     "seatsLeft": 13,
+     "registrationId": "A2600002869"
+    },
+    {
+     "date": "2027-06-23",
+     "city": "Antwerpen",
+     "region": "Antwerpen",
+     "seatsLeft": 9,
+     "registrationId": "A2600002994"
+    },
+    {
+     "date": "2027-07-29",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 16,
+     "registrationId": "A2600002826"
+    },
+    {
+     "date": "2027-08-09",
+     "city": "Lier",
+     "region": "Antwerpen",
+     "seatsLeft": 17,
+     "registrationId": "A2600005345"
+    },
+    {
+     "date": "2027-08-30",
+     "city": "Lokeren",
+     "region": "Oost-Vlaanderen",
+     "seatsLeft": 13,
+     "registrationId": "A2600003399"
+    },
+    {
+     "date": "2027-09-08",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 13,
+     "registrationId": "A2600003414"
+    },
+    {
+     "date": "2027-09-14",
+     "city": "Zeebrugge",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 14,
+     "registrationId": "A2600003381"
+    },
+    {
+     "date": "2027-10-13",
+     "city": "Lummen",
+     "region": "Limburg",
+     "seatsLeft": 13,
+     "registrationId": "A2600003496"
+    },
+    {
+     "date": "2027-10-20",
+     "city": "Antwerpen",
+     "region": "Antwerpen",
+     "seatsLeft": 7,
+     "registrationId": "A2600002999"
+    },
+    {
+     "date": "2027-11-08",
+     "city": "Lokeren",
+     "region": "Oost-Vlaanderen",
+     "seatsLeft": 15,
+     "registrationId": "A2600003404"
+    },
+    {
+     "date": "2027-11-18",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 14,
+     "registrationId": "A2600003428"
+    },
+    {
+     "date": "2027-12-01",
+     "city": "Antwerpen",
+     "region": "Antwerpen",
+     "seatsLeft": 11,
+     "registrationId": "A2600003004"
+    },
+    {
+     "date": "2027-12-06",
+     "city": "Zeebrugge",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 14,
+     "registrationId": "A2600003386"
+    }
+   ]
+  },
+  {
+   "category": "Code 95",
+   "title": "Conduite économique et écologique individuelle C (MPM-0094) I",
+   "code": "ODB-1002659-006",
+   "sessions": [
+    {
+     "date": "2027-01-29",
+     "city": "Kortrijk",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 1,
+     "registrationId": "A2600008282"
+    },
+    {
+     "date": "2027-06-05",
+     "city": "Tongeren",
+     "region": "Limburg",
+     "seatsLeft": 9,
+     "registrationId": "A2600003890"
+    }
+   ]
+  },
+  {
+   "category": "Code 95",
+   "title": "Wegcode Nationaal C&D II (MPM-092)",
+   "code": "ODB-0000171-027",
+   "sessions": [
+    {
+     "date": "2027-01-30",
+     "city": "Tienen",
+     "region": "Vlaams-Brabant",
+     "seatsLeft": 15,
+     "registrationId": "A2600002872"
+    },
+    {
+     "date": "2027-02-17",
+     "city": "Steenokkerzeel",
+     "region": "Vlaams-Brabant",
+     "seatsLeft": 18,
+     "registrationId": "A2600004008"
+    },
+    {
+     "date": "2027-02-17",
+     "city": "Lier",
+     "region": "Antwerpen",
+     "seatsLeft": 14,
+     "registrationId": "A2600005244"
+    },
+    {
+     "date": "2027-03-19",
+     "city": "Lier",
+     "region": "Antwerpen",
+     "seatsLeft": 13,
+     "registrationId": "A2600005252"
+    },
+    {
+     "date": "2027-04-10",
+     "city": "Lier",
+     "region": "Antwerpen",
+     "seatsLeft": 16,
+     "registrationId": "A2600005261"
+    },
+    {
+     "date": "2027-04-24",
+     "city": "Wortegem Petegem",
+     "region": "Oost-Vlaanderen",
+     "seatsLeft": 18,
+     "registrationId": "A2600003876"
+    },
+    {
+     "date": "2027-06-26",
+     "city": "Tienen",
+     "region": "Vlaams-Brabant",
+     "seatsLeft": 12,
+     "registrationId": "A2600002877"
+    },
+    {
+     "date": "2027-08-07",
+     "city": "Lummen",
+     "region": "Limburg",
+     "seatsLeft": 18,
+     "registrationId": "A2600002804"
+    },
+    {
+     "date": "2027-08-18",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 16,
+     "registrationId": "A2600002832"
+    },
+    {
+     "date": "2027-12-20",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 15,
+     "registrationId": "A2600003445"
+    }
+   ]
+  },
+  {
+   "category": "Intern transport",
+   "title": "Chariot élévateur",
+   "code": null,
+   "sessions": [
+    {
+     "date": "2027-02-01",
+     "city": "Kortrijk",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 3,
+     "registrationId": "A2600005500"
+    },
+    {
+     "date": "2027-04-05",
+     "city": "Kortrijk",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 3,
+     "registrationId": "A2600005538"
+    },
+    {
+     "date": "2027-06-01",
+     "city": "Kortrijk",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 3,
+     "registrationId": "A2600005615"
+    },
+    {
+     "date": "2027-10-19",
+     "city": "Kortrijk",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 3,
+     "registrationId": "A2600005618"
+    },
+    {
+     "date": "2027-12-14",
+     "city": "Kortrijk",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 3,
+     "registrationId": "A2600005621"
+    }
+   ]
+  },
+  {
+   "category": "Intern transport",
+   "title": "Chariot élévateur 2 jours",
+   "code": null,
+   "sessions": [
+    {
+     "date": "2027-02-01",
+     "city": "Kortrijk",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 4,
+     "registrationId": "A2600005499"
+    },
+    {
+     "date": "2027-04-05",
+     "city": "Kortrijk",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 3,
+     "registrationId": "A2600005536"
+    },
+    {
+     "date": "2027-06-01",
+     "city": "Kortrijk",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 3,
+     "registrationId": "A2600005613"
+    },
+    {
+     "date": "2027-10-19",
+     "city": "Kortrijk",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 4,
+     "registrationId": "A2600005616"
+    },
+    {
+     "date": "2027-12-14",
+     "city": "Kortrijk",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 4,
+     "registrationId": "A2600005619"
+    }
+   ]
+  },
+  {
+   "category": "Veiligheid",
+   "title": "EHBO Bijscholing Hulpverlener (4u)",
+   "code": "ODB-0000172-009",
+   "sessions": [
+    {
+     "date": "2027-02-02",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 8,
+     "registrationId": "A2600003611"
+    },
+    {
+     "date": "2027-02-18",
+     "city": "Zeebrugge",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 9,
+     "registrationId": "A2600004025"
+    },
+    {
+     "date": "2027-04-08",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 19,
+     "registrationId": "A2600003612"
+    },
+    {
+     "date": "2027-06-17",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 18,
+     "registrationId": "A2600003613"
+    },
+    {
+     "date": "2027-10-18",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 17,
+     "registrationId": "A2600003614"
+    },
+    {
+     "date": "2027-10-21",
+     "city": "Zeebrugge",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 10,
+     "registrationId": "A2600004027"
+    },
+    {
+     "date": "2027-12-06",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 19,
+     "registrationId": "A2600003615"
+    }
+   ]
+  },
+  {
+   "category": "Veiligheid",
+   "title": "Kleine brandblusmiddelen",
+   "code": null,
+   "sessions": [
+    {
+     "date": "2027-02-02",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 13,
+     "registrationId": "A2600003618"
+    },
+    {
+     "date": "2027-02-18",
+     "city": "Zeebrugge",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 9,
+     "registrationId": "A2600004026"
+    },
+    {
+     "date": "2027-04-08",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 18,
+     "registrationId": "A2600003619"
+    },
+    {
+     "date": "2027-06-17",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 18,
+     "registrationId": "A2600003620"
+    },
+    {
+     "date": "2027-10-18",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 16,
+     "registrationId": "A2600003621"
+    },
+    {
+     "date": "2027-10-21",
+     "city": "Zeebrugge",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 9,
+     "registrationId": "A2600004028"
+    },
+    {
+     "date": "2027-12-06",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 19,
+     "registrationId": "A2600003623"
+    }
+   ]
+  },
+  {
+   "category": "Code 95",
+   "title": "Code de la route National C&D (MPM097) II",
+   "code": "ODB-1002659-013",
+   "sessions": [
+    {
+     "date": "2027-02-05",
+     "city": "Kortrijk",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 9,
+     "registrationId": "A2600008283"
+    },
+    {
+     "date": "2027-04-03",
+     "city": "Tongeren",
+     "region": "Limburg",
+     "seatsLeft": 18,
+     "registrationId": "A2600003888"
+    },
+    {
+     "date": "2027-11-06",
+     "city": "Tongeren",
+     "region": "Limburg",
+     "seatsLeft": 17,
+     "registrationId": "A2600003893"
+    }
+   ]
+  },
+  {
+   "category": "Code 95",
+   "title": "Premiers Secours code 95 - (MPM083) III",
+   "code": "ODB-1002659-008",
+   "sessions": [
+    {
+     "date": "2027-02-06",
+     "city": "Tongeren",
+     "region": "Limburg",
+     "seatsLeft": 17,
+     "registrationId": "A2600003886"
+    },
+    {
+     "date": "2027-09-04",
+     "city": "Tongeren",
+     "region": "Limburg",
+     "seatsLeft": 17,
+     "registrationId": "A2600003891"
+    }
+   ]
+  },
+  {
+   "category": "Veiligheid",
+   "title": "Werken op hoogte module I + II",
+   "code": "ODB-0000172-010",
+   "sessions": [
+    {
+     "date": "2027-02-16",
+     "city": "Deinze Nazareth",
+     "region": "Oost-Vlaanderen",
+     "seatsLeft": 4,
+     "registrationId": "A2600003009"
+    },
+    {
+     "date": "2027-02-18",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 10,
+     "registrationId": "A2600003798"
+    },
+    {
+     "date": "2027-03-18",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 9,
+     "registrationId": "A2600003799"
+    },
+    {
+     "date": "2027-04-26",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 10,
+     "registrationId": "A2600003800"
+    },
+    {
+     "date": "2027-04-29",
+     "city": "Deinze Nazareth",
+     "region": "Oost-Vlaanderen",
+     "seatsLeft": 11,
+     "registrationId": "A2600003010"
+    },
+    {
+     "date": "2027-05-03",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 11,
+     "registrationId": "A2600003801"
+    },
+    {
+     "date": "2027-06-18",
+     "city": "Deinze Nazareth",
+     "region": "Oost-Vlaanderen",
+     "seatsLeft": 11,
+     "registrationId": "A2600003013"
+    },
+    {
+     "date": "2027-09-13",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 11,
+     "registrationId": "A2600003803"
+    },
+    {
+     "date": "2027-09-21",
+     "city": "Deinze Nazareth",
+     "region": "Oost-Vlaanderen",
+     "seatsLeft": 12,
+     "registrationId": "A2600003014"
+    },
+    {
+     "date": "2027-10-20",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 12,
+     "registrationId": "A2600003804"
+    },
+    {
+     "date": "2027-11-25",
+     "city": "Deinze Nazareth",
+     "region": "Oost-Vlaanderen",
+     "seatsLeft": 9,
+     "registrationId": "A2600003015"
+    },
+    {
+     "date": "2027-12-13",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 9,
+     "registrationId": "A2600003806"
+    }
+   ]
+  },
+  {
+   "category": "Code 95",
+   "title": "Noodsituaties C&D (MPM-096) III",
+   "code": "ODB-0000171-023",
+   "sessions": [
+    {
+     "date": "2027-02-18",
+     "city": "Steenokkerzeel",
+     "region": "Vlaams-Brabant",
+     "seatsLeft": 16,
+     "registrationId": "A2600004009"
+    }
+   ]
+  },
+  {
+   "category": "ADR",
+   "title": "ADR Initiële opleiding Colli + Tank cat. I en II (OIF/ADR-003/500002)",
+   "code": "ODB-0000171-002",
+   "sessions": [
+    {
+     "date": "2027-02-20",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 9,
+     "registrationId": "A2600003909"
+    },
+    {
+     "date": "2027-05-08",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 8,
+     "registrationId": "A2600003917"
+    },
+    {
+     "date": "2027-09-11",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 8,
+     "registrationId": "A2600003924"
+    },
+    {
+     "date": "2027-11-13",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 9,
+     "registrationId": "A2600003931"
+    }
+   ]
+  },
+  {
+   "category": "Intern transport",
+   "title": "Pont Roulant",
+   "code": null,
+   "sessions": [
+    {
+     "date": "2027-03-25",
+     "city": "Kortrijk",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 7,
+     "registrationId": "A2600005479"
+    },
+    {
+     "date": "2027-06-24",
+     "city": "Kortrijk",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 7,
+     "registrationId": "A2600005482"
+    },
+    {
+     "date": "2027-11-23",
+     "city": "Kortrijk",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 6,
+     "registrationId": "A2600005485"
+    }
+   ]
+  },
+  {
+   "category": "Intern transport",
+   "title": "Chariot à mât rétractable",
+   "code": null,
+   "sessions": [
+    {
+     "date": "2027-04-05",
+     "city": "Kortrijk",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 3,
+     "registrationId": "A2600005537"
+    },
+    {
+     "date": "2027-06-01",
+     "city": "Kortrijk",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 1,
+     "registrationId": "A2600005614"
+    },
+    {
+     "date": "2027-10-19",
+     "city": "Kortrijk",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 3,
+     "registrationId": "A2600005617"
+    },
+    {
+     "date": "2027-12-14",
+     "city": "Kortrijk",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 2,
+     "registrationId": "A2600005620"
+    }
+   ]
+  },
+  {
+   "category": "Code 95",
+   "title": "Vervoer van gevaarlijke stoffen onder vrijstelling (MPM-066) II",
+   "code": "ODB-1002704-003",
+   "sessions": [
+    {
+     "date": "2027-04-07",
+     "city": "Ham",
+     "region": "Limburg",
+     "seatsLeft": 15,
+     "registrationId": "A2600002819"
+    }
+   ]
+  },
+  {
+   "category": "Intern transport",
+   "title": "Nacelle élévatrice",
+   "code": null,
+   "sessions": [
+    {
+     "date": "2027-04-14",
+     "city": "Kortrijk",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 7,
+     "registrationId": "A2600005490"
+    },
+    {
+     "date": "2027-09-22",
+     "city": "Kortrijk",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 6,
+     "registrationId": "A2600005493"
+    },
+    {
+     "date": "2027-12-16",
+     "city": "Kortrijk",
+     "region": "West-Vlaanderen",
+     "seatsLeft": 7,
+     "registrationId": "A2600005496"
+    }
+   ]
+  },
+  {
+   "category": "Code 95",
+   "title": "Bijdragen aan het imago van de onderneming C (MPM-010) III",
+   "code": "ODB-0000171-032",
+   "sessions": [
+    {
+     "date": "2027-05-29",
+     "city": "Wortegem Petegem",
+     "region": "Oost-Vlaanderen",
+     "seatsLeft": 17,
+     "registrationId": "A2600003877"
+    },
+    {
+     "date": "2027-06-17",
+     "city": "Lier",
+     "region": "Antwerpen",
+     "seatsLeft": 19,
+     "registrationId": "A2600005323"
+    }
+   ]
+  }
+ ]
+}
