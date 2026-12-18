@@ -104,6 +104,7 @@ a.card:hover { border-color: var(--blue); }
 .tag { display: inline-block; font-size: 13px; font-weight: 600; background: var(--blue2); border-radius: 99px; padding: 3px 10px; margin-right: 4px; }
 .tag.sun { background: var(--sun); color: #121429; }
 .price { font: 800 24px var(--head); }
+.price.quiet { font-size: 18px; }
 .price small { font: 400 14px Inter, sans-serif; color: var(--mute); }
 
 .split { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 28px; align-items: center; }

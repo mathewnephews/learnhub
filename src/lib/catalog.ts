@@ -21,7 +21,8 @@ export type OfferInfo = {
   country: Country;
   format: CourseFormat;
   language: TeachLanguage;
-  priceCents: number;
+  /** Euro cents excl. VAT, or null for "price on request". */
+  priceCents: number | null;
   sessions: SessionInfo[];
 };
 export type CourseInfo = {
@@ -29,9 +30,11 @@ export type CourseInfo = {
   slug: string;
   categoryId: string;
   title: string;
-  summary: string;
-  duration: string;
-  certificate: string;
+  summary: string | null;
+  duration: string | null;
+  certificate: string | null;
+  /** The provider's course or recognition code. */
+  code: string | null;
   offers: OfferInfo[];
 };
 
@@ -51,7 +54,7 @@ async function loadCatalog(lang: Locale, courseSlug?: string): Promise<CourseInf
         courseSlug ? eq(s.courses.slug, courseSlug) : undefined,
       ),
     )
-    .orderBy(asc(s.offers.priceCents), asc(s.sessions.startDate));
+    .orderBy(sql`${s.offers.priceCents} is null`, asc(s.offers.priceCents), asc(s.offers.city), asc(s.sessions.startDate));
 
   const courses = new Map<number, CourseInfo>();
   const offers = new Map<number, OfferInfo>();
@@ -66,6 +69,7 @@ async function loadCatalog(lang: Locale, courseSlug?: string): Promise<CourseInf
         summary: pick(r.course, "summary", lang),
         duration: pick(r.course, "duration", lang),
         certificate: pick(r.course, "certificate", lang),
+        code: r.course.code,
         offers: [],
       };
       courses.set(c.id, c);

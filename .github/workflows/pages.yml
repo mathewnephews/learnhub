@@ -1,5 +1,5 @@
 # Publishes a static demo of LearnHub to GitHub Pages.
-# The demo is built from the seed data; bookings and forms are not saved.
+# It loads the latest MCL Opleidingen calendar; bookings and forms are not saved.
 name: Demo on GitHub Pages
 
 on:
@@ -7,8 +7,8 @@ on:
     branches: [main]
   workflow_dispatch:
   schedule:
-    # Every Monday, so the demo's session dates (relative to the build day) stay in the future.
-    - cron: "0 5 * * 1"
+    # Every day, to pick up new dates and free seats from the MCL calendar.
+    - cron: "0 5 * * *"
 
 permissions:
   contents: read
@@ -29,6 +29,9 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
+      - name: Fetch the latest MCL calendar
+        # Falls back to the copy in seed/mcl.json if the site can't be read.
+        run: npm run import:mcl || echo "::warning::Could not refresh the MCL calendar; using seed/mcl.json"
       - name: Create the demo database
         run: npm run db:setup
       - name: Build the static demo

@@ -73,6 +73,7 @@ const fr: Dictionary = {
     compare: "Comparer",
   },
   common: {
+    priceOnRequest: "Prix sur demande",
     online: "En ligne",
     exclVat: "HTVA",
     seatsLeft: { one: "encore 1 place", other: "encore {n} places" },
@@ -82,11 +83,11 @@ const fr: Dictionary = {
     languages: { nl: "Néerlandais", fr: "Français", en: "Anglais" },
   },
   course: {
+    priceNote: "L'organisme confirme le prix après votre demande de réservation.",
     all: "Toutes les formations",
     compareTitle: { one: "1 offre", other: "Comparer {n} offres" },
     lowest: "Prix le plus bas",
     noSessions: "Aucune date prévue. Demandez une offre en entreprise.",
-    full: "Prochaine session remplie à {pct} %",
     yourSelection: "Votre sélection",
     pickDate: "Choisissez une date ci-dessus pour réserver.",
     participants: "Participants",
@@ -191,7 +192,7 @@ const fr: Dictionary = {
     privacy: "Vie privée",
   },
   demo: {
-    banner: "Ceci est une démo avec des données d'exemple. Les réservations et formulaires ne sont pas enregistrés.",
+    banner: "Ceci est une démo. Les réservations et formulaires ne sont pas enregistrés.",
     note: "Démo : rien n'a été enregistré et aucun e-mail n'a été envoyé.",
   },
   errors: { required: "Obligatoire", email: "Saisissez une adresse e-mail valide", generic: "Une erreur s'est produite. Veuillez réessayer." },

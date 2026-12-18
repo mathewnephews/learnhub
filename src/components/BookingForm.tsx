@@ -61,7 +61,7 @@ type Props = {
   sessionId: number;
   seatsLeft: number;
   initialSeats: number;
-  priceCents: number;
+  priceCents: number | null;
   vatRateBps: number;
   summary: React.ReactNode;
   /** Confirmation text for the static demo, which shows the result in place. */
@@ -75,7 +75,7 @@ function BookingForm({ lang, sessionId, seatsLeft, initialSeats, priceCents, vat
   const v = (f: string) => state.values?.[f];
   const bad = (f: string) => state.fields?.some((x) => x === f || x.startsWith(`${f}.`)) || undefined;
 
-  const net = names.length * priceCents;
+  const net = names.length * (priceCents ?? 0);
   const vat = Math.round((net * vatRateBps) / 10000);
 
   if (state.ok) {
@@ -160,9 +160,15 @@ function BookingForm({ lang, sessionId, seatsLeft, initialSeats, priceCents, vat
 
       <aside className="summary">
         {summary}
-        <div className="line"><span>{names.length} × {money(priceCents, lang)}</span><span>{money(net, lang)}</span></div>
-        <div className="line small mute"><span>{fill(t.booking.vatLine, { pct: vatRateBps / 100 })}</span><span>{money(vat, lang)}</span></div>
-        <div className="line tot"><span>{t.course.total}</span><span>{money(net + vat, lang)}</span></div>
+        {priceCents === null ? (
+          <p className="small mute" style={{ margin: 0 }}>{t.course.priceNote}</p>
+        ) : (
+          <>
+            <div className="line"><span>{names.length} × {money(priceCents, lang)}</span><span>{money(net, lang)}</span></div>
+            <div className="line small mute"><span>{fill(t.booking.vatLine, { pct: vatRateBps / 100 })}</span><span>{money(vat, lang)}</span></div>
+            <div className="line tot"><span>{t.course.total}</span><span>{money(net + vat, lang)}</span></div>
+          </>
+        )}
         <span className="small mute">{t.booking.payment}</span>
       </aside>
     </div>

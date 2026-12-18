@@ -9,7 +9,11 @@ import type { CourseInfo, OfferInfo } from "./catalog";
 
 export const nextDate = (o: OfferInfo[]) =>
   o.flatMap((x) => x.sessions.filter((s) => s.seatsLeft > 0).map((s) => s.date)).sort()[0] as string | undefined;
-export const minPrice = (o: OfferInfo[]) => Math.min(...o.map((x) => x.priceCents));
+/** Lowest listed price, or null when no offer has a price. */
+export const minPrice = (o: OfferInfo[]) => {
+  const prices = o.map((x) => x.priceCents).filter((p): p is number => p !== null);
+  return prices.length ? Math.min(...prices) : null;
+};
 
 export type SearchFilters = {
   q?: string;
@@ -31,19 +35,19 @@ export function filterCourses(all: CourseInfo[], f: SearchFilters): CourseInfo[]
     (!f.city || (f.city === "online" ? o.city === null : o.city === f.city)) &&
     (!f.format || o.format === f.format) &&
     (!f.language || o.language === f.language) &&
-    (!f.maxEur || o.priceCents <= f.maxEur * 100) &&
+    (!f.maxEur || (o.priceCents !== null && o.priceCents <= f.maxEur * 100)) &&
     (!f.from || o.sessions.some((x) => x.date >= f.from!));
 
   const list = all
     .filter((c) => !f.category || c.categoryId === f.category)
-    .filter((c) => !q || `${c.title} ${c.summary}`.toLowerCase().includes(q))
+    .filter((c) => !q || `${c.title} ${c.code ?? ""} ${c.summary ?? ""}`.toLowerCase().includes(q))
     .map((c) => ({ ...c, offers: c.offers.filter(offerOk) }))
     .filter((c) => c.offers.length > 0);
 
   const sort = f.sort ?? "date";
   list.sort((a, b) =>
     sort === "price"
-      ? minPrice(a.offers) - minPrice(b.offers)
+      ? (minPrice(a.offers) ?? Infinity) - (minPrice(b.offers) ?? Infinity) || a.title.localeCompare(b.title)
       : sort === "name"
         ? a.title.localeCompare(b.title)
         : (nextDate(a.offers) ?? "9999").localeCompare(nextDate(b.offers) ?? "9999"),

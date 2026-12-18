@@ -31,6 +31,20 @@ const paths: Record<string, React.ReactNode> = {
     </>
   ),
   speech: <path d="M5 8h16v11H11l-6 5zM21 13h8v11l-5-4h-6" />,
+  truck: (
+    <>
+      <path d="M3 9h17v14H3zM20 14h6l4 5v4H20" />
+      <circle cx="9" cy="25" r="2.5" />
+      <circle cx="25" cy="25" r="2.5" />
+    </>
+  ),
+  hazard: (
+    <>
+      <path d="M17 4l13 13-13 13L4 17z" />
+      <path d="M17 11v8M17 23v.5" />
+    </>
+  ),
+  flame: <path d="M17 30c-6 0-9-4-9-9 0-6 6-9 6-15 4 3 5 6 5 9 2-1 3-3 3-5 3 3 4 7 4 11 0 5-3 9-9 9z" />,
 };
 
 export function CategoryIcon({ name }: { name: string }) {

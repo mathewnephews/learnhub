@@ -73,6 +73,7 @@ const nl: Dictionary = {
     compare: "Vergelijken",
   },
   common: {
+    priceOnRequest: "Prijs op aanvraag",
     online: "Online",
     exclVat: "excl. btw",
     seatsLeft: { one: "nog 1 plaats", other: "nog {n} plaatsen" },
@@ -82,11 +83,11 @@ const nl: Dictionary = {
     languages: { nl: "Nederlands", fr: "Frans", en: "Engels" },
   },
   course: {
+    priceNote: "De opleider bevestigt de prijs na je boekingsaanvraag.",
     all: "Alle opleidingen",
     compareTitle: { one: "1 aanbieding", other: "Vergelijk {n} aanbiedingen" },
     lowest: "Laagste prijs",
     noSessions: "Geen data gepland. Vraag een incompany-offerte aan.",
-    full: "Eerstvolgende sessie {pct}% volzet",
     yourSelection: "Jouw keuze",
     pickDate: "Kies hierboven een datum om te boeken.",
     participants: "Deelnemers",
@@ -191,7 +192,7 @@ const nl: Dictionary = {
     privacy: "Privacy",
   },
   demo: {
-    banner: "Dit is een demo met voorbeeldgegevens. Boekingen en formulieren worden niet opgeslagen.",
+    banner: "Dit is een demo. Boekingen en formulieren worden niet opgeslagen.",
     note: "Demo: er werd niets opgeslagen en er is geen e-mail verstuurd.",
   },
   errors: { required: "Verplicht", email: "Vul een geldig e-mailadres in", generic: "Er ging iets mis. Probeer het opnieuw." },

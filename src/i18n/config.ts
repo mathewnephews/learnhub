@@ -10,11 +10,11 @@ export const intlLocale: Record<Locale, string> = { nl: "nl-BE", fr: "fr-BE", en
 export const localeNames: Record<Locale, string> = { nl: "Nederlands", fr: "Français", en: "English" };
 
 /** Pick the column for the current language, e.g. pick(row, "title", "fr") -> row.titleFr. */
-export function pick<K extends string>(
-  row: Record<`${K}Nl` | `${K}Fr` | `${K}En`, string>,
+export function pick<R extends Record<`${K}Nl` | `${K}Fr` | `${K}En`, string | null>, K extends string>(
+  row: R,
   key: K,
   lang: Locale,
-): string {
+): R[`${K}Nl`] {
   const suffix = lang === "nl" ? "Nl" : lang === "fr" ? "Fr" : "En";
   return row[`${key}${suffix}` as `${K}Nl`];
 }

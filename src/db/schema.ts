@@ -52,15 +52,17 @@ export const courses = sqliteTable(
     titleNl: text("title_nl").notNull(),
     titleFr: text("title_fr").notNull(),
     titleEn: text("title_en").notNull(),
-    summaryNl: text("summary_nl").notNull(),
-    summaryFr: text("summary_fr").notNull(),
-    summaryEn: text("summary_en").notNull(),
-    durationNl: text("duration_nl").notNull(),
-    durationFr: text("duration_fr").notNull(),
-    durationEn: text("duration_en").notNull(),
-    certificateNl: text("certificate_nl").notNull(),
-    certificateFr: text("certificate_fr").notNull(),
-    certificateEn: text("certificate_en").notNull(),
+    summaryNl: text("summary_nl"),
+    summaryFr: text("summary_fr"),
+    summaryEn: text("summary_en"),
+    durationNl: text("duration_nl"),
+    durationFr: text("duration_fr"),
+    durationEn: text("duration_en"),
+    certificateNl: text("certificate_nl"),
+    certificateFr: text("certificate_fr"),
+    certificateEn: text("certificate_en"),
+    /** The provider's own course or recognition code, e.g. ODB-0000171-001. */
+    code: text("code"),
   },
   (t) => [index("courses_category_idx").on(t.categoryId)],
 );
@@ -81,8 +83,8 @@ export const offers = sqliteTable(
     country: text("country").$type<Country>().notNull(),
     format: text("format").$type<CourseFormat>().notNull(),
     language: text("language").$type<TeachLanguage>().notNull(),
-    /** Price per participant in euro cents, excluding VAT. */
-    priceCents: integer("price_cents").notNull(),
+    /** Price per participant in euro cents, excluding VAT; null means "price on request". */
+    priceCents: integer("price_cents"),
     active: integer("active", { mode: "boolean" }).notNull().default(true),
   },
   (t) => [index("offers_course_idx").on(t.courseId), index("offers_provider_idx").on(t.providerId)],
@@ -100,6 +102,8 @@ export const sessions = sqliteTable(
     startDate: text("start_date").notNull(),
     seatsTotal: integer("seats_total").notNull(),
     seatsTaken: integer("seats_taken").notNull().default(0),
+    /** The session's id in the provider's own registration system, if known. */
+    externalId: text("external_id"),
   },
   (t) => [index("sessions_offer_idx").on(t.offerId), index("sessions_date_idx").on(t.startDate)],
 );
@@ -120,7 +124,8 @@ export const bookings = sqliteTable(
     phone: text("phone"),
     purchaseOrder: text("purchase_order"),
     seats: integer("seats").notNull(),
-    unitPriceCents: integer("unit_price_cents").notNull(),
+    /** Null when the offer had no listed price: the provider confirms the price. */
+    unitPriceCents: integer("unit_price_cents"),
     vatRateBps: integer("vat_rate_bps").notNull(),
     /** Site language the customer booked in, used for e-mails. */
     locale: text("locale").$type<TeachLanguage>().notNull(),

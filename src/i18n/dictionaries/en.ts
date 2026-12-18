@@ -71,6 +71,7 @@ const en = {
     compare: "Compare",
   },
   common: {
+    priceOnRequest: "Price on request",
     online: "Online",
     exclVat: "excl. VAT",
     seatsLeft: { one: "1 seat left", other: "{n} seats left" },
@@ -80,11 +81,11 @@ const en = {
     languages: { nl: "Dutch", fr: "French", en: "English" },
   },
   course: {
+    priceNote: "The provider confirms the price after your booking request.",
     all: "All courses",
     compareTitle: { one: "1 offer", other: "Compare {n} offers" },
     lowest: "Lowest price",
     noSessions: "No dates planned. Ask for an in-company quote.",
-    full: "Next session {pct}% full",
     yourSelection: "Your selection",
     pickDate: "Pick a date above to book.",
     participants: "Participants",
@@ -189,7 +190,7 @@ const en = {
     privacy: "Privacy",
   },
   demo: {
-    banner: "This is a demo with sample data. Bookings and forms are not saved.",
+    banner: "This is a demo. Bookings and forms are not saved.",
     note: "Demo: nothing was saved and no e-mail was sent.",
   },
   errors: { required: "Required", email: "Enter a valid e-mail address", generic: "Something went wrong. Please try again." },

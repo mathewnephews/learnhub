@@ -42,7 +42,8 @@ The database lives in this repository as code:
 
 - `src/db/schema.ts`: tables (categories, providers, courses, offers, sessions, bookings, participants, quote requests, provider applications).
 - `drizzle/`: SQL migrations generated from the schema.
-- `scripts/seed.ts`: demo catalogue. Session dates are generated relative to today, so the demo never looks out of date.
+- `seed/mcl.json`: the training calendar of [MCL Opleidingen](https://mclopleidingen.be/opleidingskalender/) (courses, dates, places, free seats). `npm run import:mcl` downloads a fresh copy.
+- `scripts/seed.ts`: loads `seed/mcl.json` into the database. The calendar has no prices or descriptions, so offers are saved as "price on request" and each course gets a short description of its category. Durations come from the course name where it says so (for example "Heftruck 2 daagse"), and Code 95 modules are 7 hours.
 
 The database file itself (`data/learnhub.db`) is not committed. It's rebuilt from the migrations and seed with `npm run db:setup`.
 
@@ -50,7 +51,8 @@ The database file itself (`data/learnhub.db`) is not committed. It's rebuilt fro
 | --- | --- |
 | `npm run db:generate` | Create a new migration after you change `schema.ts` |
 | `npm run db:migrate` | Apply migrations to the database in `DATABASE_URL` |
-| `npm run db:seed` | Wipe the database and load the demo data (this also deletes bookings) |
+| `npm run import:mcl` | Download the latest MCL calendar into `seed/mcl.json` |
+| `npm run db:seed` | Wipe the database and load `seed/mcl.json` (this also deletes bookings) |
 | `npm run db:setup` | Migrate and seed |
 | `npm run db:studio` | Browse the data in Drizzle Studio |
 
@@ -68,15 +70,15 @@ Hosts with a persistent disk (a VPS, Fly.io, Railway) can also keep using a plai
 
 `npm run build:demo` builds a static copy of the site into `out/`. Browsing, searching, comparing and the booking flow all work, but nothing is saved: there is no server, forms only show a confirmation, and the data is the seed data from build time. A yellow bar on every page says so.
 
-The workflow in `.github/workflows/pages.yml` builds and publishes it on every push to `main`, and every Monday so the demo dates stay in the future. To switch it on, go to **Settings > Pages** in the repository and set **Source** to **GitHub Actions**. GitHub Pages for a private repository needs a paid GitHub plan, and the published site is public either way.
+The workflow in `.github/workflows/pages.yml` builds and publishes it on every push to `main`, and every morning with the latest MCL calendar. To switch it on, go to **Settings > Pages** in the repository and set **Source** to **GitHub Actions**. GitHub Pages for a private repository needs a paid GitHub plan, and the published site is public either way.
 
 How the demo build differs (see `next.config.ts`): it uses `output: "export"`, the server actions are swapped for `src/lib/demo-actions.ts`, and `src/proxy.ts` is skipped. The root page (`out/index.html`, written by `scripts/demo-root.mjs`) picks the visitor's language in the browser.
 
 To try it locally: `BASE_PATH= npm run build:demo && npx serve out`.
 
-## Demo data
+## Catalogue data
 
-All providers, prices and dates in `scripts/seed.ts` are made up. Replace them with real partners before launch.
+The catalogue comes from MCL Opleidingen's public calendar. Course names are shown as MCL writes them, in every site language. Prices are not on their calendar and are shown as "price on request"; a booking for such an offer is a request whose price the provider confirms.
 
 ## Not built yet
 
