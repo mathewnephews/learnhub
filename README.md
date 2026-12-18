@@ -64,6 +64,8 @@ The database file itself (`data/upwise.db`) is not committed. It's rebuilt from 
 
 ## Deploying
 
+See [ARCHITECTURE.md](ARCHITECTURE.md) for the architecture, hosting options with prices, and the recommended path from free pilot to launch.
+
 The same code runs on a local SQLite file and on a hosted libSQL database, so nothing changes between development and production.
 
 1. Create a database at [Turso](https://turso.tech) (there's a free tier) in an EU region.
