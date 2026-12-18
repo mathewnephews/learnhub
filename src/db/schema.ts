@@ -154,6 +154,13 @@ export const bookings = sqliteTable(
     /** Site language the customer booked in, used for e-mails. */
     locale: text("locale").$type<TeachLanguage>().notNull(),
     status: text("status").$type<"confirmed" | "cancelled">().notNull().default("confirmed"),
+    /**
+     * Online payment: none (price on request or invoice), open (waiting for the customer),
+     * paid, or failed (cancelled, expired or refused; the seats are released).
+     */
+    paymentStatus: text("payment_status").$type<"none" | "open" | "paid" | "failed">().notNull().default("none"),
+    /** Payment id at the payment provider (Mollie), or "test_…" in test mode. */
+    paymentId: text("payment_id"),
     createdAt: createdAt(),
   },
   (t) => [uniqueIndex("bookings_reference_idx").on(t.reference)],
@@ -180,7 +187,66 @@ export const quoteRequests = sqliteTable("quote_requests", {
   notes: text("notes"),
   companyName: text("company_name").notNull(),
   email: text("email").notNull(),
-  status: text("status").$type<"new" | "sent" | "closed">().notNull().default("new"),
+  /** Secret part of the link where the customer follows the request and compares quotes. */
+  token: text("token").unique(),
+  /** Site language of the customer, used for e-mails. */
+  locale: text("locale").$type<TeachLanguage>().notNull().default("nl"),
+  /** new: not sent yet; sent: providers invited; accepted: the customer chose a quote; closed. */
+  status: text("status").$type<"new" | "sent" | "accepted" | "closed">().notNull().default("new"),
+  createdAt: createdAt(),
+});
+
+/** A provider invited to quote on an in-company request. The token is its private link. */
+export const quoteInvites = sqliteTable(
+  "quote_invites",
+  {
+    id: integer("id").primaryKey({ autoIncrement: true }),
+    requestId: integer("request_id")
+      .notNull()
+      .references(() => quoteRequests.id, { onDelete: "cascade" }),
+    providerId: integer("provider_id")
+      .notNull()
+      .references(() => providers.id, { onDelete: "cascade" }),
+    token: text("token").notNull().unique(),
+    createdAt: createdAt(),
+  },
+  (t) => [uniqueIndex("quote_invites_request_provider_idx").on(t.requestId, t.providerId)],
+);
+
+/** A provider's quote for an in-company request. */
+export const quotes = sqliteTable(
+  "quotes",
+  {
+    id: integer("id").primaryKey({ autoIncrement: true }),
+    requestId: integer("request_id")
+      .notNull()
+      .references(() => quoteRequests.id, { onDelete: "cascade" }),
+    providerId: integer("provider_id")
+      .notNull()
+      .references(() => providers.id, { onDelete: "cascade" }),
+    /** Total price for the whole group, in euro cents excluding VAT. */
+    totalCents: integer("total_cents").notNull(),
+    /** Proposed dates or period, as the provider writes it. */
+    dates: text("dates").notNull(),
+    message: text("message"),
+    status: text("status").$type<"open" | "accepted" | "declined">().notNull().default("open"),
+    /** Commission on the accepted quote, in basis points (in-company rate at the time). */
+    commissionBps: integer("commission_bps"),
+    createdAt: createdAt(),
+  },
+  (t) => [uniqueIndex("quotes_request_provider_idx").on(t.requestId, t.providerId)],
+);
+
+/**
+ * Every e-mail the platform sends. Without a mail service configured (test mode),
+ * mails are only stored here and printed in the server log.
+ */
+export const emails = sqliteTable("emails", {
+  id: integer("id").primaryKey({ autoIncrement: true }),
+  to: text("to").notNull(),
+  subject: text("subject").notNull(),
+  body: text("body").notNull(),
+  status: text("status").$type<"logged" | "sent" | "failed">().notNull(),
   createdAt: createdAt(),
 });
 

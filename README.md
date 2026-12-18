@@ -12,6 +12,9 @@ The site is available in Dutch (`/nl`), French (`/fr`) and English (`/en`).
 - **Booking** (`/[lang]/courses/[slug]/book`): company details and participant names. Seats are reserved in a database transaction, so two people can't book the last seat at the same time.
 - **Confirmation** (`/[lang]/bookings/[reference]`).
 - **Provider page** (`/[lang]/providers/[slug]`): about the provider, its recognitions and all its upcoming courses.
+- **In-company quotes**: a request is sent to providers that offer the course (or all providers for "other"). Each provider gets a private link (`/[lang]/quote-invite/[token]`) to send a quote; the customer compares quotes and picks one on their own private link (`/[lang]/quotes/[token]`). The accepted quote records the 7.5% in-company commission.
+- **Online payment** for courses with a price, through Mollie. Courses with "price on request" are invoiced later, as before. A failed payment cancels the booking and frees the seats.
+- **E-mails** to customers and providers for bookings and quotes, through Resend.
 - **Info pages** (`/[lang]/info/terms`, `privacy`, `ranking`): draft terms, privacy statement and how offers are ranked, in `src/content/legal.ts`. They need a lawyer's review and the operator's company details before launch.
 - **In-company quote request** (`/[lang]/in-company`) and **provider application** (`/[lang]/partners`). Both are stored in the database.
 
@@ -22,6 +25,12 @@ Visitors to `/` are sent to their browser's language (or the one they picked bef
 - **Countries:** `src/lib/markets.ts` lists the countries the site is open in. It is Belgium only for now; add `"NL"` to show the Netherlands again in search and forms. Belgian offers carry a region (Flanders, Brussels, Wallonia) for the region filter.
 - **Categories:** set in `scripts/seed.ts`. The nine safety domains from the business plan come first, followed by broader topics (technical, personal development). Categories with no upcoming courses are hidden on the site.
 - **Commercial terms:** `src/lib/commercial.ts` holds the commission (10% open courses, 7.5% in-company) and the provider subscriptions. Subscription prices are for the provider portal only and are never shown on the public site.
+
+## Test mode (no outside accounts)
+
+Without `RESEND_API_KEY` and `MOLLIE_API_KEY` the site runs in test mode. E-mails are not sent: they are printed in the server log and stored in the `emails` table, so you can open the quote links from there. Bookings with a price go to a simulated checkout page (`/[lang]/bookings/[reference]/pay`) where you choose "paid" or "failed". See `.env.example` for the settings that switch on real e-mail and payments.
+
+In the static demo, the in-company form leads to an example comparison page (`/[lang]/quotes/demo`), and `/[lang]/quote-invite/demo` shows what a provider sees.
 
 ## Tech stack
 

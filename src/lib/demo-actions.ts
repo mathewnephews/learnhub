@@ -19,9 +19,21 @@ export async function createBooking(_prev: FormState, fd: FormData): Promise<For
 }
 
 export async function createQuoteRequest(_prev: FormState, fd: FormData): Promise<FormState> {
-  return required(fd, ["postcode", "companyName", "email"]) ?? { ok: true, demo: true };
+  // The demo shows an example of the quote comparison instead of a real request.
+  const lang = String(fd.get("lang") ?? "nl");
+  return required(fd, ["postcode", "companyName", "email"]) ?? { ok: true, demo: true, link: `/${lang}/quotes/demo` };
 }
 
 export async function createProviderApplication(_prev: FormState, fd: FormData): Promise<FormState> {
   return required(fd, ["organisation", "contactName", "email"]) ?? { ok: true, demo: true };
 }
+
+export async function submitQuote(_prev: FormState, fd: FormData): Promise<FormState> {
+  return required(fd, ["total", "dates"]) ?? { ok: true, demo: true };
+}
+
+export async function acceptQuote(): Promise<FormState> {
+  return { ok: true, demo: true };
+}
+
+export async function simulatePayment(): Promise<void> {}

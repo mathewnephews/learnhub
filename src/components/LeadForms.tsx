@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useActionState } from "react";
 import { createProviderApplication, createQuoteRequest, type FormState } from "@/app/actions";
 import type { Country } from "@/db/schema";
@@ -29,13 +30,24 @@ export function QuoteForm({
 }: {
   lang: Locale;
   topics: string[];
-  t: Pick<Dictionary, "inCompany" | "common" | "errors" | "booking" | "demo">;
+  t: Pick<Dictionary, "inCompany" | "common" | "errors" | "booking" | "demo" | "quotes">;
 }) {
   const [state, action, pending] = useActionState<FormState, FormData>(createQuoteRequest, {});
   const i = t.inCompany;
-  if (state.ok) return <Status state={state} ok={i.sent} t={{ ...t.errors, invalid: t.booking.errors.invalid, demo: t.demo.note }} />;
+  if (state.ok)
+    return (
+      <div style={{ maxWidth: 760, display: "grid", gap: 14 }}>
+        <Status state={state} ok={i.sent} t={{ ...t.errors, invalid: t.booking.errors.invalid, demo: t.demo.note }} />
+        {state.link && (
+          <Link className="btn blue" href={state.link} style={{ justifySelf: "start" }}>
+            {t.quotes.follow}
+          </Link>
+        )}
+      </div>
+    );
   return (
     <form className="form" action={action} noValidate style={{ maxWidth: 760 }}>
+      <input type="hidden" name="lang" value={lang} />
       <Status state={state} ok={i.sent} t={{ ...t.errors, invalid: t.booking.errors.invalid, demo: t.demo.note }} />
       <label className="field full">
         {i.topic}

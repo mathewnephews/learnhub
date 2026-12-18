@@ -51,7 +51,7 @@ label.field { font-size: 14px; font-weight: 600; display: grid; gap: 4px; }
 .logo { font: 800 22px var(--head); font-stretch: 112%; text-decoration: none; display: flex; align-items: center; gap: 8px; }
 .logo i { width: 26px; height: 26px; border-radius: 7px; background: var(--sun); display: inline-block; position: relative; }
 .logo i::after { content: ""; position: absolute; inset: 7px 6px; border-top: 4px solid var(--hero); border-bottom: 4px solid var(--hero); }
-.logo .tld { opacity: 0.6; font-weight: 600; margin-left: -8px; }
+.logo .tld { opacity: 0.6; font-weight: 600; }
 .top nav { display: flex; gap: 18px; margin-left: auto; flex-wrap: wrap; align-items: center; }
 .top nav a { text-decoration: none; font-weight: 500; padding: 10px 0; }
 .top .book { padding: 0 16px; }
@@ -153,6 +153,7 @@ a.card:hover { border-color: var(--blue); }
 footer.site { background: #121429; color: #c9cce6; }
 footer.site .cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 24px; }
 footer.site a { display: block; text-decoration: none; padding: 4px 0; color: #fff; }
+footer.site a.logo { display: flex; }
 footer.site b { color: #fff; }
 
 @media (prefers-reduced-motion: no-preference) {

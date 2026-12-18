@@ -8,7 +8,9 @@ export function Logo({ lang }: { lang: Locale }) {
   return (
     <Link className="logo" href={`/${lang}`}>
       <i aria-hidden="true" />
-      Upwise<span className="tld">.be</span>
+      <span>
+        Upwise<span className="tld">.be</span>
+      </span>
     </Link>
   );
 }
