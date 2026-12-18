@@ -30,7 +30,7 @@ export default async function Search({ params }: PageProps<"/[lang]/courses">) {
             courses={courses}
             cats={cats}
             cities={cities}
-            t={{ search: t.search, common: t.common, home: t.home }}
+            t={{ search: t.search, common: t.common, home: t.home, course: t.course }}
           />
         </Suspense>
       </div>

@@ -37,7 +37,12 @@ export function OfferPicker({ lang, slug, offers, t }: Props) {
               <div key={o.id} className={`offer${o.id === sel?.o ? " selected" : ""}`}>
                 <div className="row between">
                   <div>
-                    <h3 style={{ margin: 0 }}>{o.provider}</h3>
+                    <h3 style={{ margin: 0 }}>
+                      <Link href={`/${lang}/providers/${o.providerSlug}`} title={t.course.providerLink}>
+                        {o.provider}
+                      </Link>
+                      {o.sponsored && <span className="tag sun" style={{ marginLeft: 8 }}>{t.course.sponsored}</span>}
+                    </h3>
                     <span className="small mute">
                       {where(o)} · {t.common.formats[o.format]} · {t.common.languages[o.language]}
                     </span>

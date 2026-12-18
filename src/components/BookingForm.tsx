@@ -169,7 +169,7 @@ function BookingForm({ lang, sessionId, seatsLeft, initialSeats, priceCents, vat
             <div className="line tot"><span>{t.course.total}</span><span>{money(net + vat, lang)}</span></div>
           </>
         )}
-        <span className="small mute">{t.booking.payment}</span>
+        <span className="small mute">{priceCents === null ? t.booking.payment : t.booking.payOnline}</span>
       </aside>
     </div>
   );

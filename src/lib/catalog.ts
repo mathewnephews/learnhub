@@ -18,6 +18,9 @@ export type SessionInfo = { id: number; date: string; seatsLeft: number; seatsTo
 export type OfferInfo = {
   id: number;
   provider: string;
+  providerSlug: string;
+  /** Paid visibility: always shown with a "sponsored" label. */
+  sponsored: boolean;
   city: string | null;
   country: Country;
   region: Region | null;
@@ -35,6 +38,8 @@ export type CourseInfo = {
   summary: string | null;
   duration: string | null;
   certificate: string | null;
+  audience: string | null;
+  requirements: string | null;
   /** The provider's course or recognition code. */
   code: string | null;
   offers: OfferInfo[];
@@ -44,7 +49,12 @@ export type CourseInfo = {
 async function loadCatalog(lang: Locale, courseSlug?: string): Promise<CourseInfo[]> {
   const today = todayIso();
   const rows = await db
-    .select({ course: s.courses, offer: s.offers, provider: s.providers.name, session: s.sessions })
+    .select({
+      course: s.courses,
+      offer: s.offers,
+      provider: { name: s.providers.name, slug: s.providers.slug, sponsored: s.providers.sponsored },
+      session: s.sessions,
+    })
     .from(s.offers)
     .innerJoin(s.courses, eq(s.offers.courseId, s.courses.id))
     .innerJoin(s.providers, eq(s.offers.providerId, s.providers.id))
@@ -72,6 +82,8 @@ async function loadCatalog(lang: Locale, courseSlug?: string): Promise<CourseInf
         summary: pick(r.course, "summary", lang),
         duration: pick(r.course, "duration", lang),
         certificate: pick(r.course, "certificate", lang),
+        audience: pick(r.course, "audience", lang),
+        requirements: pick(r.course, "requirements", lang),
         code: r.course.code,
         offers: [],
       };
@@ -81,7 +93,9 @@ async function loadCatalog(lang: Locale, courseSlug?: string): Promise<CourseInf
     if (!o) {
       o = {
         id: r.offer.id,
-        provider: r.provider,
+        provider: r.provider.name,
+        providerSlug: r.provider.slug,
+        sponsored: r.provider.sponsored,
         city: r.offer.city,
         country: r.offer.country,
         region: r.offer.region,
@@ -119,6 +133,46 @@ export const getCatalog = (lang: Locale) => loadCatalog(lang);
 export async function getCourse(lang: Locale, slug: string) {
   const [c] = await loadCatalog(lang, slug);
   return c;
+}
+
+export type ProviderInfo = {
+  slug: string;
+  name: string;
+  city: string | null;
+  website: string | null;
+  about: string | null;
+  recognitions: string[];
+  sponsored: boolean;
+  /** Upcoming courses of this provider, with only its own offers. */
+  courses: CourseInfo[];
+};
+
+/** A verified provider with its upcoming courses, or undefined. */
+export async function getProvider(lang: Locale, slug: string): Promise<ProviderInfo | undefined> {
+  const [p] = await db
+    .select()
+    .from(s.providers)
+    .where(and(eq(s.providers.slug, slug), eq(s.providers.verified, true)));
+  if (!p) return undefined;
+  const courses = (await loadCatalog(lang))
+    .map((c) => ({ ...c, offers: c.offers.filter((o) => o.providerSlug === slug) }))
+    .filter((c) => c.offers.length > 0)
+    .sort((a, b) => a.title.localeCompare(b.title));
+  return {
+    slug: p.slug,
+    name: p.name,
+    city: p.city,
+    website: p.website,
+    about: pick(p, "about", lang),
+    recognitions: (p.recognitions ?? "").split("\n").map((x) => x.trim()).filter(Boolean),
+    sponsored: p.sponsored,
+    courses,
+  };
+}
+
+export async function getProviderSlugs() {
+  const rows = await db.select({ slug: s.providers.slug }).from(s.providers).where(eq(s.providers.verified, true));
+  return rows.map((r) => r.slug);
 }
 
 export async function getCourseSlugs() {

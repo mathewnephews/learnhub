@@ -21,7 +21,7 @@ type Props = {
   courses: CourseInfo[];
   cats: Category[];
   cities: City[];
-  t: Pick<Dictionary, "search" | "common" | "home">;
+  t: Pick<Dictionary, "search" | "common" | "home" | "course">;
 };
 
 /** Filters and results of the course search. Filtering runs in the browser on the loaded catalogue. */
@@ -171,6 +171,11 @@ export function SearchView({ lang, courses, cats, cities, t }: Props) {
               </Link>
             </div>
           )}
+          {results.length > 0 && (
+            <p className="small mute" style={{ margin: "0 0 4px" }}>
+              {t.search.rankingNote} <Link href={`/${lang}/info/ranking`}>{t.search.rankingLink}</Link>
+            </p>
+          )}
           {results.map((c) => {
             const next = nextDate(c.offers);
             const all = [
@@ -193,6 +198,7 @@ export function SearchView({ lang, courses, cats, cities, t }: Props) {
                       .join(" · ")}
                   </span>
                   <h3>{c.title}</h3>
+                  {c.offers.some((o) => o.sponsored) && <span className="tag sun">{t.course.sponsored}</span>}
                   {c.summary && (
                     <p className="small mute" style={{ margin: 0 }}>
                       {c.summary}

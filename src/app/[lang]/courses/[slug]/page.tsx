@@ -42,11 +42,24 @@ export default async function CoursePage({ params }: PageProps<"/[lang]/courses/
         </div>
         <h1 style={{ fontSize: "clamp(30px,4.4vw,46px)" }}>{c.title}</h1>
         {c.summary && <p style={{ maxWidth: "42em" }}>{c.summary}</p>}
-        <div className="row" style={{ marginBottom: 22 }}>
-          {[c.duration, c.certificate, c.code].filter(Boolean).map((x) => (
-            <span key={x} className="tag">{x}</span>
-          ))}
-        </div>
+        <dl className="facts-list">
+          {(
+            [
+              [t.course.audience, c.audience],
+              [t.course.requirements, c.requirements],
+              [t.course.duration, c.duration],
+              [t.course.certificate, c.certificate],
+              [t.course.code, c.code],
+            ] as const
+          )
+            .filter(([, v]) => v)
+            .map(([k, v]) => (
+              <div key={k}>
+                <dt>{k}</dt>
+                <dd>{v}</dd>
+              </div>
+            ))}
+        </dl>
         <OfferPicker
           lang={lang}
           slug={c.slug}

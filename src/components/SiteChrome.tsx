@@ -8,7 +8,9 @@ export function Logo({ lang }: { lang: Locale }) {
   return (
     <Link className="logo" href={`/${lang}`}>
       <i aria-hidden="true" />
-      Upwise<span className="tld">.be</span>
+      <span>
+        Upwise<span className="tld">.be</span>
+      </span>
     </Link>
   );
 }
@@ -52,6 +54,9 @@ export function Footer({ lang, t }: { lang: Locale; t: Dictionary }) {
         <div>
           <b>{t.footer.platform}</b>
           <Link href={`/${lang}#how`}>{t.footer.howItWorks}</Link>
+          <Link href={`/${lang}/info/ranking`}>{t.footer.ranking}</Link>
+          <Link href={`/${lang}/info/terms`}>{t.footer.terms}</Link>
+          <Link href={`/${lang}/info/privacy`}>{t.footer.privacy}</Link>
         </div>
       </div>
     </footer>

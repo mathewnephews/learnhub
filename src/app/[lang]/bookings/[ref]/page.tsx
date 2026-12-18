@@ -31,7 +31,10 @@ export default async function BookingDone({ params }: PageProps<"/[lang]/booking
           <circle cx="42" cy="42" r="40" fill="#ffcf3a" />
           <path d="M26 43l11 11 22-24" fill="none" stroke="#121429" strokeWidth="7" strokeLinecap="round" strokeLinejoin="round" />
         </svg>
-        <h1>{t.done.title}</h1>
+        <h1>{b.paymentStatus === "failed" ? t.payment.failed : t.done.title}</h1>
+        {b.paymentStatus !== "none" && (
+          <p className={b.paymentStatus === "failed" ? "alert" : "success"}>{t.payment.status[b.paymentStatus]}</p>
+        )}
         <p style={{ maxWidth: "36em" }}>
           {plural(t.done.text, b.seats, {
             course: b.session.courseTitle,
