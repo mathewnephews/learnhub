@@ -1,6 +1,6 @@
-# LearnHub
+# Upwise
 
-A marketplace for business training in Belgium and the Netherlands. Companies search courses, compare offers from several vetted training providers on price, date and location, and book seats for their staff in one flow. Training providers list their courses and pay a commission per booking.
+Upwise (upwise.be) is a marketplace for business training in Belgium. Companies search courses, compare offers from several vetted training providers on date, place and language, and book seats for their staff, or ask for an in-company quote. It starts with safety training (VCA, forklift, working at height, first aid, Code 95 and more) and is built to add other topics later.
 
 The site is available in Dutch (`/nl`), French (`/fr`) and English (`/en`).
 
@@ -14,6 +14,12 @@ The site is available in Dutch (`/nl`), French (`/fr`) and English (`/en`).
 - **In-company quote request** (`/[lang]/in-company`) and **provider application** (`/[lang]/partners`). Both are stored in the database.
 
 Visitors to `/` are sent to their browser's language (or the one they picked before), with Dutch as the default.
+
+## Markets, categories and terms
+
+- **Countries:** `src/lib/markets.ts` lists the countries the site is open in. It is Belgium only for now; add `"NL"` to show the Netherlands again in search and forms. Belgian offers carry a region (Flanders, Brussels, Wallonia) for the region filter.
+- **Categories:** set in `scripts/seed.ts`. The nine safety domains from the business plan come first, followed by broader topics (technical, personal development). Categories with no upcoming courses are hidden on the site.
+- **Commercial terms:** `src/lib/commercial.ts` holds the commission (10% open courses, 7.5% in-company) and the provider subscriptions. Subscription prices are for the provider portal only and are never shown on the public site.
 
 ## Tech stack
 
@@ -32,7 +38,7 @@ Requirements: Node.js 20 or newer.
 ```bash
 npm install
 cp .env.example .env      # optional: the defaults work locally
-npm run db:setup          # creates data/learnhub.db and fills it with demo data
+npm run db:setup          # creates data/upwise.db and fills it with demo data
 npm run dev               # http://localhost:3000
 ```
 
@@ -45,7 +51,7 @@ The database lives in this repository as code:
 - `seed/mcl.json`: the training calendar of [MCL Opleidingen](https://mclopleidingen.be/opleidingskalender/) (courses, dates, places, free seats). `npm run import:mcl` downloads a fresh copy.
 - `scripts/seed.ts`: loads `seed/mcl.json` into the database. The calendar has no prices or descriptions, so offers are saved as "price on request" and each course gets a short description of its category. Durations come from the course name where it says so (for example "Heftruck 2 daagse"), and Code 95 modules are 7 hours.
 
-The database file itself (`data/learnhub.db`) is not committed. It's rebuilt from the migrations and seed with `npm run db:setup`.
+The database file itself (`data/upwise.db`) is not committed. It's rebuilt from the migrations and seed with `npm run db:setup`.
 
 | Command | What it does |
 | --- | --- |

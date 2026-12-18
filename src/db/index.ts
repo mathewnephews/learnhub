@@ -3,7 +3,7 @@ import { createClient } from "@libsql/client";
 import { drizzle } from "drizzle-orm/libsql";
 import * as schema from "./schema";
 
-const url = process.env.DATABASE_URL ?? "file:./data/learnhub.db";
+const url = process.env.DATABASE_URL ?? "file:./data/upwise.db";
 
 // Reuse one client across hot reloads in development.
 const globalForDb = globalThis as unknown as { libsql?: ReturnType<typeof createClient> };

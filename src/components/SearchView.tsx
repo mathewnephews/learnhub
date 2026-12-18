@@ -3,11 +3,11 @@
 import Form from "next/form";
 import Link from "next/link";
 import { useSearchParams } from "next/navigation";
-import type { Country } from "@/db/schema";
 import type { Locale } from "@/i18n/config";
 import type { Dictionary } from "@/i18n/dictionaries/en";
 import { day, money, plural } from "@/i18n/format";
-import type { Category, CourseInfo } from "@/lib/catalog";
+import type { Category, City, CourseInfo } from "@/lib/catalog";
+import { activeCountries, regions } from "@/lib/markets";
 import {
   filterCourses,
   filtersFromParams,
@@ -20,7 +20,7 @@ type Props = {
   lang: Locale;
   courses: CourseInfo[];
   cats: Category[];
-  cities: { city: string; country: Country }[];
+  cities: City[];
   t: Pick<Dictionary, "search" | "common" | "home">;
 };
 
@@ -30,6 +30,8 @@ export function SearchView({ lang, courses, cats, cities, t }: Props) {
   const f = filtersFromParams((k) => sp.get(k));
   const results = filterCourses(courses, f);
   const catName = Object.fromEntries(cats.map((c) => [c.id, c.name]));
+  // Only offer categories that have courses right now.
+  const usedCats = cats.filter((c) => c.id === f.category || courses.some((x) => x.categoryId === c.id));
   // Price filters only make sense once providers list prices.
   const hasPrices = courses.some((c) => minPrice(c.offers) !== null);
 
@@ -51,19 +53,35 @@ export function SearchView({ lang, courses, cats, cities, t }: Props) {
           {t.search.category}
           <select name="category" defaultValue={f.category ?? ""}>
             <option value="">{t.search.allCategories}</option>
-            {cats.map((c) => (
+            {usedCats.map((c) => (
               <option key={c.id} value={c.id}>
                 {c.name}
               </option>
             ))}
           </select>
         </label>
+        {activeCountries.length > 1 && (
+          <label className="field">
+            {t.search.country}
+            <select name="country" defaultValue={f.country ?? ""}>
+              <option value="">{t.search.allLocations}</option>
+              {activeCountries.map((c) => (
+                <option key={c} value={c}>
+                  {t.common.countries[c]}
+                </option>
+              ))}
+            </select>
+          </label>
+        )}
         <label className="field">
-          {t.search.country}
-          <select name="country" defaultValue={f.country ?? ""}>
-            <option value="">{t.search.allLocations}</option>
-            <option value="BE">{t.common.countries.BE}</option>
-            <option value="NL">{t.common.countries.NL}</option>
+          {t.search.region}
+          <select name="region" defaultValue={f.region ?? ""}>
+            <option value="">{t.search.allRegions}</option>
+            {regions.map((r) => (
+              <option key={r} value={r}>
+                {t.common.regions[r]}
+              </option>
+            ))}
           </select>
         </label>
         <label className="field">
@@ -72,7 +90,7 @@ export function SearchView({ lang, courses, cats, cities, t }: Props) {
             <option value="">{t.search.allLocations}</option>
             <option value="online">{t.common.online}</option>
             {cities
-              .filter((c) => !f.country || c.country === f.country)
+              .filter((c) => (!f.country || c.country === f.country) && (!f.region || c.region === f.region))
               .map((c) => (
                 <option key={c.city}>{c.city}</option>
               ))}

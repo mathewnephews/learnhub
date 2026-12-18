@@ -1,4 +1,5 @@
-import type { Country, CourseFormat, TeachLanguage } from "@/db/schema";
+import type { Country, CourseFormat, Region, TeachLanguage } from "@/db/schema";
+import { regions } from "./markets";
 import type { Dictionary } from "@/i18n/dictionaries/en";
 import type { CourseInfo, OfferInfo } from "./catalog";
 
@@ -19,6 +20,7 @@ export type SearchFilters = {
   q?: string;
   category?: string;
   country?: Country;
+  region?: Region;
   city?: string;
   format?: CourseFormat;
   language?: TeachLanguage;
@@ -32,6 +34,7 @@ export function filterCourses(all: CourseInfo[], f: SearchFilters): CourseInfo[]
   const q = f.q?.trim().toLowerCase();
   const offerOk = (o: OfferInfo) =>
     (!f.country || o.country === f.country) &&
+    (!f.region || o.region === f.region) &&
     (!f.city || (f.city === "online" ? o.city === null : o.city === f.city)) &&
     (!f.format || o.format === f.format) &&
     (!f.language || o.language === f.language) &&
@@ -67,6 +70,7 @@ export function filtersFromParams(get: (key: string) => string | null | undefine
     q: one(get("q")),
     category: one(get("category")),
     country: oneOf<Country>(one(get("country")), ["BE", "NL"]),
+    region: oneOf<Region>(one(get("region")), regions),
     city: one(get("city")),
     format: oneOf<CourseFormat>(one(get("format")), ["classroom", "online", "blended"]),
     language: oneOf<TeachLanguage>(one(get("language")), ["nl", "fr", "en"]),

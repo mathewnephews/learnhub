@@ -51,6 +51,7 @@ label.field { font-size: 14px; font-weight: 600; display: grid; gap: 4px; }
 .logo { font: 800 22px var(--head); font-stretch: 112%; text-decoration: none; display: flex; align-items: center; gap: 8px; }
 .logo i { width: 26px; height: 26px; border-radius: 7px; background: var(--sun); display: inline-block; position: relative; }
 .logo i::after { content: ""; position: absolute; inset: 7px 6px; border-top: 4px solid var(--hero); border-bottom: 4px solid var(--hero); }
+.logo .tld { opacity: 0.6; font-weight: 600; margin-left: -8px; }
 .top nav { display: flex; gap: 18px; margin-left: auto; flex-wrap: wrap; align-items: center; }
 .top nav a { text-decoration: none; font-weight: 500; padding: 10px 0; }
 .top .book { padding: 0 16px; }
@@ -63,7 +64,9 @@ label.field { font-size: 14px; font-weight: 600; display: grid; gap: 4px; }
 /* hero */
 .hero { background: var(--hero); color: #fff; }
 .hero .wrap { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); gap: 32px; align-items: center; }
+.hero h1 { font-size: clamp(30px, 4.4vw, 48px); hyphens: auto; overflow-wrap: break-word; }
 .lead { font-size: 18px; max-width: 34em; opacity: 0.92; }
+.eyebrow { font: 700 13px var(--head); letter-spacing: 0.12em; text-transform: uppercase; margin: 0 0 10px; color: var(--sun); }
 .searchbox { background: var(--card); color: var(--ink); border-radius: 16px; padding: 14px; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) auto; gap: 10px; align-items: end; margin-top: 22px; box-shadow: 0 18px 40px #0a0f5a55; }
 .searchbox label { color: var(--mute); }
 .searchbox .q { grid-column: 1 / -1; }

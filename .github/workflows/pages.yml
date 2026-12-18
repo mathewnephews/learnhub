@@ -1,4 +1,4 @@
-# Publishes a static demo of LearnHub to GitHub Pages.
+# Publishes a static demo of Upwise to GitHub Pages.
 # It loads the latest MCL Opleidingen calendar; bookings and forms are not saved.
 name: Demo on GitHub Pages
 

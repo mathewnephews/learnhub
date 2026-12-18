@@ -5,6 +5,8 @@ import { integer, sqliteTable, text, index, uniqueIndex } from "drizzle-orm/sqli
 export type Country = "BE" | "NL";
 /** How a course is delivered. */
 export type CourseFormat = "classroom" | "online" | "blended";
+/** Belgian regions, used for the region filter. */
+export type Region = "flanders" | "brussels" | "wallonia";
 /** Teaching language of an offer. */
 export type TeachLanguage = "nl" | "fr" | "en";
 
@@ -34,7 +36,7 @@ export const providers = sqliteTable("providers", {
   country: text("country").$type<Country>().notNull(),
   website: text("website"),
   email: text("email").notNull(),
-  /** Commission the platform keeps on each booking, in basis points (1500 = 15%). */
+  /** Commission the platform keeps on open bookings, in basis points (1000 = 10%). See src/lib/commercial.ts. */
   commissionBps: integer("commission_bps").notNull().default(1500),
   verified: integer("verified", { mode: "boolean" }).notNull().default(false),
   createdAt: createdAt(),
@@ -81,6 +83,8 @@ export const offers = sqliteTable(
     /** City name, or null for online offers. */
     city: text("city"),
     country: text("country").$type<Country>().notNull(),
+    /** Region within the country (Belgium only), or null for online offers. */
+    region: text("region").$type<Region>(),
     format: text("format").$type<CourseFormat>().notNull(),
     language: text("language").$type<TeachLanguage>().notNull(),
     /** Price per participant in euro cents, excluding VAT; null means "price on request". */

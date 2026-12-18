@@ -1,9 +1,10 @@
 import "server-only";
-import { and, asc, eq, gte, sql } from "drizzle-orm";
+import { and, asc, eq, gte, inArray, sql } from "drizzle-orm";
 import { db, schema as s } from "@/db";
 import { pick, type Locale } from "@/i18n/config";
 import { todayIso } from "@/i18n/format";
-import type { Country, CourseFormat, TeachLanguage } from "@/db/schema";
+import type { Country, CourseFormat, Region, TeachLanguage } from "@/db/schema";
+import { activeCountries } from "./markets";
 import { filterCourses, type SearchFilters } from "./search";
 
 export type Category = { id: string; icon: string; name: string; desc: string };
@@ -19,6 +20,7 @@ export type OfferInfo = {
   provider: string;
   city: string | null;
   country: Country;
+  region: Region | null;
   format: CourseFormat;
   language: TeachLanguage;
   /** Euro cents excl. VAT, or null for "price on request". */
@@ -51,6 +53,7 @@ async function loadCatalog(lang: Locale, courseSlug?: string): Promise<CourseInf
       and(
         eq(s.offers.active, true),
         eq(s.providers.verified, true),
+        inArray(s.offers.country, activeCountries),
         courseSlug ? eq(s.courses.slug, courseSlug) : undefined,
       ),
     )
@@ -81,6 +84,7 @@ async function loadCatalog(lang: Locale, courseSlug?: string): Promise<CourseInf
         provider: r.provider,
         city: r.offer.city,
         country: r.offer.country,
+        region: r.offer.region,
         format: r.offer.format,
         language: r.offer.language,
         priceCents: r.offer.priceCents,
@@ -122,13 +126,15 @@ export async function getCourseSlugs() {
   return rows.map((r) => r.slug);
 }
 
+export type City = { city: string; country: Country; region: Region | null };
+
 export async function getCities() {
   const rows = await db
-    .selectDistinct({ city: s.offers.city, country: s.offers.country })
+    .selectDistinct({ city: s.offers.city, country: s.offers.country, region: s.offers.region })
     .from(s.offers)
-    .where(sql`${s.offers.city} is not null`)
+    .where(and(sql`${s.offers.city} is not null`, inArray(s.offers.country, activeCountries)))
     .orderBy(asc(s.offers.country), asc(s.offers.city));
-  return rows as { city: string; country: Country }[];
+  return rows as City[];
 }
 
 export async function getStats() {

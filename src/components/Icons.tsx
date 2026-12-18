@@ -44,6 +44,28 @@ const paths: Record<string, React.ReactNode> = {
       <path d="M17 11v8M17 23v.5" />
     </>
   ),
+  lift: (
+    <>
+      <path d="M8 6h14v5H8zM15 11v4M10 15h10l-8 6h10l-8 4" />
+      <path d="M5 27h24" />
+      <circle cx="9" cy="28" r="1.5" />
+      <circle cx="25" cy="28" r="1.5" />
+    </>
+  ),
+  excavator: (
+    <>
+      <path d="M3 25h17M5 25v-6h10v6M9 19v-5h5l1 5M15 17l7-9 6 4-3 5" />
+      <path d="M25 17l3 4h-5" />
+    </>
+  ),
+  bolt: <path d="M19 4L8 19h8l-2 11 11-15h-8z" />,
+  mask: (
+    <>
+      <path d="M8 13c0-4 4-7 9-7s9 3 9 7v4c0 5-4 9-9 9s-9-4-9-9z" />
+      <circle cx="13" cy="19" r="2.5" />
+      <circle cx="21" cy="19" r="2.5" />
+    </>
+  ),
   flame: <path d="M17 30c-6 0-9-4-9-9 0-6 6-9 6-15 4 3 5 6 5 9 2-1 3-3 3-5 3 3 4 7 4 11 0 5-3 9-9 9z" />,
 };
 

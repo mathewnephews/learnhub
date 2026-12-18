@@ -2,7 +2,9 @@
 
 import { useActionState } from "react";
 import { createProviderApplication, createQuoteRequest, type FormState } from "@/app/actions";
+import type { Country } from "@/db/schema";
 import type { Locale } from "@/i18n/config";
+import { activeCountries } from "@/lib/markets";
 import type { Dictionary } from "@/i18n/dictionaries";
 
 const has = (s: FormState, f: string) => s.fields?.includes(f) || undefined;
@@ -56,13 +58,7 @@ export function QuoteForm({
         {i.postcode}
         <input name="postcode" defaultValue={val(state, "postcode")} autoComplete="postal-code" aria-invalid={has(state, "postcode")} />
       </label>
-      <label className="field">
-        {i.country}
-        <select name="country" defaultValue={val(state, "country") ?? "BE"}>
-          <option value="BE">{t.common.countries.BE}</option>
-          <option value="NL">{t.common.countries.NL}</option>
-        </select>
-      </label>
+      <CountryField label={i.country} value={val(state, "country")} names={t.common.countries} />
       <label className="field">
         {i.language}
         <select name="language" defaultValue={val(state, "language") ?? lang}>
@@ -114,13 +110,7 @@ export function PartnerForm({ t }: { t: Pick<Dictionary, "partner" | "common" | 
         {p.email}
         <input name="email" defaultValue={val(state, "email")} type="email" autoComplete="email" aria-invalid={has(state, "email")} />
       </label>
-      <label className="field">
-        {p.country}
-        <select name="country" defaultValue={val(state, "country") ?? "BE"}>
-          <option value="BE">{t.common.countries.BE}</option>
-          <option value="NL">{t.common.countries.NL}</option>
-        </select>
-      </label>
+      <CountryField label={p.country} value={val(state, "country")} names={t.common.countries} />
       <label className="field">
         {p.courseCount}
         <input name="courseCount" defaultValue={val(state, "courseCount")} type="number" min={0} aria-invalid={has(state, "courseCount")} />
@@ -138,5 +128,20 @@ export function PartnerForm({ t }: { t: Pick<Dictionary, "partner" | "common" | 
       </div>
       <p className="full small mute">{p.note}</p>
     </form>
+  );
+}
+
+/** Country picker, or a hidden field while the site is open in one country only. */
+function CountryField({ label, value, names }: { label: string; value?: string; names: Record<Country, string> }) {
+  if (activeCountries.length === 1) return <input type="hidden" name="country" value={activeCountries[0]} />;
+  return (
+    <label className="field">
+      {label}
+      <select name="country" defaultValue={value ?? activeCountries[0]}>
+        {activeCountries.map((c) => (
+          <option key={c} value={c}>{names[c]}</option>
+        ))}
+      </select>
+    </label>
   );
 }

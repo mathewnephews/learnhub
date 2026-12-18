@@ -69,7 +69,7 @@ async function main() {
   if (file) {
     html = readFileSync(file, "utf8");
   } else {
-    const res = await fetch(URL, { headers: { "User-Agent": "LearnHub calendar import" } });
+    const res = await fetch(URL, { headers: { "User-Agent": "Upwise calendar import" } });
     if (!res.ok) throw new Error(`${URL} answered ${res.status}`);
     html = await res.text();
   }
