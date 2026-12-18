@@ -95,7 +95,7 @@ function BookingForm({ lang, sessionId, seatsLeft, initialSeats, priceCents, vat
         <input type="hidden" name="sessionId" value={sessionId} />
         {state.error && (
           <div className="alert full" role="alert">
-            {state.error === "generic" ? t.errors.generic : t.booking.errors[state.error]}
+            {state.error === "invalid" || state.error === "seats" || state.error === "gone" ? t.booking.errors[state.error] : t.errors.generic}
           </div>
         )}
         <h3 className="full">{t.booking.company}</h3>

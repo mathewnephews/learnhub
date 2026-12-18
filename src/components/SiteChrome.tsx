@@ -2,6 +2,7 @@ import Link from "next/link";
 import { Suspense } from "react";
 import type { Locale } from "@/i18n/config";
 import type { Dictionary } from "@/i18n/dictionaries";
+import { CategoryIcon } from "./Icons";
 import { LangSwitch } from "./LangSwitch";
 
 export function Logo({ lang }: { lang: Locale }) {
@@ -24,6 +25,9 @@ export function Header({ lang, t }: { lang: Locale; t: Dictionary }) {
         <Link href={`/${lang}/in-company`}>{t.nav.inCompany}</Link>
         <Link href={`/${lang}/partners`}>{t.nav.providers}</Link>
       </nav>
+      <Link className="login" href={`/${lang}/login`} aria-label={t.nav.login} title={t.nav.login}>
+        <CategoryIcon name="person" />
+      </Link>
       <Suspense>
         <LangSwitch current={lang} label={t.nav.language} />
       </Suspense>
@@ -50,6 +54,7 @@ export function Footer({ lang, t }: { lang: Locale; t: Dictionary }) {
         <div>
           <b>{t.footer.providers}</b>
           <Link href={`/${lang}/partners`}>{t.partner.cta}</Link>
+          <Link href={`/${lang}/login`}>{t.nav.login}</Link>
         </div>
         <div>
           <b>{t.footer.platform}</b>

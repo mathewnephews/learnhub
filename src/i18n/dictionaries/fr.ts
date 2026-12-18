@@ -7,6 +7,7 @@ const fr: Dictionary = {
       "Trouvez et comparez les formations en sécurité et autres formations professionnelles de plusieurs organismes en Flandre, en Wallonie et à Bruxelles. Réservez directement ou demandez une offre en entreprise.",
   },
   nav: {
+    login: "Connexion",
     find: "Trouver une formation",
     inCompany: "Formation en entreprise",
     providers: "Pour les organismes de formation",

@@ -44,3 +44,4 @@ next-env.d.ts
 # local SQLite database (rebuild with `npm run db:setup`)
 /data/*.db
 /data/*.db-*
+/data/uploads/

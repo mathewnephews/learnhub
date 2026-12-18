@@ -1,7 +1,13 @@
 import "server-only";
 import { db, schema as s } from "@/db";
 
-export type Mail = { to: string; subject: string; body: string };
+export type Mail = {
+  to: string;
+  subject: string;
+  body: string;
+  /** Secret text (e.g. a login link) left out of the stored copy once mail is really sent. */
+  secret?: string;
+};
 
 /** Absolute URL for links in e-mails. Set SITE_URL in production. */
 export const siteUrl = (path: string) => `${(process.env.SITE_URL ?? "http://localhost:3000").replace(/\/$/, "")}${path}`;
@@ -31,7 +37,9 @@ export async function sendMail(m: Mail) {
   } else {
     console.info(`[mail, test mode] To: ${m.to}\nSubject: ${m.subject}\n\n${m.body}\n`);
   }
-  await db.insert(s.emails).values({ ...m, status });
+  // In test mode the stored copy is the only way to read the mail, so it keeps everything.
+  const body = m.secret && status !== "logged" ? m.body.replaceAll(m.secret, "[hidden]") : m.body;
+  await db.insert(s.emails).values({ to: m.to, subject: m.subject, body, status });
 }
 
 /** Sends several mails; one failure doesn't stop the others or the caller. */

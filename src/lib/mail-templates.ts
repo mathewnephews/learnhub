@@ -40,6 +40,31 @@ const templates = {
     fr: ["Nouvelle réservation {reference} : {course}", "Nouvelle réservation via Upwise.\n\n{course}, {date}, {place}\nEntreprise : {company}\nContact : {contact}, {email}\nParticipants : {participants}\nPrix : {price}\n\nNuméro de réservation : {reference}\n\nUpwise"],
     en: ["New booking {reference}: {course}", "New booking through Upwise.\n\n{course}, {date}, {place}\nCompany: {company}\nContact: {contact}, {email}\nParticipants: {participants}\nPrice: {price}\n\nBooking reference: {reference}\n\nUpwise"],
   },
+  loginLink: {
+    nl: ["Je loginlink voor Upwise", "Hallo {name},\n\nKlik op deze link om in te loggen op Upwise. De link werkt één keer en blijft 30 minuten geldig:\n{link}\n\nHeb je dit niet gevraagd? Dan kun je deze mail negeren.\n\nUpwise"],
+    fr: ["Votre lien de connexion Upwise", "Bonjour {name},\n\nCliquez sur ce lien pour vous connecter à Upwise. Il fonctionne une seule fois et reste valable 30 minutes :\n{link}\n\nVous n'avez rien demandé ? Ignorez simplement ce message.\n\nUpwise"],
+    en: ["Your Upwise login link", "Hello {name},\n\nClick this link to log in to Upwise. It works once and stays valid for 30 minutes:\n{link}\n\nDidn't ask for this? You can ignore this e-mail.\n\nUpwise"],
+  },
+  accountInvite: {
+    nl: ["Je account op Upwise", "Hallo {name},\n\nEr is een account voor je aangemaakt op Upwise, het opleidingsplatform van MCL Opleidingen. Log in met deze link (één keer geldig, 30 minuten):\n{link}\n\nDaarna vraag je altijd een nieuwe link aan op de loginpagina.\n\nUpwise"],
+    fr: ["Votre compte Upwise", "Bonjour {name},\n\nUn compte a été créé pour vous sur Upwise, la plateforme de formation de MCL Opleidingen. Connectez-vous avec ce lien (valable une fois, 30 minutes) :\n{link}\n\nEnsuite, demandez un nouveau lien sur la page de connexion.\n\nUpwise"],
+    en: ["Your Upwise account", "Hello {name},\n\nAn account was created for you on Upwise, the training platform run by MCL Opleidingen. Log in with this link (valid once, 30 minutes):\n{link}\n\nAfter that, ask for a new link on the login page.\n\nUpwise"],
+  },
+  invoiceIssued: {
+    nl: ["Factuur {number} van MCL Opleidingen (Upwise)", "Hallo,\n\nIn je account staat factuur {number} voor {total} incl. btw.\n{link}\n\nMCL Opleidingen, voor Upwise"],
+    fr: ["Facture {number} de MCL Opleidingen (Upwise)", "Bonjour,\n\nLa facture {number} de {total} TVAC est disponible dans votre compte.\n{link}\n\nMCL Opleidingen, pour Upwise"],
+    en: ["Invoice {number} from MCL Opleidingen (Upwise)", "Hello,\n\nInvoice {number} for {total} incl. VAT is available in your account.\n{link}\n\nMCL Opleidingen, for Upwise"],
+  },
+  complaintNew: {
+    nl: ["Nieuwe klacht: {subject}", "Er is een nieuwe klacht binnengekomen: {subject}\n\n{link}\n\nUpwise"],
+    fr: ["Nouvelle plainte : {subject}", "Une nouvelle plainte est arrivée : {subject}\n\n{link}\n\nUpwise"],
+    en: ["New complaint: {subject}", "A new complaint came in: {subject}\n\n{link}\n\nUpwise"],
+  },
+  complaintAnswered: {
+    nl: ["Antwoord op je melding: {subject}", "Hallo,\n\nWe hebben je melding \"{subject}\" bekeken:\n\n{response}\n\n{link}\n\nUpwise"],
+    fr: ["Réponse à votre signalement : {subject}", "Bonjour,\n\nNous avons examiné votre signalement « {subject} » :\n\n{response}\n\n{link}\n\nUpwise"],
+    en: ["Reply to your report: {subject}", "Hello,\n\nWe looked into your report \"{subject}\":\n\n{response}\n\n{link}\n\nUpwise"],
+  },
 } satisfies Record<string, Record<Locale, [subject: string, body: string]>>;
 
 export type Template = keyof typeof templates;

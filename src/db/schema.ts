@@ -9,6 +9,10 @@ export type CourseFormat = "classroom" | "online" | "blended";
 export type Region = "flanders" | "brussels" | "wallonia";
 /** Teaching language of an offer. */
 export type TeachLanguage = "nl" | "fr" | "en";
+/** Provider subscription plans. */
+export type PlanId = "start" | "pro" | "premium";
+/** Who a user account belongs to: Upwise staff (MCL), a training provider or a customer company. */
+export type UserRole = "admin" | "provider" | "company";
 
 const createdAt = () =>
   text("created_at")
@@ -51,6 +55,17 @@ export const providers = sqliteTable("providers", {
    * higher in search results without that label.
    */
   sponsored: integer("sponsored", { mode: "boolean" }).notNull().default(false),
+  /** Commission on accepted in-company quotes, in basis points (750 = 7.5%). */
+  inCompanyCommissionBps: integer("in_company_commission_bps").notNull().default(750),
+  vatNumber: text("vat_number"),
+  /** Subscription plan, see src/lib/commercial.ts. Never shown on the public site. */
+  plan: text("plan").$type<PlanId>().notNull().default("start"),
+  /** trial: free pilot months; active: invoiced monthly; cancelled: ends at the end of the month. */
+  planStatus: text("plan_status").$type<"trial" | "active" | "cancelled">().notNull().default("trial"),
+  /** Last day of the free trial, YYYY-MM-DD. */
+  trialEndsOn: text("trial_ends_on"),
+  /** Set when an admin suspends the provider; its offers disappear from the site. */
+  suspendedAt: text("suspended_at"),
   createdAt: createdAt(),
 });
 
@@ -161,9 +176,14 @@ export const bookings = sqliteTable(
     paymentStatus: text("payment_status").$type<"none" | "open" | "paid" | "failed">().notNull().default("none"),
     /** Payment id at the payment provider (Mollie), or "test_…" in test mode. */
     paymentId: text("payment_id"),
+    /** The customer's company account, when the booking was made while logged in. */
+    companyId: integer("company_id").references(() => companies.id, { onDelete: "set null" }),
+    /** Commission on this booking in basis points, fixed at booking time. */
+    commissionBps: integer("commission_bps"),
+    cancelledAt: text("cancelled_at"),
     createdAt: createdAt(),
   },
-  (t) => [uniqueIndex("bookings_reference_idx").on(t.reference)],
+  (t) => [uniqueIndex("bookings_reference_idx").on(t.reference), index("bookings_company_idx").on(t.companyId)],
 );
 
 export const participants = sqliteTable("participants", {
@@ -173,6 +193,8 @@ export const participants = sqliteTable("participants", {
     .references(() => bookings.id, { onDelete: "cascade" }),
   fullName: text("full_name").notNull(),
   email: text("email"),
+  /** The company's employee record, when the participant is one. */
+  employeeId: integer("employee_id").references(() => employees.id, { onDelete: "set null" }),
 });
 
 /** Requests for training at the customer's own site, sent to matching providers. */
@@ -193,6 +215,7 @@ export const quoteRequests = sqliteTable("quote_requests", {
   locale: text("locale").$type<TeachLanguage>().notNull().default("nl"),
   /** new: not sent yet; sent: providers invited; accepted: the customer chose a quote; closed. */
   status: text("status").$type<"new" | "sent" | "accepted" | "closed">().notNull().default("new"),
+  companyId: integer("company_id").references(() => companies.id, { onDelete: "set null" }),
   createdAt: createdAt(),
 });
 
@@ -264,3 +287,139 @@ export const providerApplications = sqliteTable("provider_applications", {
   status: text("status").$type<"new" | "approved" | "rejected">().notNull().default("new"),
   createdAt: createdAt(),
 });
+
+/** Customer companies with an account. Bookings without an account keep their own company fields. */
+export const companies = sqliteTable("companies", {
+  id: integer("id").primaryKey({ autoIncrement: true }),
+  name: text("name").notNull(),
+  vatNumber: text("vat_number"),
+  address: text("address"),
+  /** Where MCL Opleidingen sends invoices. */
+  invoiceEmail: text("invoice_email"),
+  createdAt: createdAt(),
+});
+
+/** A customer company's staff, so bookings and training history can be followed per person. */
+export const employees = sqliteTable(
+  "employees",
+  {
+    id: integer("id").primaryKey({ autoIncrement: true }),
+    companyId: integer("company_id")
+      .notNull()
+      .references(() => companies.id, { onDelete: "cascade" }),
+    fullName: text("full_name").notNull(),
+    email: text("email"),
+    jobTitle: text("job_title"),
+    active: integer("active", { mode: "boolean" }).notNull().default(true),
+    createdAt: createdAt(),
+  },
+  (t) => [index("employees_company_idx").on(t.companyId)],
+);
+
+/**
+ * People who can log in. A user belongs to Upwise (admin), to one provider or to one company.
+ * There are no passwords: users log in with a one-time link sent by e-mail.
+ */
+export const users = sqliteTable("users", {
+  id: integer("id").primaryKey({ autoIncrement: true }),
+  email: text("email").notNull().unique(),
+  name: text("name").notNull(),
+  role: text("role").$type<UserRole>().notNull(),
+  providerId: integer("provider_id").references(() => providers.id, { onDelete: "cascade" }),
+  companyId: integer("company_id").references(() => companies.id, { onDelete: "cascade" }),
+  lastLoginAt: text("last_login_at"),
+  createdAt: createdAt(),
+});
+
+/** One-time login links. Only a hash of the token is stored. */
+export const loginTokens = sqliteTable("login_tokens", {
+  tokenHash: text("token_hash").primaryKey(),
+  userId: integer("user_id")
+    .notNull()
+    .references(() => users.id, { onDelete: "cascade" }),
+  /** ISO timestamp. */
+  expiresAt: text("expires_at").notNull(),
+  usedAt: text("used_at"),
+});
+
+/** Logged-in browsers. The cookie holds the token; only its hash is stored. */
+export const userSessions = sqliteTable("user_sessions", {
+  tokenHash: text("token_hash").primaryKey(),
+  userId: integer("user_id")
+    .notNull()
+    .references(() => users.id, { onDelete: "cascade" }),
+  expiresAt: text("expires_at").notNull(),
+  createdAt: createdAt(),
+});
+
+export type DocumentKind = "recognition" | "insurance" | "company" | "trainer" | "other";
+
+/** Proof a provider uploads (recognitions, insurance, ...). An admin checks each one. */
+export const providerDocuments = sqliteTable(
+  "provider_documents",
+  {
+    id: integer("id").primaryKey({ autoIncrement: true }),
+    providerId: integer("provider_id")
+      .notNull()
+      .references(() => providers.id, { onDelete: "cascade" }),
+    kind: text("kind").$type<DocumentKind>().notNull(),
+    title: text("title").notNull(),
+    /** Original file name and the key of the stored file (see src/lib/files.ts). */
+    fileName: text("file_name"),
+    fileKey: text("file_key"),
+    /** Expiry date, YYYY-MM-DD, if the document has one. */
+    validUntil: text("valid_until"),
+    status: text("status").$type<"pending" | "approved" | "rejected">().notNull().default("pending"),
+    reviewNote: text("review_note"),
+    reviewedAt: text("reviewed_at"),
+    createdAt: createdAt(),
+  },
+  (t) => [index("provider_documents_provider_idx").on(t.providerId)],
+);
+
+/** Complaints from customers, followed up by Upwise. */
+export const complaints = sqliteTable("complaints", {
+  id: integer("id").primaryKey({ autoIncrement: true }),
+  companyId: integer("company_id").references(() => companies.id, { onDelete: "set null" }),
+  bookingId: integer("booking_id").references(() => bookings.id, { onDelete: "set null" }),
+  providerId: integer("provider_id").references(() => providers.id, { onDelete: "set null" }),
+  /** Who raised it, for the reply. */
+  email: text("email").notNull(),
+  subject: text("subject").notNull(),
+  body: text("body").notNull(),
+  status: text("status").$type<"open" | "in_progress" | "resolved">().notNull().default("open"),
+  /** Upwise's answer, visible to the customer. */
+  response: text("response"),
+  resolvedAt: text("resolved_at"),
+  createdAt: createdAt(),
+});
+
+/**
+ * Invoices from MCL Opleidingen (the operator of Upwise) to customers, for a booking or an
+ * accepted in-company quote. Amounts are in euro cents.
+ */
+export const invoices = sqliteTable(
+  "invoices",
+  {
+    id: integer("id").primaryKey({ autoIncrement: true }),
+    /** Sequential number like UP-2026-0001. */
+    number: text("number").notNull().unique(),
+    companyId: integer("company_id").references(() => companies.id, { onDelete: "set null" }),
+    bookingId: integer("booking_id").references(() => bookings.id, { onDelete: "set null" }),
+    quoteId: integer("quote_id").references(() => quotes.id, { onDelete: "set null" }),
+    customerName: text("customer_name").notNull(),
+    customerVat: text("customer_vat"),
+    customerEmail: text("customer_email").notNull(),
+    description: text("description").notNull(),
+    netCents: integer("net_cents").notNull(),
+    vatRateBps: integer("vat_rate_bps").notNull(),
+    vatCents: integer("vat_cents").notNull(),
+    /** YYYY-MM-DD. */
+    issueDate: text("issue_date").notNull(),
+    dueDate: text("due_date").notNull(),
+    status: text("status").$type<"open" | "paid" | "cancelled">().notNull().default("open"),
+    paidAt: text("paid_at"),
+    createdAt: createdAt(),
+  },
+  (t) => [index("invoices_company_idx").on(t.companyId)],
+);

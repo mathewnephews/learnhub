@@ -5,6 +5,7 @@ const en = {
       "Find and compare safety training and other business courses from several providers in Flanders, Wallonia and Brussels. Book straight away or ask for an in-company quote.",
   },
   nav: {
+    login: "Log in",
     find: "Find a course",
     inCompany: "In-company training",
     providers: "For training providers",
