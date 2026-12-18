@@ -24,7 +24,7 @@ const db = drizzle(client, { schema: s });
 
 type L3 = [nl: string, fr: string, en: string];
 
-type Category = { id: string; icon: string; name: L3; desc: L3; summary: L3 };
+type Category = { id: string; icon: string; name: L3; desc: L3; summary: L3; audience: L3 };
 
 /**
  * Upwise categories. Safety comes first (the business plan's nine domains); the list ends
@@ -35,6 +35,7 @@ const categories: Category[] = [
     id: "internal-transport", icon: "forklift",
     name: ["Intern transport", "Transport interne", "Internal transport"],
     desc: ["Heftruck, reachtruck, stapelaar, rolbrug", "Chariot élévateur, reach truck, gerbeur, pont roulant", "Forklift, reach truck, stacker, overhead crane"],
+    audience: ["Magazijnmedewerkers, logistiek personeel en iedereen die heftruck, reachtruck, stapelaar of rolbrug bedient.", "Magasiniers, personnel logistique et toute personne qui conduit un chariot, un reach truck, un gerbeur ou un pont roulant.", "Warehouse and logistics staff and anyone who operates a forklift, reach truck, stacker or overhead crane."],
     summary: [
       "Praktijkgerichte opleiding om veilig en efficiënt met deze machine te werken.",
       "Formation pratique pour travailler avec cet engin en toute sécurité et efficacement.",
@@ -45,6 +46,7 @@ const categories: Category[] = [
     id: "working-at-height", icon: "lift",
     name: ["Werken op hoogte", "Travail en hauteur", "Working at height"],
     desc: ["Hoogwerker, stellingbouw, valbeveiliging", "Nacelle, échafaudage, protection antichute", "Aerial platform, scaffolding, fall protection"],
+    audience: ["Medewerkers die op hoogte werken of een hoogwerker of steiger gebruiken.", "Personnes qui travaillent en hauteur ou utilisent une nacelle ou un échafaudage.", "Staff who work at height or use an aerial platform or scaffold."],
     summary: [
       "Opleiding om veilig op hoogte te werken, met hoogwerker of steiger.",
       "Formation pour travailler en hauteur en sécurité, en nacelle ou sur échafaudage.",
@@ -55,6 +57,7 @@ const categories: Category[] = [
     id: "construction-machinery", icon: "excavator",
     name: ["Bouwmachines", "Engins de chantier", "Construction machinery"],
     desc: ["Minigraver, graafmachine, wiellader, verreiker", "Mini-pelle, pelleteuse, chargeuse, télescopique", "Mini excavator, excavator, wheel loader, telehandler"],
+    audience: ["Machinisten en bouwvakkers die met bouwmachines werken.", "Conducteurs d'engins et ouvriers du bâtiment.", "Machine operators and construction workers."],
     summary: [
       "Praktijkopleiding om veilig met bouwmachines te werken.",
       "Formation pratique pour travailler en sécurité avec des engins de chantier.",
@@ -65,6 +68,7 @@ const categories: Category[] = [
     id: "electrical-safety", icon: "bolt",
     name: ["Elektrische veiligheid", "Sécurité électrique", "Electrical safety"],
     desc: ["BA4, BA5 en elektrische risico's", "BA4, BA5 et risques électriques", "BA4, BA5 and electrical risks"],
+    audience: ["Technici en medewerkers die aan of in de buurt van elektrische installaties werken.", "Techniciens et personnes travaillant sur ou à proximité d'installations électriques.", "Technicians and staff working on or near electrical installations."],
     summary: [
       "Opleiding rond elektrische risico's, als basis voor een bevoegdheidsverklaring BA4 of BA5.",
       "Formation aux risques électriques, comme base pour une habilitation BA4 ou BA5.",
@@ -75,6 +79,7 @@ const categories: Category[] = [
     id: "general-safety", icon: "helmet",
     name: ["Algemene veiligheid", "Sécurité générale", "General safety"],
     desc: ["VCA Basis, VCA VOL, arbeidsveiligheid", "VCA Base, VCA VOL, sécurité au travail", "VCA Basic, VCA VOL, workplace safety"],
+    audience: ["Medewerkers en leidinggevenden in bouw, industrie en techniek.", "Ouvriers et cadres de la construction, de l'industrie et de la technique.", "Workers and supervisors in construction, industry and technical services."],
     summary: [
       "Opleiding rond veiligheid en welzijn op het werk.",
       "Formation sur la sécurité et le bien-être au travail.",
@@ -85,6 +90,7 @@ const categories: Category[] = [
     id: "first-aid-fire", icon: "firstaid",
     name: ["EHBO en brandveiligheid", "Secourisme et incendie", "First aid and fire safety"],
     desc: ["Eerste hulp, hulpverlener, brandbestrijding", "Premiers secours, secouriste, lutte incendie", "First aid, first aider, firefighting"],
+    audience: ["Medewerkers die hulpverlener of lid van het interventieteam worden.", "Personnes qui deviennent secouristes ou membres de l'équipe d'intervention.", "Staff who become first aiders or join the emergency team."],
     summary: [
       "Leer correct reageren bij een ongeval of brand op het werk.",
       "Apprenez à réagir correctement en cas d'accident ou d'incendie au travail.",
@@ -95,6 +101,7 @@ const categories: Category[] = [
     id: "transport", icon: "truck",
     name: ["Transport", "Transport", "Transport"],
     desc: ["Code 95, ADR, ladingzekering", "Code 95, ADR, arrimage", "Code 95, ADR, load securing"],
+    audience: ["Beroepschauffeurs van vrachtwagens en bussen.", "Chauffeurs professionnels de camions et d'autocars.", "Professional truck and bus drivers."],
     summary: [
       "Opleiding voor beroepschauffeurs.",
       "Formation pour chauffeurs professionnels.",
@@ -105,6 +112,7 @@ const categories: Category[] = [
     id: "hazardous-substances", icon: "hazard",
     name: ["Gevaarlijke stoffen", "Substances dangereuses", "Hazardous substances"],
     desc: ["Asbest en chemische risico's", "Amiante et risques chimiques", "Asbestos and chemical risks"],
+    audience: ["Medewerkers die met asbest of chemische stoffen in contact komen.", "Personnes en contact avec l'amiante ou des substances chimiques.", "Staff who come into contact with asbestos or chemicals."],
     summary: [
       "Opleiding om veilig te werken met asbest en andere gevaarlijke stoffen.",
       "Formation pour travailler en sécurité avec l'amiante et d'autres substances dangereuses.",
@@ -115,6 +123,7 @@ const categories: Category[] = [
     id: "specialised-safety", icon: "mask",
     name: ["Gespecialiseerde veiligheid", "Sécurité spécialisée", "Specialised safety"],
     desc: ["Besloten ruimten, ademhalingsbescherming", "Espaces confinés, protection respiratoire", "Confined spaces, respiratory protection"],
+    audience: ["Medewerkers die in besloten ruimten of met adembescherming werken.", "Personnes travaillant en espace confiné ou avec une protection respiratoire.", "Staff who work in confined spaces or with breathing apparatus."],
     summary: [
       "Opleiding voor werken met verhoogd risico, zoals in besloten ruimten of met adembescherming.",
       "Formation pour les travaux à risque accru, comme en espace confiné ou avec protection respiratoire.",
@@ -125,6 +134,7 @@ const categories: Category[] = [
     id: "technical", icon: "flame",
     name: ["Techniek en lassen", "Technique et soudage", "Technical and welding"],
     desc: ["Lassen van PE-leidingen en technische vakken", "Soudage de conduites PE et métiers techniques", "PE pipe welding and technical skills"],
+    audience: ["Technici en installateurs.", "Techniciens et installateurs.", "Technicians and installers."],
     summary: [
       "Technische vakopleiding met toestellen en hulpmiddelen van het opleidingscentrum.",
       "Formation technique avec le matériel du centre de formation.",
@@ -135,6 +145,7 @@ const categories: Category[] = [
     id: "personal-development", icon: "person",
     name: ["Persoonlijke ontwikkeling", "Développement personnel", "Personal development"],
     desc: ["Communicatie, weerbaarheid, lesgeven", "Communication, résilience, formation de formateurs", "Communication, resilience, training skills"],
+    audience: ["Medewerkers, leidinggevenden en HR.", "Collaborateurs, cadres et RH.", "Employees, managers and HR."],
     summary: [
       "Opleiding rond communicatie, samenwerken en persoonlijke groei op het werk.",
       "Formation sur la communication, la collaboration et le développement personnel au travail.",
@@ -155,6 +166,11 @@ const summaryByMclCategory: Record<string, L3> = {
     "Formation pour les chauffeurs qui transportent des marchandises dangereuses par route (ADR).",
     "Training for drivers who carry dangerous goods by road (ADR).",
   ],
+};
+
+/** Entry requirements we know for sure, keyed by MCL category. */
+const requirementsByMclCategory: Record<string, L3> = {
+  "Code 95": ["Rijbewijs C, C1, D of D1", "Permis C, C1, D ou D1", "Driving licence C, C1, D or D1"],
 };
 
 /** Picks the Upwise category for an MCL course from its title and MCL's own category. */
@@ -187,6 +203,12 @@ const provider = {
   website: "https://mclopleidingen.be",
   email: "michel@mclopleidingen.be",
   commissionBps: commissionBps.open,
+  aboutNl:
+    "Erkende opleidingen in heftruck, veiligheid, EHBO en Code 95. Praktijkgericht, met instructeurs die de werkvloer kennen, op hun eigen locaties of bij jou in het bedrijf.",
+  aboutFr:
+    "Formations agréées en chariot élévateur, sécurité, secourisme et Code 95. Axées sur la pratique, avec des formateurs qui connaissent le terrain, dans leurs centres ou dans votre entreprise.",
+  aboutEn:
+    "Approved training in forklifts, safety, first aid and Code 95. Hands-on, with instructors who know the shop floor, at their own sites or at your company.",
 };
 
 /** Courses taught in French have a French title on MCL's calendar. */
@@ -257,6 +279,7 @@ async function main() {
     for (let i = 2; slugs.has(slug); i++) slug = `${slugify(c.title)}-${i}`;
     slugs.add(slug);
     const summary = summaryByMclCategory[c.category] ?? cat.summary;
+    const req = requirementsByMclCategory[c.category];
     const dur = duration(c.title, c.category);
     const cert = certificate(c.title, c.category);
     const [course] = await db
@@ -268,6 +291,8 @@ async function main() {
         summaryNl: summary[0], summaryFr: summary[1], summaryEn: summary[2],
         durationNl: dur?.[0], durationFr: dur?.[1], durationEn: dur?.[2],
         certificateNl: cert?.[0], certificateFr: cert?.[1], certificateEn: cert?.[2],
+        audienceNl: cat.audience[0], audienceFr: cat.audience[1], audienceEn: cat.audience[2],
+        requirementsNl: req?.[0], requirementsFr: req?.[1], requirementsEn: req?.[2],
       })
       .returning({ id: s.courses.id });
 

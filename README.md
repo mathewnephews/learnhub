@@ -11,6 +11,8 @@ The site is available in Dutch (`/nl`), French (`/fr`) and English (`/en`).
 - **Course page** (`/[lang]/courses/[slug]`): every provider's offer side by side, with dates, seats left and a booking summary.
 - **Booking** (`/[lang]/courses/[slug]/book`): company details and participant names. Seats are reserved in a database transaction, so two people can't book the last seat at the same time.
 - **Confirmation** (`/[lang]/bookings/[reference]`).
+- **Provider page** (`/[lang]/providers/[slug]`): about the provider, its recognitions and all its upcoming courses.
+- **Info pages** (`/[lang]/info/terms`, `privacy`, `ranking`): draft terms, privacy statement and how offers are ranked, in `src/content/legal.ts`. They need a lawyer's review and the operator's company details before launch.
 - **In-company quote request** (`/[lang]/in-company`) and **provider application** (`/[lang]/partners`). Both are stored in the database.
 
 Visitors to `/` are sent to their browser's language (or the one they picked before), with Dutch as the default.

@@ -39,6 +39,18 @@ export const providers = sqliteTable("providers", {
   /** Commission the platform keeps on open bookings, in basis points (1000 = 10%). See src/lib/commercial.ts. */
   commissionBps: integer("commission_bps").notNull().default(1500),
   verified: integer("verified", { mode: "boolean" }).notNull().default(false),
+  /** Main training location, shown on the provider page. */
+  city: text("city"),
+  aboutNl: text("about_nl"),
+  aboutFr: text("about_fr"),
+  aboutEn: text("about_en"),
+  /** Recognitions and approvals, one per line (e.g. "VCA-examencentrum"). Checked before publishing. */
+  recognitions: text("recognitions"),
+  /**
+   * Paid visibility. Sponsored providers are always labelled as such and never ranked
+   * higher in search results without that label.
+   */
+  sponsored: integer("sponsored", { mode: "boolean" }).notNull().default(false),
   createdAt: createdAt(),
 });
 
@@ -63,6 +75,14 @@ export const courses = sqliteTable(
     certificateNl: text("certificate_nl"),
     certificateFr: text("certificate_fr"),
     certificateEn: text("certificate_en"),
+    /** Who the course is for. */
+    audienceNl: text("audience_nl"),
+    audienceFr: text("audience_fr"),
+    audienceEn: text("audience_en"),
+    /** Entry requirements, if any. */
+    requirementsNl: text("requirements_nl"),
+    requirementsFr: text("requirements_fr"),
+    requirementsEn: text("requirements_en"),
     /** The provider's own course or recognition code, e.g. ODB-0000171-001. */
     code: text("code"),
   },

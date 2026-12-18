@@ -159,3 +159,7 @@ footer.site b { color: #fff; }
   .card, .cat { transition: border-color 0.15s, transform 0.15s; }
   .cat:hover { transform: translateY(-2px); }
 }
+.facts-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px 24px; margin: 0 0 26px; max-width: 64em; }
+.facts-list dt { font-size: 13px; font-weight: 700; color: var(--mute); text-transform: uppercase; letter-spacing: 0.04em; }
+.facts-list dd { margin: 2px 0 0; }
+.prose { max-width: 46em; }
